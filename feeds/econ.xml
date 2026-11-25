@@ -7,38 +7,6 @@
     <language>zh-CN</language>
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/econ.xml" rel="self" type="application/rss+xml"/>
-  <item>
-    <title>不平等是否损害气候？一个具有内生气候政策的基于主体模型</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109317</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109317</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Fiona Borsetzky</dc:creator>
-    <description>本文通过家庭消费与对气候政策的政治支持之间的相互作用，考察收入不平等如何影响环境结果。我们构建了一个基于主体的模型，其中家庭因收入、消费模式和气候政策态度而不同。结果表明，不平等与排放之间的关系是动态且非单调的：相对于以美国为基准的基线情景，较低的收入不平等最初会因原低收入家庭消费增加而导致排放上升。然而，随着时间的推移，不平等的减少促进了更广泛的政治支持以采取更严格的气候行动，因为更平等的收入分</description>
-    <category>收入不平等</category>
-    <category>气候政策</category>
-    <category>基于主体模型</category>
-    <category>碳排放</category>
-    <category>分配效应</category>
-    <content:encoded><![CDATA[<h2>不平等是否损害气候？一个具有内生气候政策的基于主体模型</h2>
-<p><em>Does inequality harm the climate? An agent-based model with endogenous climate policy</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-22</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：气候经济</li>
-<li><strong>标签</strong>：收入不平等，气候政策，基于主体模型，碳排放，分配效应</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Fiona Borsetzky¹, Dirk Kohlweyer¹</li>
-<li><strong>作者单位</strong>：¹Bielefeld University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本文通过家庭消费与对气候政策的政治支持之间的相互作用，考察收入不平等如何影响环境结果。我们构建了一个基于主体的模型，其中家庭因收入、消费模式和气候政策态度而不同。结果表明，不平等与排放之间的关系是动态且非单调的：相对于以美国为基准的基线情景，较低的收入不平等最初会因原低收入家庭消费增加而导致排放上升。然而，随着时间的推移，不平等的减少促进了更广泛的政治支持以采取更严格的气候行动，因为更平等的收入分配降低了收入分配底层家庭碳税的相对成本。这种更强的支持使得更雄心勃勃的政策得以实施，并最终减少排放。此外，我们发现较低的不平等在各情景中始终产生最低的累计排放。研究结果强调了分配考量在制定有效且政治上可持续的气候政策中的重要性。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109317">https://doi.org/10.1016/j.ecolecon.2026.109317</a></li>
-</ul>
-]]></content:encoded>
-  </item>
+
   </channel>
 </rss>
