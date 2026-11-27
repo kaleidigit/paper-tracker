@@ -8,67 +8,35 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/econ.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>NORA-HANDY：政治捕获与社会生态体制选择</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109314</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109314</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>N. Bellanca</dc:creator>
-    <description>资源获取不平等的人-自然模型可以产生社会崩溃及随后的生态反弹，但这些模型通常将不平等视为外生参数。我们开发了NORA-HANDY（协商秩序与体制可达性），这是HANDY模型的一个扩展，其中捕获系数——精英对公共财富主张的制度权重——由一个结合阈值争夺与较慢制度约束的有界政治解决过程生成。我们探究哪些制度机制在生存、压抑性持续和生产性人口崩溃（L型崩溃）之间进行选择。两个分析结果组织了答案。第一，一</description>
-    <category>社会-生态系统</category>
-    <category>资源不平等</category>
-    <category>政治捕获</category>
-    <category>体制选择</category>
-    <category>HANDY模型</category>
-    <category>社会崩溃</category>
-    <content:encoded><![CDATA[<h2>NORA-HANDY：政治捕获与社会生态体制选择</h2>
-<p><em>NORA-HANDY: Political capture and socio-ecological regime selection</em></p>
+    <title>德国太阳能补贴的成本效益如何？</title>
+    <link>https://doi.org/10.1007/s10640-026-01131-z</link>
+    <guid isPermaLink="false">https://doi.org/10.1007/s10640-026-01131-z</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jakob von Ditfurth</dc:creator>
+    <description>我们研究了德国的光伏补贴项目，估计了一个考虑住宅所有权结构异质性的新技术采用动态模型。我们发现，房主和房东投资者严重低估未来收益，凸显了上网电价结构的次优性以及政府资金使用的低效。我们的估计表明，与租户电力合同相关的行政成本阻碍了房东投资新能源技术。我们的分析表明，政策设计应优先考虑前期投资补贴而非上网电价，以促进可再生能源的采用。降低与租户电力项目相关的行政成本是释放房东投资、扩大租户获得太阳能</description>
+    <category>太阳能补贴</category>
+    <category>光伏</category>
+    <category>上网电价</category>
+    <category>成本效益</category>
+    <category>可再生能源</category>
+    <content:encoded><![CDATA[<h2>德国太阳能补贴的成本效益如何？</h2>
+<p><em>How Cost-Effective Were Subsidies for Solar Energy in Germany?</em></p>
 <ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-24</li>
+<li><strong>期刊</strong>：Environmental and Resource Economics</li>
+<li><strong>日期</strong>：2026-11-25</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：资源与生态经济</li>
-<li><strong>标签</strong>：社会-生态系统，资源不平等，政治捕获，体制选择，HANDY模型，社会崩溃</li>
+<li><strong>建议关注</strong>：能源经济</li>
+<li><strong>标签</strong>：太阳能补贴，光伏，上网电价，成本效益，可再生能源</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：N. Bellanca¹</li>
-<li><strong>作者单位</strong>：¹University of Florence</li>
+<li><strong>作者</strong>：Jakob von Ditfurth¹², Sebastian Rausch¹³</li>
+<li><strong>作者单位</strong>：¹Centre for European Economic Research；²University of Mannheim；³Heidelberg University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>资源获取不平等的人-自然模型可以产生社会崩溃及随后的生态反弹，但这些模型通常将不平等视为外生参数。我们开发了NORA-HANDY（协商秩序与体制可达性），这是HANDY模型的一个扩展，其中捕获系数——精英对公共财富主张的制度权重——由一个结合阈值争夺与较慢制度约束的有界政治解决过程生成。我们探究哪些制度机制在生存、压抑性持续和生产性人口崩溃（L型崩溃）之间进行选择。两个分析结果组织了答案。第一，一个单一的精英/平民人口比率同时标志着正物质均衡分支的结束和平民最终衰退的开始。第二，一个精确的入侵标准决定了受保护的精英能否在平民主导的体制内增长；它给出了一个明确的下行地位流动临界速率，并表明在相同阶级出生率和不可渗透阶级的情况下，这种体制总是对精英入侵开放。这两个阈值仅通过捕获随时间的分布依赖于政治，并且在给定平均捕获量下，时间离散只会强化它们。数值实验表明，深度但暂时的回滚可以阻止相同平均捕获量下持续捕获所允许的精英入侵；在一组参数下，不同的继承精英人口导致生存或崩溃；下行地位流动在崩溃、稳定的周期性低包容体制和平民仅存生存之间进行选择。因此，生态反弹本身并不是可持续性的证据：在这些体制中，生态存量在社会结果最差的地方最高。</p>
+</details><p><strong>中文摘要</strong><br>我们研究了德国的光伏补贴项目，估计了一个考虑住宅所有权结构异质性的新技术采用动态模型。我们发现，房主和房东投资者严重低估未来收益，凸显了上网电价结构的次优性以及政府资金使用的低效。我们的估计表明，与租户电力合同相关的行政成本阻碍了房东投资新能源技术。我们的分析表明，政策设计应优先考虑前期投资补贴而非上网电价，以促进可再生能源的采用。降低与租户电力项目相关的行政成本是释放房东投资、扩大租户获得太阳能机会的关键，从而提高成本效益。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109314">https://doi.org/10.1016/j.ecolecon.2026.109314</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>土地退化与农村贫困：来自印度的经验证据</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109305</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109305</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Hadi Hadi</dc:creator>
-    <description></description>
-    <category>土地退化</category>
-    <category>农村贫困</category>
-    <category>印度</category>
-    <category>经验证据</category>
-    <content:encoded><![CDATA[<h2>土地退化与农村贫困：来自印度的经验证据</h2>
-<p><em>Land degradation and rural poverty: Empirical evidence from India</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-24</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：资源与生态经济</li>
-<li><strong>标签</strong>：土地退化，农村贫困，印度，经验证据</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Hadi Hadi¹, David Wuepper¹</li>
-<li><strong>作者单位</strong>：¹University of Bonn</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109305">https://doi.org/10.1016/j.ecolecon.2026.109305</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1007/s10640-026-01131-z">https://doi.org/10.1007/s10640-026-01131-z</a></li>
 </ul>
 ]]></content:encoded>
   </item>
