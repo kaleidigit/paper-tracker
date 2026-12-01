@@ -8,264 +8,35 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/econ.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>技术进步与去增长之间的竞赛</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109322</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109322</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Marc Morgan</dc:creator>
-    <description>本文引入Kaya恒等式的新应用来评估全球温室气体排放的驱动因素。基于反事实减排情景，我们量化了到2050年保持在IPCC 2°C碳预算内所需的技术与经济增长调整，并探讨了其分配影响。我们的结果揭示了技术进步与去增长路径之间的竞赛，并受到富国与穷国之间不平等的中介作用。在此分析基础上，我们构建了一个简单分析模型，形式化了全球不平等条件下的权衡。为将这些转型置于历史视角，我们将其与战争、流行病、经济危</description>
-    <category>Kaya恒等式</category>
-    <category>碳排放</category>
-    <category>去增长</category>
-    <category>碳预算</category>
-    <category>气候变化</category>
-    <category>不平等</category>
-    <content:encoded><![CDATA[<h2>技术进步与去增长之间的竞赛</h2>
-<p><em>The race between technological progress and degrowth</em></p>
+    <title>空间异质性很重要：减少农业氮盈余的统一政策与靶向政策的权衡分析</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109310</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109310</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Kaja Jurak</dc:creator>
+    <description>减少农业系统中的氮（N）盈余对于缓解水污染和温室气体排放等环境影响至关重要。然而，现有政策方法通常依赖统一策略，未考虑环境-农业系统中的空间异质性，导致环境和经济结果次优。本研究考察了不同补贴设计如何影响异质性农田的环境有效性、经济效率和分配结果。为此，我们开发了风格化的生态经济模型“SNAg - 农业可持续氮利用”，用于评估通过补贴减少氮盈余的政策策略。利用源自LPJmL模型的小麦氮-产量响应曲</description>
+    <category>氮盈余</category>
+    <category>空间靶向政策</category>
+    <category>农业环境政策</category>
+    <category>成本效益分析</category>
+    <category>生态经济模型</category>
+    <content:encoded><![CDATA[<h2>空间异质性很重要：减少农业氮盈余的统一政策与靶向政策的权衡分析</h2>
+<p><em>Spatial heterogeneity matters: Trade-off analysis of uniform vs. targeted policies to reduce nitrogen surplus in agriculture</em></p>
 <ul>
 <li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-28</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：气候经济</li>
-<li><strong>标签</strong>：Kaya恒等式，碳排放，去增长，碳预算，气候变化，不平等</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Marc Morgan¹, Marco Ranaldi²</li>
-<li><strong>作者单位</strong>：¹University of Geneva；²University College London</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本文引入Kaya恒等式的新应用来评估全球温室气体排放的驱动因素。基于反事实减排情景，我们量化了到2050年保持在IPCC 2°C碳预算内所需的技术与经济增长调整，并探讨了其分配影响。我们的结果揭示了技术进步与去增长路径之间的竞赛，并受到富国与穷国之间不平等的中介作用。在此分析基础上，我们构建了一个简单分析模型，形式化了全球不平等条件下的权衡。为将这些转型置于历史视角，我们将其与战争、流行病、经济危机和快速技术变革等事件进行比较，这些事件为具有约束力的碳预算所隐含的调整规模提供了基准。历史证据表明，所需规模的减排更多与产出收缩相关，而非技术改进。若要在不牺牲经济增长的情况下使世界保持在2°C路径上，生产脱碳速度需要比任何历史先例快两到三倍。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109322">https://doi.org/10.1016/j.ecolecon.2026.109322</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>种族多样性与小型太阳能光伏采用：来自澳大利亚社区的证据</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109316</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109316</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Ha Chi Le</dc:creator>
-    <description></description>
-    <category>种族多样性</category>
-    <category>太阳能光伏</category>
-    <category>技术采用</category>
-    <category>澳大利亚</category>
-    <category>社区</category>
-    <content:encoded><![CDATA[<h2>种族多样性与小型太阳能光伏采用：来自澳大利亚社区的证据</h2>
-<p><em>Ethnic diversity and small-scale solar PV adoption: Evidence from Australian neighbourhoods</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-27</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：种族多样性，太阳能光伏，技术采用，澳大利亚，社区</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Ha Chi Le¹, Mita Bhattacharya², Russell Smyth², Xibin Zhang², Thai‐Ha Le¹³</li>
-<li><strong>作者单位</strong>：¹VinUniversity；²Monash University；³IPAG Business School</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109316">https://doi.org/10.1016/j.ecolecon.2026.109316</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>中国行政化汽油定价机制的宏观经济传导与条件评估</title>
-    <link>https://doi.org/10.1177/01956574261506139</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261506139</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yunyi Zhang</dc:creator>
-    <description>截至2024年，中国超过70%的原油依赖进口，使汽油市场暴露于全球波动之中。自1998年以来，政府采用行政化定价框架以保护增长和通胀。利用月度数据（2000年6月至2025年5月），本文对中国汽油市场进行建模，以评估价格上限的机制和有效性。我们发现：（1）价格上限抑制了负面供给和汽油特定冲击引发的价格飙升，但对原油和宏观需求冲击的市场反应仍予以跟踪，这一模式与集中式行政报告安排的操作相一致；（2）</description>
-    <category>汽油定价</category>
-    <category>价格上限</category>
-    <category>宏观经济</category>
-    <category>中国</category>
-    <category>能源市场</category>
-    <content:encoded><![CDATA[<h2>中国行政化汽油定价机制的宏观经济传导与条件评估</h2>
-<p><em>Macroeconomic Transmission and Conditional Evaluation of China’s Administered Gasoline Pricing Mechanism</em></p>
-<ul>
-<li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-11-27</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：汽油定价，价格上限，宏观经济，中国，能源市场</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yunyi Zhang¹, Deli Lu¹, Boqiang Lin¹</li>
-<li><strong>作者单位</strong>：¹Xiamen University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>截至2024年，中国超过70%的原油依赖进口，使汽油市场暴露于全球波动之中。自1998年以来，政府采用行政化定价框架以保护增长和通胀。利用月度数据（2000年6月至2025年5月），本文对中国汽油市场进行建模，以评估价格上限的机制和有效性。我们发现：（1）价格上限抑制了负面供给和汽油特定冲击引发的价格飙升，但对原油和宏观需求冲击的市场反应仍予以跟踪，这一模式与集中式行政报告安排的操作相一致；（2）历史分解表明，在2007年2月至11月和2022年5月至8月等时期，政策冲击带来了显著的稳定作用；（3）反事实分析识别出相对于基准的阶段性偏离，尤其是在重大扰动期间，而这些偏离的幅度取决于增长和通胀的相对权重。基于所有发现，我们提出政策建议。JEL分类：Q41，能源：需求与供给；价格；Q47，能源预测；Q48，能源：政府政策；E61，政策目标；政策设计与一致性；政策协调。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261506139">https://doi.org/10.1177/01956574261506139</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>跨境参与：修复容量市场外部性的虚假希望？</title>
-    <link>https://doi.org/10.1177/01956574261498629</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261498629</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Emma Menegatti</dc:creator>
-    <description>随着国家容量市场在欧洲的兴起，其跨境外部性可能成为一个日益严重的问题。为了缓解此类外部性，欧盟法规强制要求明确的跨境参与。本文使用一个简约优化模型，评估了这一规则在解决国家容量市场对邻近纯能量市场外部性方面的有效性。基于三个发现，我们得出两个结论。第一，跨境参与并不能完全缓解跨境外部性。第二，隐性和显性跨境参与产生的结果相同。第三，容量市场的跨境外部性可能阻碍其保障供应安全。基于第一和第三个发现，</description>
-    <category>容量市场</category>
-    <category>跨境外部性</category>
-    <category>电力市场</category>
-    <category>欧盟</category>
-    <category>充裕性</category>
-    <content:encoded><![CDATA[<h2>跨境参与：修复容量市场外部性的虚假希望？</h2>
-<p><em>Cross-Border Participation: A False Hope for Fixing Capacity Market Externalities?</em></p>
-<ul>
-<li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-11-26</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：容量市场，跨境外部性，电力市场，欧盟，充裕性</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Emma Menegatti¹², Leonardo Meeus¹²</li>
-<li><strong>作者单位</strong>：¹European University Institute；²KU Leuven</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>随着国家容量市场在欧洲的兴起，其跨境外部性可能成为一个日益严重的问题。为了缓解此类外部性，欧盟法规强制要求明确的跨境参与。本文使用一个简约优化模型，评估了这一规则在解决国家容量市场对邻近纯能量市场外部性方面的有效性。基于三个发现，我们得出两个结论。第一，跨境参与并不能完全缓解跨境外部性。第二，隐性和显性跨境参与产生的结果相同。第三，容量市场的跨境外部性可能阻碍其保障供应安全。基于第一和第三个发现，我们得出结论：从中期来看，我们可能需要从国家层面的充裕性方法转向欧洲层面的充裕性方法。基于第二个发现，我们得出结论：在短期内，隐性跨境参与可以被容忍，这有助于实现欧盟委员会的简化目标。JEL分类：C39，多重或联立方程模型；多重变量；其他</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261498629">https://doi.org/10.1177/01956574261498629</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>来自边缘的抵消：世界体系位置与自愿碳信用签发</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109293</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109293</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Florian Volkhausen</dc:creator>
-    <description>本文考察自愿碳抵消是否再现了生态不平等交换的模式。超越简单的全球北方-南方二分法，我分析了抵消生成的强度是否与一个国家在世界体系中的结构性位置系统相关，而与其区域地理无关。利用100个国家的横截面数据集，我将碳信用强度（每GDP信用额）对一个新颖的连续世界体系指数进行回归。关键的是，采用带有大洲固定效应的普通最小二乘模型来区分结构变化与广泛的区域异质性。结果揭示了稳健且显著的负梯度（p &lt; 0.0</description>
-    <category>自愿碳抵消</category>
-    <category>碳信用</category>
-    <category>生态不平等交换</category>
-    <category>世界体系</category>
-    <category>全球环境不平等</category>
-    <content:encoded><![CDATA[<h2>来自边缘的抵消：世界体系位置与自愿碳信用签发</h2>
-<p><em>Offsets from the periphery: World-system position and voluntary carbon credit issuance</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-26</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：气候经济</li>
-<li><strong>标签</strong>：自愿碳抵消，碳信用，生态不平等交换，世界体系，全球环境不平等</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Florian Volkhausen¹</li>
-<li><strong>作者单位</strong>：¹University of Wuppertal</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本文考察自愿碳抵消是否再现了生态不平等交换的模式。超越简单的全球北方-南方二分法，我分析了抵消生成的强度是否与一个国家在世界体系中的结构性位置系统相关，而与其区域地理无关。利用100个国家的横截面数据集，我将碳信用强度（每GDP信用额）对一个新颖的连续世界体系指数进行回归。关键的是，采用带有大洲固定效应的普通最小二乘模型来区分结构变化与广泛的区域异质性。结果揭示了稳健且显著的负梯度（p &lt; 0.001）：边缘国家的发行强度显著高于核心国家。这一模式在大陆区域内也成立，表明该模式并非仅归因于大陆位置。这些发现表明，自愿碳抵消可能通过占用边缘地区的碳汇能力而再现现有的全球环境不平等。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109293">https://doi.org/10.1016/j.ecolecon.2026.109293</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>气候变化和人类活动下水量与水质综合压力造成的宏观经济损失</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109319</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109319</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jiaxu Meng</dc:creator>
-    <description></description>
-    <category>水资源</category>
-    <category>水质</category>
-    <category>水量</category>
-    <category>气候变化</category>
-    <category>宏观经济损失</category>
-    <content:encoded><![CDATA[<h2>气候变化和人类活动下水量与水质综合压力造成的宏观经济损失</h2>
-<p><em>Macroeconomic losses from combined water quantity and quality stress under climate change and human activities</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-11-26</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：资源与生态经济</li>
-<li><strong>标签</strong>：水资源，水质，水量，气候变化，宏观经济损失</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jiaxu Meng¹, Dan Wang², Shengqi Jian¹, Tiziano Distefano³, Miaohan Tang⁴, Sai Liang⁵</li>
-<li><strong>作者单位</strong>：¹Zhengzhou University；²King Abdullah University of Science and Technology；³University of Florence；⁴Zhejiang University of Finance and Economics；⁵Guangdong University of Technology</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109319">https://doi.org/10.1016/j.ecolecon.2026.109319</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>休闲需求模型中的地点聚合及其在沿海水域沉积物径流影响中的应用</title>
-    <link>https://doi.org/10.1007/s10640-026-01135-9</link>
-    <guid isPermaLink="false">https://doi.org/10.1007/s10640-026-01135-9</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Fabio Cevenini</dc:creator>
-    <description></description>
-    <category>休闲需求</category>
-    <category>地点聚合</category>
-    <category>沿海水域</category>
-    <category>沉积物径流</category>
-    <category>环境价值评估</category>
-    <content:encoded><![CDATA[<h2>休闲需求模型中的地点聚合及其在沿海水域沉积物径流影响中的应用</h2>
-<p><em>Site Aggregation in Recreational Demand Modeling with an Application to the Impact of Sediments Runoffs in Coastal Waters</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental and Resource Economics</li>
-<li><strong>日期</strong>：2026-11-26</li>
+<li><strong>日期</strong>：2026-11-30</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：休闲需求，地点聚合，沿海水域，沉积物径流，环境价值评估</li>
+<li><strong>标签</strong>：氮盈余，空间靶向政策，农业环境政策，成本效益分析，生态经济模型</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Fabio Cevenini¹, Mia Comeros²³, Carlo Fezzi¹, Kirsten L.L. Oleson²⁴</li>
-<li><strong>作者单位</strong>：¹University of Trento；²University of Hawaiʻi at Mānoa；³Pacific Islands Ocean Observing System；⁴University of Hawaii System</li>
+<li><strong>作者</strong>：Kaja Jurak¹², Christoph Müller³⁴, Andréas Musolff¹, Birgit H. Müller¹²⁵</li>
+<li><strong>作者单位</strong>：¹Helmholtz Centre for Environmental Research；²Brandenburg University of Technology Cottbus-Senftenberg；³Leibniz Association；⁴Potsdam Institute for Climate Impact Research；⁵German Centre for Integrative Biodiversity Research</li>
 </ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1007/s10640-026-01135-9">https://doi.org/10.1007/s10640-026-01135-9</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>欧洲电力自由化：市场创造者</title>
-    <link>https://doi.org/10.1177/01956574261506123</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261506123</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Ronan Bolton</dc:creator>
-    <description>本文对英国、挪威和荷兰电力市场创建进行了历史性阐述，聚焦于“市场创造者”作为情境化变革推动者的作用。通过对Stephen Littlechild、Einar Hope和Bert den Ouden的比较案例研究，本文表明市场创造并非抽象理论的实施，而是一个务实的问题解决、谈判与妥协过程。借鉴社会技术系统视角，本文将市场创造者视为在技术系统、经济理念和制度安排之间建立新联系、使竞争性电力市场切实可行</description>
-    <category>电力自由化</category>
-    <category>电力市场</category>
-    <category>市场创造者</category>
-    <category>欧洲</category>
-    <category>社会技术转型</category>
-    <content:encoded><![CDATA[<h2>欧洲电力自由化：市场创造者</h2>
-<p><em>Electricity Liberalisation in Europe: The Market Makers</em></p>
-<ul>
-<li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-11-26</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：电力自由化，电力市场，市场创造者，欧洲，社会技术转型</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Ronan Bolton¹</li>
-<li><strong>作者单位</strong>：¹University of Edinburgh</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本文对英国、挪威和荷兰电力市场创建进行了历史性阐述，聚焦于“市场创造者”作为情境化变革推动者的作用。通过对Stephen Littlechild、Einar Hope和Bert den Ouden的比较案例研究，本文表明市场创造并非抽象理论的实施，而是一个务实的问题解决、谈判与妥协过程。借鉴社会技术系统视角，本文将市场创造者视为在技术系统、经济理念和制度安排之间建立新联系、使竞争性电力市场切实可行的行动者。通过将市场创造视为一种社会技术创新的形式，本文为当代电力市场改革的辩论提供了见解。JEL分类：A14，经济学社会学；A11，经济学的作用；经济学家的作用；经济学家市场</p>
+</details><p><strong>中文摘要</strong><br>减少农业系统中的氮（N）盈余对于缓解水污染和温室气体排放等环境影响至关重要。然而，现有政策方法通常依赖统一策略，未考虑环境-农业系统中的空间异质性，导致环境和经济结果次优。本研究考察了不同补贴设计如何影响异质性农田的环境有效性、经济效率和分配结果。为此，我们开发了风格化的生态经济模型“SNAg - 农业可持续氮利用”，用于评估通过补贴减少氮盈余的政策策略。利用源自LPJmL模型的小麦氮-产量响应曲线和空间显式补贴情景，我们比较了全德国范围内统一补贴和空间靶向补贴在自愿减少氮输入或输出方面的成本效益和作物产量影响。结果表明，与统一政策相比，空间靶向补贴能够以更低的政策成本（0.52欧元/千克氮）和6.64%的产量损失实现相同的50%氮盈余削减，而统一政策的政策成本介于1.13–3.16欧元/千克氮之间，产量损失介于6%–13%之间。此外，对于统一补贴，适度的氮输入或输出限制相比更严格的限制能带来更广泛的农民参与和更少的产量损失。对统一补贴对农民产量和收入影响的进一步分析凸显了不同地块因土壤性质而存在的差异。我们的研究结果支持空间靶向政策的潜力，并强调了在农业氮管理中实现可持续性目标和农民经济福祉方面，针对特定地点的政策调整的价值。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261506123">https://doi.org/10.1177/01956574261506123</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109310">https://doi.org/10.1016/j.ecolecon.2026.109310</a></li>
 </ul>
 ]]></content:encoded>
   </item>
