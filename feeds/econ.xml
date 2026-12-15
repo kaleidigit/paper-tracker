@@ -8,222 +8,132 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/econ.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>欧盟农业有机转型：环境压力与经济结果分析</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109343</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109343</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Zelda Brutti</dc:creator>
-    <description></description>
-    <category>有机农业</category>
-    <category>欧盟</category>
-    <category>环境压力</category>
-    <category>经济结果</category>
-    <content:encoded><![CDATA[<h2>欧盟农业有机转型：环境压力与经济结果分析</h2>
-<p><em>Organic transition in EU agriculture: an analysis of environmental pressures and economic outcomes</em></p>
+    <title>通过加工枢纽奥地利追踪全球森林的木材碳</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109318</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109318</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Nicolas Roux</dc:creator>
+    <description>常规LULUCF核算将森林碳损失归因于采伐发生的国家，同时将木材加工的排放设为零。虽然全球一致，但这种方法在评估木材加工影响时会导致错误的政策激励。为此，必须将加工工业与原产国的森林碳流联系起来。以奥地利——一个主要的木材加工枢纽——为重点，我们将详细的国内木材供应链数据与全球木材贸易模型FORBIO整合，基于2015-2017年的平均值。通过应用特定国家的采伐损失因子，我们估算了奥地利木材流中隐</description>
+    <category>木材碳</category>
+    <category>森林碳核算</category>
+    <category>LULUCF</category>
+    <category>木材贸易</category>
+    <category>奥地利</category>
+    <content:encoded><![CDATA[<h2>通过加工枢纽奥地利追踪全球森林的木材碳</h2>
+<p><em>Tracing wood carbon from global forests through the processing hub Austria</em></p>
 <ul>
 <li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-12</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：有机农业，欧盟，环境压力，经济结果</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Zelda Brutti¹, Marzia Freo¹</li>
-<li><strong>作者单位</strong>：¹Joint Research Centre</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109343">https://doi.org/10.1016/j.ecolecon.2026.109343</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>住宅太阳能电池板划算吗？美国西南部住房市场的私人、市场和环境回报</title>
-    <link>https://doi.org/10.1016/j.reseneeco.2026.101620</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.reseneeco.2026.101620</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Lawrence D. LaPlue</dc:creator>
-    <description></description>
-    <content:encoded><![CDATA[<h2>住宅太阳能电池板划算吗？美国西南部住房市场的私人、市场和环境回报</h2>
-<p><em>Do residential solar panels pay? Private, market, and environmental returns in a southwestern U.S. housing market</em></p>
-<ul>
-<li><strong>期刊</strong>：Resource and Energy Economics</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Lawrence D. LaPlue¹, Jamal Mamkhezri¹²</li>
-<li><strong>作者单位</strong>：¹New Mexico State University；²Georgia Institute of Technology</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.reseneeco.2026.101620">https://doi.org/10.1016/j.reseneeco.2026.101620</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>德国农民采用现代农林复合系统的意愿、自我认同与气候变化风险感知</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109344</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109344</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Pallauf Magdalena</dc:creator>
-    <description>农林复合系统可以通过多样化收入来源和提供调节性生态系统服务来增强农场韧性。然而，其采用率仍然较低。本研究调查了与农民采用农林复合系统用于牛放牧和树木商业利用意愿相关的行为因素。德国于2023年取消了农田树木商业利用的主要监管障碍，为行为分析提供了及时的背景。我们通过将农民对当前牧场系统易受气候变化影响的评估与对拟采用的现代农林复合系统的评估相结合，扩展了许多行为研究中的新技术视角。基于对174个拥</description>
-    <category>农林复合系统</category>
-    <category>农民采用意愿</category>
-    <category>气候变化风险感知</category>
-    <category>行为因素</category>
-    <category>政策建议</category>
-    <content:encoded><![CDATA[<h2>德国农民采用现代农林复合系统的意愿、自我认同与气候变化风险感知</h2>
-<p><em>German farmers&#39; intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：农林复合系统，农民采用意愿，气候变化风险感知，行为因素，政策建议</li>
+<li><strong>建议关注</strong>：资源与生态经济</li>
+<li><strong>标签</strong>：木材碳，森林碳核算，LULUCF，木材贸易，奥地利</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Pallauf Magdalena¹, Stephan von Cramon‐Taubadel¹, Silke Hüttel¹²</li>
-<li><strong>作者单位</strong>：¹University of Göttingen；²University of Bonn</li>
+<li><strong>作者</strong>：Nicolas Roux¹, Mathieu Maguet, Sarah Matej¹, Martin Brückner², Zully L. Rosadio Cayllahua², Simone Gingrich¹, Karl-Heinz Erb¹</li>
+<li><strong>作者单位</strong>：¹BOKU University；²Vienna University of Economics and Business</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>农林复合系统可以通过多样化收入来源和提供调节性生态系统服务来增强农场韧性。然而，其采用率仍然较低。本研究调查了与农民采用农林复合系统用于牛放牧和树木商业利用意愿相关的行为因素。德国于2023年取消了农田树木商业利用的主要监管障碍，为行为分析提供了及时的背景。我们通过将农民对当前牧场系统易受气候变化影响的评估与对拟采用的现代农林复合系统的评估相结合，扩展了许多行为研究中的新技术视角。基于对174个拥有放牧牛的德国农场的调查，我们使用偏最小二乘结构方程模型（PLS-SEM）探索了这一双重评估模型及替代路径。样本中只有少数农民打算采用现代农林复合系统。农民对农林复合系统的评估是行为意愿最重要的预测因子，尤其是对农林复合系统的态度、认同感和感知行为控制。对农林复合系统的态度与农民对农林复合系统的认同、对经济可行性的感知以及对生物多样性保护的贡献相关。农民对当前牧场系统易受气候变化影响的评估与对替代系统的开放性相关，但这些因素对采用农林复合系统意愿的预测作用较弱。为提高接受度，政策可以通过信息宣传展示农林复合系统如何有助于韧性农业系统，并提供咨询服务以增强感知控制，从而解决感知到的经济约束。</p>
+</details><p><strong>中文摘要</strong><br>常规LULUCF核算将森林碳损失归因于采伐发生的国家，同时将木材加工的排放设为零。虽然全球一致，但这种方法在评估木材加工影响时会导致错误的政策激励。为此，必须将加工工业与原产国的森林碳流联系起来。以奥地利——一个主要的木材加工枢纽——为重点，我们将详细的国内木材供应链数据与全球木材贸易模型FORBIO整合，基于2015-2017年的平均值。通过应用特定国家的采伐损失因子，我们估算了奥地利木材流中隐含的总采伐量，并将其与原产国的森林碳动态进行比较。奥地利的总采伐量是其森林碳汇的四倍多。从主要邻国进口中隐含的总采伐量相当于其自身森林碳汇或碳源的15-170%。在所有加工工业中，锯木厂和纸浆造纸工业的隐含总采伐量最高（分别为6.7和4.6 Mt C/年）；在最终用途中，能源使用隐含7.1 Mt C/年，材料使用隐含3.8 Mt C/年，出口隐含6.0 Mt C/年。基于投入的隐含总采伐量核算，即国内开采加上进口的总采伐量，是消费端足迹的1.6倍。虽然锯木厂主要依赖欧洲来源，但造纸部门12%的隐含采伐量来自亚洲和美洲。我们的结果相对化了木材加工和最终用途的气候中性声明，显示了基于投入的核算对枢纽国家的重要性，并细化了区域性声明。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109344">https://doi.org/10.1016/j.ecolecon.2026.109344</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109318">https://doi.org/10.1016/j.ecolecon.2026.109318</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>整合生态经济学</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109342</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109342</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Arild Vatn</dc:creator>
-    <description>尽管取得了重要成功，生态经济学仍然是一个高度异质的领域，其特征是对经济学的定义、哲学基础以及市场与人类行为的理解存在分歧。这种内部多样性削弱了其作为新古典经济学明确替代方案的能力，也削弱了其为向可持续经济转型提供学术基础的核心目标。本文为生态经济学构建了一个连贯的基础，阐明了明确的伦理框架和对经济学是什么的独特定义。文章认为批判实在论是最合适的哲学基础，并提出将经济视为嵌入生物物理系统以及社会和政</description>
-    <category>生态经济学</category>
-    <category>批判实在论</category>
-    <category>可持续经济</category>
-    <category>新古典经济学批判</category>
-    <content:encoded><![CDATA[<h2>整合生态经济学</h2>
-<p><em>Consolidating ecological economics</em></p>
+    <title>自然灾害造成的死亡：政治竞争和媒体的作用</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109347</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109347</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Yashobanta Parida</dc:creator>
+    <description></description>
+    <category>自然灾害</category>
+    <category>政治竞争</category>
+    <category>媒体</category>
+    <category>死亡</category>
+    <content:encoded><![CDATA[<h2>自然灾害造成的死亡：政治竞争和媒体的作用</h2>
+<p><em>Fatalities from natural disasters: The role of political competition and the media</em></p>
 <ul>
 <li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：comment</li>
+<li><strong>建议关注</strong>：环境经济与政策</li>
+<li><strong>标签</strong>：自然灾害，政治竞争，媒体，死亡</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Yashobanta Parida, Joyita Roy Chowdhury, Prarthna Agarwal Goel</li>
+</ul>
+</details><p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109347">https://doi.org/10.1016/j.ecolecon.2026.109347</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>植树PES在食品供应链中的有效性：西非可可买方主导PES的生态与行为效应</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109327</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109327</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Federico Cammelli</dc:creator>
+    <description>在农业景观中植树日益被推广以增强气候韧性和碳封存，包括通过食品公司为减少供应链排放而采用的生态系统服务付费（PES）。我们提出了对一家跨国贸易商供应链中实施的植树PES的首批影响评估之一，该项目是该公司可持续食品采购政策的一部分。该计划为可可供应商农场的遮荫树种植和存活提供经济激励。我们的研究不仅评估了该干预的生态结果，还评估了其对多种行为驱动因素的影响，包括计划行为理论的要素：规范、态度和感知行</description>
+    <category>PES</category>
+    <category>植树</category>
+    <category>食品供应链</category>
+    <category>可可</category>
+    <category>科特迪瓦</category>
+    <category>行为效应</category>
+    <content:encoded><![CDATA[<h2>植树PES在食品供应链中的有效性：西非可可买方主导PES的生态与行为效应</h2>
+<p><em>The effectiveness of tree-planting PES in food supply chains: ecological and behavioral effects of a buyer-led PES in West African cocoa</em></p>
+<ul>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：生态经济学，批判实在论，可持续经济，新古典经济学批判</li>
+<li><strong>标签</strong>：PES，植树，食品供应链，可可，科特迪瓦，行为效应</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Arild Vatn¹</li>
-<li><strong>作者单位</strong>：¹Norwegian University of Life Sciences</li>
+<li><strong>作者</strong>：Federico Cammelli¹², Thomas Addoah², Constant Yves Adou Yao³, Norina Anna Furrer⁴⁵, Sami Blaise Kambire⁶⁷, Johan Six¹, Rachael Devorah Garrett²</li>
+<li><strong>作者单位</strong>：¹ETH Zurich；²Conservation Leadership Programme；³Université Félix Houphouët-Boigny；⁴Zurich University of Applied Sciences in Business Administration；⁵University of Zurich；⁶Université Nangui Abrogoua；⁷Swiss Centre for Scientific Research</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>尽管取得了重要成功，生态经济学仍然是一个高度异质的领域，其特征是对经济学的定义、哲学基础以及市场与人类行为的理解存在分歧。这种内部多样性削弱了其作为新古典经济学明确替代方案的能力，也削弱了其为向可持续经济转型提供学术基础的核心目标。本文为生态经济学构建了一个连贯的基础，阐明了明确的伦理框架和对经济学是什么的独特定义。文章认为批判实在论是最合适的哲学基础，并提出将经济视为嵌入生物物理系统以及社会和政治制度中的概念。文章拒绝新古典的理性与行为模型，主张生态经济学应在对人类行为的制度性理解基础上发展。最后，文章展示了这种重新思考的生态经济学如何能够实现更强的分析贡献，并在关于如何实现可持续未来的对话中进行更富有成效的参与。</p>
+</details><p><strong>中文摘要</strong><br>在农业景观中植树日益被推广以增强气候韧性和碳封存，包括通过食品公司为减少供应链排放而采用的生态系统服务付费（PES）。我们提出了对一家跨国贸易商供应链中实施的植树PES的首批影响评估之一，该项目是该公司可持续食品采购政策的一部分。该计划为可可供应商农场的遮荫树种植和存活提供经济激励。我们的研究不仅评估了该干预的生态结果，还评估了其对多种行为驱动因素的影响，包括计划行为理论的要素：规范、态度和感知行为控制。研究在科特迪瓦进行，该国是世界上最大的可可生产国。我们发现，PES显著增加了可可农场的种植幼苗密度和总体树木密度。然而，它并未影响自然树木的保护或辅助自然更新，表明互补性保护行为变化有限。该计划确实改善了农民的态度、感知行为控制和满意度，但未影响与植树相关的社会规范。这些结果表明，孤立实施的植树PES可以增加农场树木覆盖，但在高度毁林景观中可能不足以产生更广泛的生物多样性或碳额外性。未来的PES如果整合恢复和保护激励并利用社会规范，可能会更有效。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109342">https://doi.org/10.1016/j.ecolecon.2026.109342</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109327">https://doi.org/10.1016/j.ecolecon.2026.109327</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>揭示认知因素动态：排序、信息和先前熟悉度如何影响公众对CO2减排策略的接受度</title>
-    <link>https://doi.org/10.1016/j.reseneeco.2026.101622</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.reseneeco.2026.101622</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jiwon Kim</dc:creator>
-    <description>不利的公众舆论对实施气候减缓政策构成重大挑战。本研究利用在丹麦开展的基于调查的实验，考察了信息提供和问题排序如何影响公众对十五种CO₂减排策略的接受度，以及先前对CCS的熟悉度如何与接受度及处理效应的差异相关联。结果表明，问题排序显著影响陈述性偏好，受访者倾向于对调查中较早呈现的减缓选项表达更大的支持。这一模式更符合首因效应，而非主导性的负面锚定机制。此外，先前对CCS的熟悉度与对若干非CCS减缓</description>
-    <category>CO2减排</category>
-    <category>公众接受度</category>
-    <category>信息提供</category>
-    <category>问题排序</category>
-    <category>CCS</category>
-    <content:encoded><![CDATA[<h2>揭示认知因素动态：排序、信息和先前熟悉度如何影响公众对CO2减排策略的接受度</h2>
-<p><em>Unveiling cognitive factor dynamics: How ordering, information, and prior familiarity shape public acceptance for CO2 mitigation strategies</em></p>
+    <title>不降温的迁移：维也纳的住宅流动与持续热暴露</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109353</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109353</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Michael Friesenecker</dc:creator>
+    <description>城市热是城市中最紧迫的气候相关风险之一。然而，个体暴露和适应机会存在社会分化。住宅流动性日益被讨论为一种潜在的适应策略，但在城市内迁移是否有效减少热暴露很少被检验。我们针对维也纳（一个拥有广泛社会住房和可负担住房部门的城市）考察了这一问题。使用2011年至2020年间市内迁移的全人口登记数据，结合收入、邻里热暴露和基于租期的居住背景，我们将实际降温与不考虑热因素的重定位（尊重人们的迁移距离及其收入</description>
+    <category>城市热暴露</category>
+    <category>住宅流动</category>
+    <category>气候适应</category>
+    <category>社会分化</category>
+    <category>维也纳</category>
+    <content:encoded><![CDATA[<h2>不降温的迁移：维也纳的住宅流动与持续热暴露</h2>
+<p><em>Moving without cooling: residential mobility and persistent heat exposure in Vienna</em></p>
 <ul>
-<li><strong>期刊</strong>：Resource and Energy Economics</li>
-<li><strong>日期</strong>：2026-12-09</li>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：气候经济</li>
-<li><strong>标签</strong>：CO2减排，公众接受度，信息提供，问题排序，CCS</li>
+<li><strong>标签</strong>：城市热暴露，住宅流动，气候适应，社会分化，维也纳</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jiwon Kim¹²</li>
-<li><strong>作者单位</strong>：¹Korea Advanced Institute of Science and Technology；²Technical University of Denmark</li>
+<li><strong>作者</strong>：Michael Friesenecker¹, Thomas Neier², Thomas Thaler¹</li>
+<li><strong>作者单位</strong>：¹BOKU University；²Austrian Institute of Economic Research</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>不利的公众舆论对实施气候减缓政策构成重大挑战。本研究利用在丹麦开展的基于调查的实验，考察了信息提供和问题排序如何影响公众对十五种CO₂减排策略的接受度，以及先前对CCS的熟悉度如何与接受度及处理效应的差异相关联。结果表明，问题排序显著影响陈述性偏好，受访者倾向于对调查中较早呈现的减缓选项表达更大的支持。这一模式更符合首因效应，而非主导性的负面锚定机制。此外，先前对CCS的熟悉度与对若干非CCS减缓策略的接受度呈正相关，表明对CCS的熟悉度与对气候减缓政策的更广泛支持之间可能存在关联。然而，结果几乎没有提供系统性信息溢出效应跨减缓策略存在的证据。总体而言，研究结果强调了信息提供、问题排序和先前熟悉度在理解公众对气候减缓政策接受度方面的重要性。</p>
+</details><p><strong>中文摘要</strong><br>城市热是城市中最紧迫的气候相关风险之一。然而，个体暴露和适应机会存在社会分化。住宅流动性日益被讨论为一种潜在的适应策略，但在城市内迁移是否有效减少热暴露很少被检验。我们针对维也纳（一个拥有广泛社会住房和可负担住房部门的城市）考察了这一问题。使用2011年至2020年间市内迁移的全人口登记数据，结合收入、邻里热暴露和基于租期的居住背景，我们将实际降温与不考虑热因素的重定位（尊重人们的迁移距离及其收入群体的居住地理）进行基准比较。住宅迁移仅在所有收入群体中边际地减少了热暴露，离开最热邻里的迁移者中有56%至60%最终又进入这些邻里。这种持续暴露在很大程度上与空间聚集的热景观中的短距离迁移一致。尽管高收入迁移者实现了稍多的降温，但这些差异在绝对意义上仍然很小，且其部分优势反映了现有的居住地理。尽管不同居住背景的热暴露存在显著差异，我们几乎没有发现迁移者留在租期相似邻里的证据超出其迁移距离的预测，也没有发现最低收入迁移者不成比例地进入更凉爽的社会住房主导背景。我们的研究结果表明，即使在一个相对包容的住房体系中，住宅流动性也能再现现有的热暴露模式，强调了在人们已经居住的地方改善热条件和适应机会的重要性。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.reseneeco.2026.101622">https://doi.org/10.1016/j.reseneeco.2026.101622</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>洪水保险是否帮助社区从洪水中恢复？</title>
-    <link>https://doi.org/10.1016/j.jeem.2026.103455</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.jeem.2026.103455</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Sebastien Box-Couillard</dc:creator>
-    <description>本研究探讨洪水保险对洪水后房价的影响。利用一种使用同伴洪水暴露的移位-份额工具变量法，我们发现，在人口普查区，每套单户住宅的洪水保险索赔每增加1000美元，哈维飓风后的房价上涨1.40%（平均房屋上涨3576美元），部分抵消了与洪水相关的价格下跌。通过邻里溢出效应，即使没有遭受洪水的房屋在哈维飓风后也会因缺乏保险赔付而贬值，但一旦当地索赔达到中位数水平，这种下降基本被消除——这表明未受洪水影响的房</description>
-    <category>洪水保险</category>
-    <category>房价</category>
-    <category>哈维飓风</category>
-    <category>邻里溢出效应</category>
-    <category>NFIP</category>
-    <content:encoded><![CDATA[<h2>洪水保险是否帮助社区从洪水中恢复？</h2>
-<p><em>Does flood insurance help neighborhoods recover from flooding?</em></p>
-<ul>
-<li><strong>期刊</strong>：Journal of Environmental Economics and Management</li>
-<li><strong>日期</strong>：2026-12-08</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：洪水保险，房价，哈维飓风，邻里溢出效应，NFIP</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Sebastien Box-Couillard¹, Yilan Xu²</li>
-<li><strong>作者单位</strong>：¹University of Saskatchewan；²University of Illinois Urbana-Champaign</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本研究探讨洪水保险对洪水后房价的影响。利用一种使用同伴洪水暴露的移位-份额工具变量法，我们发现，在人口普查区，每套单户住宅的洪水保险索赔每增加1000美元，哈维飓风后的房价上涨1.40%（平均房屋上涨3576美元），部分抵消了与洪水相关的价格下跌。通过邻里溢出效应，即使没有遭受洪水的房屋在哈维飓风后也会因缺乏保险赔付而贬值，但一旦当地索赔达到中位数水平，这种下降基本被消除——这表明未受洪水影响的房屋受益于保险注入邻里的流动性。我们进一步发现，弱势社区从洪水保险索赔中获益更大，并提供初步证据表明，保险覆盖良好的地区止赎房产更少，房屋翻新更多。资本化住房价值的增加相当于国家洪水保险计划（NFIP）支付的哈维相关索赔总额的约50%。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.jeem.2026.103455">https://doi.org/10.1016/j.jeem.2026.103455</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>理解碳泄漏</title>
-    <link>https://doi.org/10.1016/j.jeem.2026.103457</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.jeem.2026.103457</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Christoph Böhringer</dc:creator>
-    <description>碳泄漏是设计旨在减少全球排放的单边气候政策时的关键问题。为评估基于产出的补贴或边境碳调整在应对碳泄漏方面的成本效益，理解导致泄漏的基本机制至关重要。我们对泄漏的两条主要渠道——化石燃料市场渠道和竞争力渠道——进行了理论分析。我们表明，这两条渠道相互强化。此外，我们发现，尽管通过化石燃料市场渠道的泄漏随燃料供给弹性增加而减少、随燃料需求弹性增加而增加，但竞争力渠道的情况则相反。我们表明，基于产出的补</description>
-    <category>碳泄漏</category>
-    <category>单边气候政策</category>
-    <category>边境碳调整</category>
-    <category>基于产出的补贴</category>
-    <category>可计算一般均衡</category>
-    <content:encoded><![CDATA[<h2>理解碳泄漏</h2>
-<p><em>Understanding carbon leakage</em></p>
-<ul>
-<li><strong>期刊</strong>：Journal of Environmental Economics and Management</li>
-<li><strong>日期</strong>：2026-12-08</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：碳泄漏，单边气候政策，边境碳调整，基于产出的补贴，可计算一般均衡</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Christoph Böhringer, Knut Einar Rosendahl</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>碳泄漏是设计旨在减少全球排放的单边气候政策时的关键问题。为评估基于产出的补贴或边境碳调整在应对碳泄漏方面的成本效益，理解导致泄漏的基本机制至关重要。我们对泄漏的两条主要渠道——化石燃料市场渠道和竞争力渠道——进行了理论分析。我们表明，这两条渠道相互强化。此外，我们发现，尽管通过化石燃料市场渠道的泄漏随燃料供给弹性增加而减少、随燃料需求弹性增加而增加，但竞争力渠道的情况则相反。我们表明，基于产出的补贴和边境碳调整在应对碳泄漏方面的有效性随燃料供给弹性增加而增加，随燃料需求弹性增加而减少。我们使用一个更复杂的全球多部门、多区域可计算一般均衡模型对简化理论分析进行数值模拟补充，以量化单边气候政策设计对欧盟的影响。模拟结果表明，除非燃料供给弹性相当高且燃料需求弹性相当低，否则通过化石燃料渠道的泄漏主导通过竞争力渠道的泄漏。此外，我们发现，化石燃料需求弹性越低，用基于产出的补贴或边境碳调整补充单边排放定价所带来的全球成本效益收益就越大。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.jeem.2026.103457">https://doi.org/10.1016/j.jeem.2026.103457</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109353">https://doi.org/10.1016/j.ecolecon.2026.109353</a></li>
 </ul>
 ]]></content:encoded>
   </item>

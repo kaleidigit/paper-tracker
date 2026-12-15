@@ -8,1412 +8,899 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/combined.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>海上燃料电池智能健康管理：融合电化学阻抗谱与机器学习的路线图</title>
-    <link>https://doi.org/10.1039/d5ee05815e</link>
-    <guid isPermaLink="false">https://doi.org/10.1039/d5ee05815e</guid>
+    <title>基于跨领域预训练视觉模型的无人工标注大规模退役电池自动化筛选</title>
+    <link>https://doi.org/10.1039/d6ee06163j</link>
+    <guid isPermaLink="false">https://doi.org/10.1039/d6ee06163j</guid>
     <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    <dc:creator>Yichao Hu</dc:creator>
-    <description>海上航运的脱碳取决于氢燃料电池在恶劣海洋环境中的可靠运行。</description>
-    <category>海上燃料电池</category>
-    <category>健康管理</category>
-    <category>电化学阻抗谱</category>
-    <category>机器学习</category>
-    <category>航运脱碳</category>
-    <content:encoded><![CDATA[<h2>海上燃料电池智能健康管理：融合电化学阻抗谱与机器学习的路线图</h2>
-<p><em>Intelligent health management for maritime fuel cells: a roadmap integrating electrochemical impedance spectroscopy and machine learning</em></p>
+    <dc:creator>Haoxiang Tian</dc:creator>
+    <description>锂离子电池的大规模退役催生了对经济高效筛选技术的迫切需求，以支持循环资源利用和供应链安全。然而，工业规模的退役电池自动化筛选仍面临挑战。本文提出一种无需人工标注的自动化筛选方法，利用跨领域预训练视觉模型实现大规模退役电池的高效分类与评估。</description>
+    <category>battery recycling</category>
+    <category>retired batteries</category>
+    <category>automated screening</category>
+    <category>computer vision</category>
+    <category>circular resource utilization</category>
+    <content:encoded><![CDATA[<h2>基于跨领域预训练视觉模型的无人工标注大规模退役电池自动化筛选</h2>
+<p><em>Automated screening of large-scale retired batteries without manual labeling via a pretrained vision model beyond the battery domain</em></p>
 <ul>
 <li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
 <li><strong>日期</strong>：2027-01-01</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（氢能与燃料电池）</li>
-<li><strong>标签</strong>：海上燃料电池，健康管理，电化学阻抗谱，机器学习，航运脱碳</li>
+<li><strong>建议关注</strong>：资源循环组（资源回收与再利用、循环经济）</li>
+<li><strong>标签</strong>：battery recycling，retired batteries，automated screening，computer vision，circular resource utilization</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yichao Hu¹, Qi Wang¹, Zheng Chang¹², Jinshu Lu¹, Jing Ma¹, Yating Chang, Li Wang², Xiangming He²</li>
-<li><strong>作者单位</strong>：¹Zhejiang Ocean University；²Tsinghua University</li>
+<li><strong>作者</strong>：Haoxiang Tian, Yining Tang, Shengyu Tao, Chunqiu Xia, Zhenglong Lin, Minyan Lu, Jianguo Zhu, Huadong Mo</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>海上航运的脱碳取决于氢燃料电池在恶劣海洋环境中的可靠运行。</p>
+</details><p><strong>中文摘要</strong><br>锂离子电池的大规模退役催生了对经济高效筛选技术的迫切需求，以支持循环资源利用和供应链安全。然而，工业规模的退役电池自动化筛选仍面临挑战。本文提出一种无需人工标注的自动化筛选方法，利用跨领域预训练视觉模型实现大规模退役电池的高效分类与评估。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d5ee05815e">https://doi.org/10.1039/d5ee05815e</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee06163j">https://doi.org/10.1039/d6ee06163j</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>解锁锂的能量潜力：从可充电电池到未来核技术</title>
-    <link>https://doi.org/10.1039/d6ee03222b</link>
-    <guid isPermaLink="false">https://doi.org/10.1039/d6ee03222b</guid>
-    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    <dc:creator>Yu-Hui Zhu</dc:creator>
-    <description>锂的能量潜力在（电）化学存储以及未来核裂变和核聚变应用中得到了重新评估。</description>
-    <category>锂</category>
-    <category>可充电电池</category>
-    <category>核能</category>
-    <category>能量存储</category>
-    <content:encoded><![CDATA[<h2>解锁锂的能量潜力：从可充电电池到未来核技术</h2>
-<p><em>Unlocking the energy potential of lithium: from rechargeable batteries to future nuclear technologies</em></p>
-<ul>
-<li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
-<li><strong>日期</strong>：2027-01-01</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（储能与电池）</li>
-<li><strong>标签</strong>：锂，可充电电池，核能，能量存储</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yu-Hui Zhu¹²³⁴, YuGuo GUO¹²³⁴, Sen Xin¹²³⁴</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Beijing National Laboratory for Molecular Sciences；³Institute of Chemistry；⁴University of Chinese Academy of Sciences</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>锂的能量潜力在（电）化学存储以及未来核裂变和核聚变应用中得到了重新评估。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee03222b">https://doi.org/10.1039/d6ee03222b</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>闭合氯平衡约束从电池到工艺水平的直接海水电解</title>
-    <link>https://doi.org/10.1039/d6ee07019a</link>
-    <guid isPermaLink="false">https://doi.org/10.1039/d6ee07019a</guid>
-    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    <dc:creator>Benjamin Janotta</dc:creator>
-    <description>为了稳定运行，直接海水电解必须清除氯化物，这会消耗KOH，而穿过膜的氯化物会分裂电极pH。这些效应加在一起，比先对海水进行脱盐成本更高。</description>
-    <category>海水电解</category>
-    <category>氯平衡</category>
-    <category>制氢</category>
-    <category>脱盐</category>
-    <category>成本分析</category>
-    <content:encoded><![CDATA[<h2>闭合氯平衡约束从电池到工艺水平的直接海水电解</h2>
-<p><em>Closing the chloride balance constrains direct seawater electrolysis from the cell to process level</em></p>
-<ul>
-<li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
-<li><strong>日期</strong>：2027-01-01</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（氢能与燃料电池）</li>
-<li><strong>标签</strong>：海水电解，氯平衡，制氢，脱盐，成本分析</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Benjamin Janotta¹, Thanh-Khiet Tran², Jenn‐Kun Kuo², Hermann Tempel¹, Rüdiger-A. Eichel¹³</li>
-<li><strong>作者单位</strong>：¹Forschungszentrum Jülich；²National Sun Yat-sen University；³RWTH Aachen University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>为了稳定运行，直接海水电解必须清除氯化物，这会消耗KOH，而穿过膜的氯化物会分裂电极pH。这些效应加在一起，比先对海水进行脱盐成本更高。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee07019a">https://doi.org/10.1039/d6ee07019a</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>无阳极钠金属电池基准测试：钠库存核算与最低报告标准</title>
-    <link>https://doi.org/10.1039/d6ee05975a</link>
-    <guid isPermaLink="false">https://doi.org/10.1039/d6ee05975a</guid>
-    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    <dc:creator>Sarah Aboubakr</dc:creator>
-    <description>钠库存核算将电解质化学、电极设计和循环协议联系起来，为无阳极钠金属电池建立一致的基准和最低报告标准。</description>
-    <content:encoded><![CDATA[<h2>无阳极钠金属电池基准测试：钠库存核算与最低报告标准</h2>
-<p><em>Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards</em></p>
-<ul>
-<li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
-<li><strong>日期</strong>：2027-01-01</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Sarah Aboubakr¹, Anweshi Dewan¹, Darsi Rambabu², Alexandru Rizoiu¹³, Adnana Zaulet¹, Robert Markowski², Alexandru Vlad¹², Mihaela Ramona Buga¹²</li>
-<li><strong>作者单位</strong>：¹Institutul National de Cercetare Dezvoltare pentru Tehnologii Criogenice si Izotopice；²UCLouvain；³Universitatea Națională de Știință și Tehnologie Politehnica București</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>钠库存核算将电解质化学、电极设计和循环协议联系起来，为无阳极钠金属电池建立一致的基准和最低报告标准。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee05975a">https://doi.org/10.1039/d6ee05975a</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>气候变暖加速喜马拉雅河流蜿蜒</title>
-    <link>https://doi.org/10.59717/j.xinn-geo.2026.100269</link>
-    <guid isPermaLink="false">https://doi.org/10.59717/j.xinn-geo.2026.100269</guid>
-    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    <dc:creator>Chao Wang</dc:creator>
-    <description></description>
-    <content:encoded><![CDATA[<h2>气候变暖加速喜马拉雅河流蜿蜒</h2>
-<p><em>Accelerating Himalayan river meandering in a warming climate</em></p>
-<ul>
-<li><strong>期刊</strong>：The Innovation Geoscience</li>
-<li><strong>日期</strong>：2027-01-01</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Chao Wang¹²³, Heng Zhang¹²³, Lei Wang¹²³, Huasheng Dong¹²³</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Institute of Tibetan Plateau Research；³University of Chinese Academy of Sciences</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.59717/j.xinn-geo.2026.100269">https://doi.org/10.59717/j.xinn-geo.2026.100269</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>G20如何支持灾害韧性建设</title>
-    <link>https://www.nature.com/articles/d41586-026-04039-2</link>
-    <guid isPermaLink="false">doi:10.1038/d41586-026-04039-2</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Hussam Mahmoud</dc:creator>
-    <description>开发量化和评估韧性的系统，可以帮助投资者支持有效的适应项目，以保护社区。</description>
-    <category>灾害韧性</category>
-    <category>气候适应</category>
-    <category>投资者支持</category>
-    <category>韧性评估</category>
-    <category>G20</category>
-    <content:encoded><![CDATA[<h2>G20如何支持灾害韧性建设</h2>
-<p><em>How the G20 can support disaster resilience</em></p>
+    <title>AI数据中心必须考虑季节性水资源压力</title>
+    <link>https://www.nature.com/articles/d41586-026-04087-8</link>
+    <guid isPermaLink="false">doi:10.1038/d41586-026-04087-8</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ran Xu</dc:creator>
+    <description>AI数据中心必须考虑季节性水资源压力。</description>
+    <category>AI data centers</category>
+    <category>water stress</category>
+    <category>seasonal water scarcity</category>
+    <category>water consumption</category>
+    <category>sustainability</category>
+    <content:encoded><![CDATA[<h2>AI数据中心必须考虑季节性水资源压力</h2>
+<p><em>AI data centres must account for seasonal water stress</em></p>
 <ul>
 <li><strong>期刊</strong>：Nature</li>
-<li><strong>日期</strong>：2026-12-14</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：经济学组（可持续金融与ESG、气候政策评估）</li>
-<li><strong>标签</strong>：灾害韧性，气候适应，投资者支持，韧性评估，G20</li>
+<li><strong>日期</strong>：2026-12-15</li>
+<li><strong>类型</strong>：correspondence</li>
+<li><strong>建议关注</strong>：矿产生态组（水环境与水处理）</li>
+<li><strong>标签</strong>：AI data centers，water stress，seasonal water scarcity，water consumption，sustainability</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Hussam Mahmoud</li>
+<li><strong>作者</strong>：Ran Xu, Shuai Han, Rongrong Dai</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>开发量化和评估韧性的系统，可以帮助投资者支持有效的适应项目，以保护社区。</p>
+</details><p><strong>中文摘要</strong><br>AI数据中心必须考虑季节性水资源压力。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：doi:10.1038/d41586-026-04039-2</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/d41586-026-04039-2">https://www.nature.com/articles/d41586-026-04039-2</a></li>
+<li><strong>DOI</strong>：doi:10.1038/d41586-026-04087-8</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/d41586-026-04087-8">https://www.nature.com/articles/d41586-026-04087-8</a></li>
 </ul>
-<p><strong>主图</strong><br><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-04039-2/d41586-026-04039-2_54072794.jpg" alt=""></p>
 ]]></content:encoded>
   </item>
   <item>
-    <title>吃、射杀还是放任：我们应如何应对入侵物种？</title>
-    <link>https://www.nature.com/articles/d41586-026-04037-4</link>
-    <guid isPermaLink="false">doi:10.1038/d41586-026-04037-4</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Dolly Jørgensen</dc:creator>
-    <description>学者和活动家长期以来一直在争论是否以及如何防止非本地动植物破坏栖息地。一本新书表明，目前仍没有明确答案。</description>
-    <category>invasive species</category>
-    <category>biodiversity</category>
-    <category>habitat management</category>
-    <content:encoded><![CDATA[<h2>吃、射杀还是放任：我们应如何应对入侵物种？</h2>
-<p><em>Eat, shoot or leave: how should we handle invasive species?</em></p>
+    <title>热带深对流观测到的日循环变化放大地表增暖</title>
+    <link>https://www.nature.com/articles/s41561-026-02153-4</link>
+    <guid isPermaLink="false">doi:10.1038/s41561-026-02153-4</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jakob Deutloff</dc:creator>
+    <description>如果云从白天转向夜晚，这将放大地表增暖，因为地表吸收的太阳辐射增加，然而与云日循环变化相关的气候反馈在很大程度上被忽视了。最近的理想化模拟预测，热带深对流会因地表增暖而部分从白天转向夜晚，产生一种此前未被认识到的正反馈。在此，我们检验这种反馈是否得到观测支持。我们利用25年卫星观测中的内部变率和45年再分析数据中的长期趋势，分析了深对流产生的云的日循环如何响应地表增暖。我们发现，深对流产生的云在陆</description>
+    <category>cloud feedback</category>
+    <category>diurnal cycle</category>
+    <category>deep convection</category>
+    <category>surface warming</category>
+    <category>climate feedback</category>
+    <content:encoded><![CDATA[<h2>热带深对流观测到的日循环变化放大地表增暖</h2>
+<p><em>Surface warming amplified by observed diurnal cycle change in tropical deep convection</em></p>
 <ul>
-<li><strong>期刊</strong>：Nature</li>
-<li><strong>日期</strong>：2026-12-14</li>
-<li><strong>类型</strong>：review</li>
+<li><strong>期刊</strong>：Nature Geoscience</li>
+<li><strong>日期</strong>：2026-12-15</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
+<li><strong>标签</strong>：cloud feedback，diurnal cycle，deep convection，surface warming，climate feedback</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jakob Deutloff¹²³, Stefan A. Buehler¹², Julia M. Windmiller⁴, Ann Kristin Naumann⁵</li>
+<li><strong>作者单位</strong>：¹Earth System Sciences, Atmospheric Science, University of Hamburg, Hamburg, Germany；²Earth and Society Research Hub (ESRAH), Hamburg, Germany；³International Max Planck Research School on Earth System Modelling (IMPRS-ESM), Hamburg, Germany；⁴Monash University, Melbourne, Australia；⁵Ludwig-Maximilians-Universität in Munich, Munich, Germany</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>如果云从白天转向夜晚，这将放大地表增暖，因为地表吸收的太阳辐射增加，然而与云日循环变化相关的气候反馈在很大程度上被忽视了。最近的理想化模拟预测，热带深对流会因地表增暖而部分从白天转向夜晚，产生一种此前未被认识到的正反馈。在此，我们检验这种反馈是否得到观测支持。我们利用25年卫星观测中的内部变率和45年再分析数据中的长期趋势，分析了深对流产生的云的日循环如何响应地表增暖。我们发现，深对流产生的云在陆地和海洋上空都部分地从白天转向夜晚。由此导致的白天云量减少构成一种正反馈，增加了先前对总云反馈的估计。总体而言，我们的结果证实，热带深对流日循环的变化会放大地表增暖。在增暖条件下，与深对流相关的热带云转向夜晚。这种从反射入射太阳辐射的白天云向夜晚云的转变产生了一种正反馈，放大了地表增暖。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：doi:10.1038/s41561-026-02153-4</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41561-026-02153-4">https://www.nature.com/articles/s41561-026-02153-4</a></li>
+</ul>
+<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41561-026-02153-4/MediaObjects/41561_2026_2153_Fig1_HTML.png" alt=""></p>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>北半球沿海有害藻华向极地重新分布</title>
+    <link>https://www.nature.com/articles/s41559-026-03255-3</link>
+    <guid isPermaLink="false">doi:10.1038/s41559-026-03255-3</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Lian Feng</dc:creator>
+    <description>有害藻华（HABs）对全球沿海生态系统、渔业和公共卫生构成重大威胁，然而其在气候变化下的全球演变轨迹仍不确定。本文利用2003年至2022年的每日卫星影像，并对照现场记录进行验证，生成了一份全球一致性的评估，记录了已发现有害藻华或潜在有害浓度藻华物种的区域——以下称为“易发HAB”区域或事件。我们发现，HAB易发事件并未出现显著的全球性增加，而是发生了纬度不对称的重组。HAB易发事件的发生率在中高</description>
+    <category>harmful algal bloom</category>
+    <category>climate change</category>
+    <category>poleward shift</category>
+    <category>coastal ecosystem</category>
+    <category>satellite monitoring</category>
+    <content:encoded><![CDATA[<h2>北半球沿海有害藻华向极地重新分布</h2>
+<p><em>Poleward redistribution of coastal harmful algal blooms in the Northern Hemisphere</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Ecology &amp; Evolution</li>
+<li><strong>日期</strong>：2026-12-15</li>
+<li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：invasive species，biodiversity，habitat management</li>
+<li><strong>标签</strong>：harmful algal bloom，climate change，poleward shift，coastal ecosystem，satellite monitoring</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Dolly Jørgensen</li>
+<li><strong>作者</strong>：Lian Feng¹, Guobin Yu², Yanhui Dai³, Donald M. Anderson⁴, Yun Li⁵, R. Iestyn Woolway⁶</li>
+<li><strong>作者单位</strong>：¹State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Wuhan, China；²School of Environmental Science and Engineering, Southern University of Science and Technology, Shenzhen, China；³School of Geography, Nanjing Normal University, Nanjing, China；⁴Woods Hole Oceanographic Institution, Woods Hole, USA；⁵School of Marine Science and Policy, University of Delaware, Lewes, USA；⁶School of Ocean Sciences, Bangor University, Bangor, UK</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>学者和活动家长期以来一直在争论是否以及如何防止非本地动植物破坏栖息地。一本新书表明，目前仍没有明确答案。</p>
+</details><p><strong>中文摘要</strong><br>有害藻华（HABs）对全球沿海生态系统、渔业和公共卫生构成重大威胁，然而其在气候变化下的全球演变轨迹仍不确定。本文利用2003年至2022年的每日卫星影像，并对照现场记录进行验证，生成了一份全球一致性的评估，记录了已发现有害藻华或潜在有害浓度藻华物种的区域——以下称为“易发HAB”区域或事件。我们发现，HAB易发事件并未出现显著的全球性增加，而是发生了纬度不对称的重组。HAB易发事件的发生率在中高北纬地区增加，而在许多低纬度系统中下降。因此，北半球的分布中心以+14.6公里/年的速度向北移动，而非HAB藻华则未显示出显著移动。在分析的南半球沿海区域中，未检测到类似半球尺度的移动。这些空间重组与区域变暖和有利于HAB发展的中尺度营养盐路径密切相关。我们的结果表明，气候变化可能正在重塑全球HAB易发事件的地理格局，扩大了对某些温带和极地生态系统的潜在暴露，同时降低了在许多热带地区的优势度。这一全球HAB易发事件数据集为预警系统提供了可扩展的框架，并为地球系统对沿海生态系统变化的预测提供了新的约束。利用20年的卫星影像，本研究揭示了沿海水域有害藻华正在被重新分布。在北半球，藻华分布中心以每年约15公里的速度向北移动，扩大了对温带和极地生态系统的潜在暴露。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：doi:10.1038/d41586-026-04037-4</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/d41586-026-04037-4">https://www.nature.com/articles/d41586-026-04037-4</a></li>
+<li><strong>DOI</strong>：doi:10.1038/s41559-026-03255-3</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41559-026-03255-3">https://www.nature.com/articles/s41559-026-03255-3</a></li>
 </ul>
-<p><strong>主图</strong><br><img src="https://media.nature.com/lw1200/magazine-assets/d41586-026-04037-4/d41586-026-04037-4_54072056.jpg" alt=""></p>
+<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41559-026-03255-3/MediaObjects/41559_2026_3255_Fig1_HTML.png" alt=""></p>
 ]]></content:encoded>
   </item>
   <item>
-    <title>消费者控制能源资源的韧性影响</title>
-    <link>https://www.nature.com/articles/s41560-026-02176-6</link>
-    <guid isPermaLink="false">doi:10.1038/s41560-026-02176-6</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Anna Bruce</dc:creator>
-    <description>澳大利亚屋顶太阳能和家用电池的快速普及为电力系统韧性带来机遇与挑战，引发了关于控制权和公平性的新紧张关系。澳大利亚的经验为快速电气化电力系统中分布式能源资源的技术和治理挑战提供了借鉴。</description>
-    <category>rooftop solar</category>
-    <category>home battery</category>
-    <category>distributed energy resources</category>
-    <category>power system resilience</category>
-    <category>governance</category>
-    <category>Australia</category>
-    <content:encoded><![CDATA[<h2>消费者控制能源资源的韧性影响</h2>
-<p><em>Resilience implications of consumer control of energy resources</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Energy</li>
-<li><strong>日期</strong>：2026-12-14</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：油气-电力组（电力系统与电网、储能与电池、光伏与太阳能）</li>
-<li><strong>标签</strong>：rooftop solar，home battery，distributed energy resources，power system resilience，governance，Australia</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Anna Bruce¹², Mike Roberts¹², Baran Yildiz¹²</li>
-<li><strong>作者单位</strong>：¹Collaboration on Energy and Environmental Markets, UNSW Sydney, Sydney, Australia；²School of Photovoltaic and Renewable Energy Engineering, UNSW Sydney, Sydney, Australia</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>澳大利亚屋顶太阳能和家用电池的快速普及为电力系统韧性带来机遇与挑战，引发了关于控制权和公平性的新紧张关系。澳大利亚的经验为快速电气化电力系统中分布式能源资源的技术和治理挑战提供了借鉴。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1038/s41560-026-02176-6</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41560-026-02176-6">https://www.nature.com/articles/s41560-026-02176-6</a></li>
-</ul>
-<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41560-026-02176-6/MediaObjects/41560_2026_2176_Fig1_HTML.png" alt=""></p>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>Nighttime heat drives nonlinear milk yield losses and economic costs across US dairy systems</title>
-    <link>https://www.nature.com/articles/s43016-026-01472-4</link>
-    <guid isPermaLink="false">doi:10.1038/s43016-026-01472-4</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Eunkyoung Choi</dc:creator>
-    <description>Climate change threatens dairy production, yet understanding of the associated risks is limited by coarse yield data or simplified models. Here we address this gap by analysing 155 million test-day mi</description>
-    <content:encoded><![CDATA[<h2>Nighttime heat drives nonlinear milk yield losses and economic costs across US dairy systems</h2>
+    <title>中国净零食品系统可通过适度饮食转变实现</title>
+    <link>https://www.nature.com/articles/s43016-026-01478-y</link>
+    <guid isPermaLink="false">doi:10.1038/s43016-026-01478-y</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Lei Feng</dc:creator>
+    <description>食品系统脱碳对于实现气候目标至关重要，然而许多拟议策略依赖于可能难以大规模实现的剧烈饮食改变。在此，我们使用一个针对中国的动态省级建模框架，该框架整合了包括土地管理在内的整个食品供应链上的策略，评估了在中国膳食指南（CDG）下实现净零排放食品系统是否可能。与EAT-Lancet饮食和素食饮食相比，CDG饮食更贴近当前的饮食模式，表明其具有更大的广泛采用潜力。我们发现，即使部分采用CDG饮食，若结合</description>
+    <category>food system</category>
+    <category>net-zero</category>
+    <category>dietary shift</category>
+    <category>China</category>
+    <category>decarbonization</category>
+    <category>land-based carbon removal</category>
+    <content:encoded><![CDATA[<h2>中国净零食品系统可通过适度饮食转变实现</h2>
+<p><em>Net-zero food systems in China are possible with moderate dietary shifts</em></p>
 <ul>
 <li><strong>期刊</strong>：Nature Food</li>
-<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>日期</strong>：2026-12-15</li>
 <li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：SDG-建模组（脱碳路径与情景）</li>
+<li><strong>标签</strong>：food system，net-zero，dietary shift，China，decarbonization，land-based carbon removal</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Eunkyoung Choi¹, Frances V. Davenport², Ziyi Lin³, Ariel Ortiz-Bobea³⁴, Kristan F. Reed⁵, Ermias Kebreab⁶, Nathaniel D. Mueller¹⁷</li>
-<li><strong>作者单位</strong>：¹Department of Ecosystem Science and Sustainability, Colorado State University, Fort Collins, USA；²Department of Civil and Environmental Engineering, Colorado State University, Fort Collins, USA；³Charles H. Dyson School of Applied Economics and Management, Cornell University, Ithaca, USA；⁴Jeb E. Brooks School of Public Policy, Cornell University, Ithaca, USA；⁵KER Consulting, Sault Sainte Marie, USA；⁶Department of Animal Science, University of California, Davis, Davis, USA；⁷Department of Soil and Crop Sciences, Colorado State University, Fort Collins, USA</li>
+<li><strong>作者</strong>：Lei Feng¹², Yi Gong¹³, Haofeng Xu¹, Christopher B. Barrett⁴, Yi Yang¹⁵</li>
+<li><strong>作者单位</strong>：¹Key Laboratory of the Three Gorges Reservoir Region’s Eco-Environment, Ministry of Education, Chongqing University, Chongqing, P. R. China；²Wild Energy Center, Energy and Efficiency Institute, University of California, Davis, USA；³Department of Ecology, Evolution, and Behavior, University of Minnesota, St Paul, USA；⁴Charles H. Dyson School of Applied Economics and Management, Cornell University, Ithaca, USA；⁵Institute of Advanced Interdisciplinary Studies, Chongqing University, Chongqing, P. R. China</li>
 </ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1038/s43016-026-01472-4</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s43016-026-01472-4">https://www.nature.com/articles/s43016-026-01472-4</a></li>
-</ul>
-<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43016-026-01472-4/MediaObjects/43016_2026_1472_Fig1_HTML.png" alt=""></p>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>全球沿海填海动态及其对生物多样性和蓝碳的影响</title>
-    <link>https://doi.org/10.1038/s41467-026-81134-y</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-81134-y</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Qian Zhang</dc:creator>
-    <description>沿海填海造地将海洋区域转化为人工土地，以适应城市化，对脆弱的沿海生态系统构成严重威胁。然而，这些填海活动的全球格局、时间轨迹和生态后果仍知之甚少。在这里，我们利用长期卫星观测，绘制了1985年至2020年全球沿海填海的高分辨率动态，并评估了它们对生物多样性和碳储量的影响。我们显示总填海面积为14,902平方公里（95%置信区间：14,192-15,612），广泛分布于103个沿海国家，并在过去35</description>
-    <category>coastal reclamation</category>
-    <category>biodiversity</category>
-    <category>blue carbon</category>
-    <category>land use change</category>
-    <category>satellite observation</category>
-    <content:encoded><![CDATA[<h2>全球沿海填海动态及其对生物多样性和蓝碳的影响</h2>
-<p><em>Global dynamics of coastal reclamation and its impact on biodiversity and blue carbon</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-13</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）</li>
-<li><strong>标签</strong>：coastal reclamation，biodiversity，blue carbon，land use change，satellite observation</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Qian Zhang¹², Zhen Zhang³, Christian Otto⁴, Yangfan Li¹²</li>
-<li><strong>作者单位</strong>：¹Xiamen University；²State Key Laboratory of Marine Environmental Science；³Tulane University；⁴Potsdam Institute for Climate Impact Research</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>沿海填海造地将海洋区域转化为人工土地，以适应城市化，对脆弱的沿海生态系统构成严重威胁。然而，这些填海活动的全球格局、时间轨迹和生态后果仍知之甚少。在这里，我们利用长期卫星观测，绘制了1985年至2020年全球沿海填海的高分辨率动态，并评估了它们对生物多样性和碳储量的影响。我们显示总填海面积为14,902平方公里（95%置信区间：14,192-15,612），广泛分布于103个沿海国家，并在过去35年中呈现持续增长趋势。港口开发（33%）和水产养殖（32%）被确定为主要驱动因素。沿海填海已与11%（8%-13%）的全球受威胁物种栖息地重叠，并导致估计109（89-128）Tg碳储量的损失。我们的研究结果揭示了人类向海洋扩张的印记，并为生物多样性保护和蓝碳管理提供了宝贵指导。</p>
+</details><p><strong>中文摘要</strong><br>食品系统脱碳对于实现气候目标至关重要，然而许多拟议策略依赖于可能难以大规模实现的剧烈饮食改变。在此，我们使用一个针对中国的动态省级建模框架，该框架整合了包括土地管理在内的整个食品供应链上的策略，评估了在中国膳食指南（CDG）下实现净零排放食品系统是否可能。与EAT-Lancet饮食和素食饮食相比，CDG饮食更贴近当前的饮食模式，表明其具有更大的广泛采用潜力。我们发现，即使部分采用CDG饮食，若结合更广泛的供给侧措施（包括能源系统脱碳和产量提升）以及将闲置农业用地用于基于土地的碳移除，也有助于在2060年前实现净零排放。我们的研究强调需要考虑饮食转变的可行性，以及采取综合策略实现食品系统脱碳的重要性。食品系统脱碳通常被认为需要重大的饮食改变。然而，对中国食品系统的全供应链分析表明，适度的饮食转变，配合供给侧减缓措施和基于土地的碳移除，可以实现净零排放。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-81134-y">https://doi.org/10.1038/s41467-026-81134-y</a></li>
+<li><strong>DOI</strong>：doi:10.1038/s43016-026-01478-y</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s43016-026-01478-y">https://www.nature.com/articles/s43016-026-01478-y</a></li>
 </ul>
+<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43016-026-01478-y/MediaObjects/43016_2026_1478_Fig1_HTML.png" alt=""></p>
 ]]></content:encoded>
   </item>
   <item>
-    <title>风险感知优化协调中国小麦系统的生产力与可持续性</title>
-    <link>https://doi.org/10.1038/s41467-026-80496-7</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80496-7</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Huimin Zhuang</dc:creator>
-    <description>协调作物生产与环境可持续性仍然是全球农业的核心挑战，尤其是在中国小麦种植等以小农户为主的系统中。传统优化通常以理论最优为目标，而忽视了农民对产量损失的厌恶。在这里，我们开发了一个以农民为导向的优化框架，整合作物模型、进化算法和机器学习，共同优化氮和水管理。使用从收益导向（T+10%，T+5%）到损失容忍（T-5%，T-10%）的不同产量变化阈值，我们的方法释放了可观的环境协同效益：产量中性的T0策</description>
-    <category>小麦系统</category>
-    <category>氮管理</category>
-    <category>水管理</category>
-    <category>可持续集约化</category>
-    <category>风险感知</category>
-    <category>中国农业</category>
-    <content:encoded><![CDATA[<h2>风险感知优化协调中国小麦系统的生产力与可持续性</h2>
-<p><em>Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-13</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（土地利用与农业）</li>
-<li><strong>标签</strong>：小麦系统，氮管理，水管理，可持续集约化，风险感知，中国农业</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Huimin Zhuang¹², Zhao Zhang¹², Jialu Xu¹², Liangliang Zhang³, Xinyu Wu¹², Z.-C. Zhang¹², Han Wang¹², Jichong Han¹², Shaokun Li¹², Sichang Li¹², S. Jin¹², Fulu Tao⁴⁵⁶</li>
-<li><strong>作者单位</strong>：¹Beijing Normal University；²Beijing Normal University, Zhuhai；³Peking University；⁴Chinese Academy of Sciences；⁵Institute of Geographic Sciences and Natural Resources Research；⁶University of Chinese Academy of Sciences</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>协调作物生产与环境可持续性仍然是全球农业的核心挑战，尤其是在中国小麦种植等以小农户为主的系统中。传统优化通常以理论最优为目标，而忽视了农民对产量损失的厌恶。在这里，我们开发了一个以农民为导向的优化框架，整合作物模型、进化算法和机器学习，共同优化氮和水管理。使用从收益导向（T+10%，T+5%）到损失容忍（T-5%，T-10%）的不同产量变化阈值，我们的方法释放了可观的环境协同效益：产量中性的T0策略单独就减少了约90%的氮淋溶。保守策略（T-5%，T-10%）分别将全国化肥使用量、灌溉量和温室气体排放量减少高达41%（2百万吨/年）、15%（37亿立方米/年）和31%（2500万吨CO2当量/年），同时保障经济回报。机器学习揭示了风险感知策略和土壤遗留是氮管理的主要驱动因素，而气候则是水管理的主要驱动因素。空间显式地图识别出中国超过53%的小麦面积施肥过量。我们的结果表明，忽视农民的决策约束可能高估实际效率收益。实现可持续集约化的最实际途径可能涉及适度放宽产量以换取更大的环境效益。通过将风险偏好转化为可操作策略，我们的工作为中国及其他地区的可持续农业提供了灵活的工具包。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80496-7">https://doi.org/10.1038/s41467-026-80496-7</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>多样化种植系统通过情境依赖的效益显著提高主粮作物产量：一项全球荟萃分析</title>
-    <link>https://doi.org/10.1038/s41467-026-80236-x</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80236-x</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Pan Jiang</dc:creator>
-    <description>满足不断增长的全球人口的食物需求仍然是一个关键挑战。多样化种植系统（此处指间作或多种作物轮作）被广泛认为是实现可持续集约化的途径，但其全球产量效益和环境适宜性仍不确定。在这里，通过一项全球荟萃分析，综合了来自747项研究的5822个田间配对产量比较，我们表明，与单作相比，多样化种植使主要粮食作物的产量提高了12%（间作）和11%（轮作）。两种策略的主导驱动因素不同：对于间作，产量效益主要由年平均温</description>
-    <content:encoded><![CDATA[<h2>多样化种植系统通过情境依赖的效益显著提高主粮作物产量：一项全球荟萃分析</h2>
-<p><em>Diversified cropping systems substantially increase staple crop yields with context-dependent benefits: a global meta-analysis</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-13</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Pan Jiang¹, Yi Cheng²³, Jinmeng Hu¹, Yao Liu¹, Yizhe Wang¹, Junru Li¹, Mukedaisi Mahemuti¹, Yuping Zhang¹, Junjie Guo⁴, Nyumah Fallah⁵, Yuhan Luo¹, Changjian Li⁶, Guixian Xie¹, 廖超林¹, Jianglin Zhang⁷, Xiangmin Rong¹, Jun Nie⁷, Yves Uwiragiye², Jianwei Peng¹, Gongwen Luo¹</li>
-<li><strong>作者单位</strong>：¹Hunan Agricultural University；²Anhui University；³Justus-Liebig-Universität Gießen；⁴Sun Yat-sen University；⁵Nanjing Normal University；⁶Northwest A&amp;F University；⁷Hunan Academy of Agricultural Sciences</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>满足不断增长的全球人口的食物需求仍然是一个关键挑战。多样化种植系统（此处指间作或多种作物轮作）被广泛认为是实现可持续集约化的途径，但其全球产量效益和环境适宜性仍不确定。在这里，通过一项全球荟萃分析，综合了来自747项研究的5822个田间配对产量比较，我们表明，与单作相比，多样化种植使主要粮食作物的产量提高了12%（间作）和11%（轮作）。两种策略的主导驱动因素不同：对于间作，产量效益主要由年平均温度驱动，而持续时间是轮作的主要预测因子。在相同的环境条件下，间作和轮作表现出不同的产量响应，强调需要根据当地情况选择最优策略。机器学习模型预测，在最优条件下，因地制宜地实施间作和轮作可在全球平均实现玉米产量提高18%、小麦34%和水稻38%。我们的综合研究揭示了针对具体情况的多样化策略在促进粮食安全方面的巨大潜力，为政策和实践提供了可操作的见解。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80236-x">https://doi.org/10.1038/s41467-026-80236-x</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>3D生物打印活水凝胶构建体创造厌氧微环境，在有氧条件下实现光生物产氢</title>
-    <link>https://doi.org/10.1021/acs.est.6c11919</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c11919</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Zhichao Tian</dc:creator>
-    <description>尽管紫色非硫细菌为同步废水处理和光生物产氢提供了一种有前景的方法，但产氢过程受到固氮酶氧敏感性的限制，该酶需要严格厌氧条件，而在开放的废水处理环境中极难维持。本研究通过3D生物打印空间组织的活水凝胶构建体（LHCs），将内部微环境与外部环境限制解耦，从而在好氧外部操作条件下利用真实废水实现高效的厌氧光生物产氢。结果表明，与液体培养相比，LHCs将产氢速率提高了55倍，并在处理真实废水时保持稳健的长</description>
-    <category>光生物产氢</category>
-    <category>紫色非硫细菌</category>
-    <category>3D生物打印</category>
-    <category>活水凝胶</category>
-    <category>废水处理</category>
-    <category>厌氧微环境</category>
-    <content:encoded><![CDATA[<h2>3D生物打印活水凝胶构建体创造厌氧微环境，在有氧条件下实现光生物产氢</h2>
-<p><em>3D-Bioprinted Living Hydrogel Constructs Create Anaerobic Microniches to Enable Photobiological Hydrogen Production under Aerobic Conditions</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-13</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（氢能与燃料电池）；矿产生态组（水环境与水处理）</li>
-<li><strong>标签</strong>：光生物产氢，紫色非硫细菌，3D生物打印，活水凝胶，废水处理，厌氧微环境</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Zhichao Tian¹, Junyao Zhang¹, Meng Zhang¹, Jun Lan², Xuejing Yang³, Bruce E. Logan⁴, Xiuping Zhu¹</li>
-<li><strong>作者单位</strong>：¹Fudan University；²Xi&#39;an University of Architecture and Technology；³East China University of Science and Technology；⁴Pennsylvania State University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>尽管紫色非硫细菌为同步废水处理和光生物产氢提供了一种有前景的方法，但产氢过程受到固氮酶氧敏感性的限制，该酶需要严格厌氧条件，而在开放的废水处理环境中极难维持。本研究通过3D生物打印空间组织的活水凝胶构建体（LHCs），将内部微环境与外部环境限制解耦，从而在好氧外部操作条件下利用真实废水实现高效的厌氧光生物产氢。结果表明，与液体培养相比，LHCs将产氢速率提高了55倍，并在处理真实废水时保持稳健的长期稳定性。涵盖氧扩散和光学光线追踪分析的理论建模验证了工程化LHCs内局部氧传递限制和增强光捕获的机制。转录组分析进一步揭示了固氮酶和光反应基因的上调，表明由物理设计驱动的微环境重塑将微生物代谢流转向产氢。总之，本研究建立了一种宏观物理设计影响微观代谢状态的范式，为克服可持续废水价值化中的氧影响悖论提供了通用框架。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c11919">https://doi.org/10.1021/acs.est.6c11919</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>基于一维模型评估基加利修正案下全球HFC违规排放的可检测性</title>
-    <link>https://doi.org/10.1021/acs.est.6c03798</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c03798</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Matthew C. Wozniak</dc:creator>
-    <description>氢氟碳化物（HFCs）是作为消耗臭氧层物质替代品使用的合成化合物，虽不直接破坏臭氧层，但属于强效温室气体，受《蒙特利尔议定书》基加利修正案（KA）管控。大气反演建模可核查国家层面的HFC报告，但在现有监测网络稀疏且排放上升的地区，需要评估更全球化的聚合方法。本文提出一种贝叶斯统计方法，用于评估全球尺度上HFC排放超过KA合规水平的可检测性。研究首先利用最佳先验约束，在自下而上的排放模型（耦合一维大</description>
-    <content:encoded><![CDATA[<h2>基于一维模型评估基加利修正案下全球HFC违规排放的可检测性</h2>
-<p><em>The Detectability of Global HFC Breaches under the Kigali Amendment Using a One-Dimensional Model</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-12</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Matthew C. Wozniak¹, Stephen Bourguet¹, Claire Beezley¹, Megan Jeramaz Lickley¹</li>
-<li><strong>作者单位</strong>：¹Georgetown University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>氢氟碳化物（HFCs）是作为消耗臭氧层物质替代品使用的合成化合物，虽不直接破坏臭氧层，但属于强效温室气体，受《蒙特利尔议定书》基加利修正案（KA）管控。大气反演建模可核查国家层面的HFC报告，但在现有监测网络稀疏且排放上升的地区，需要评估更全球化的聚合方法。本文提出一种贝叶斯统计方法，用于评估全球尺度上HFC排放超过KA合规水平的可检测性。研究首先利用最佳先验约束，在自下而上的排放模型（耦合一维大气箱模型）中概率性估计HFC-134a、HFC-125、HFC-32和HFC-143a的历史消费量、库存、大气寿命、排放率和摩尔分数；随后在贝叶斯框架下利用观测反演的摩尔分数进一步约束不确定参数。基于后验分布采样，研究预测了到2075年在KA合规消费路径及多种违规情景下的库存、排放和全球大气摩尔分数，并评估了未来检测到未报告生产（即违规）的可能性。结果表明，检测概率和时间取决于违规规模，且及时检测无法保证；在所考虑的情景中，可能需要十年以上的观测才能实现可靠检测，即使检测到违规，也可能允许高达13 Pg CO2当量的超全球承诺生产。研究指出，在全球一维箱框架下，HFC寿命的不确定性是延迟检测的主要驱动因素，其次是报告消费量。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c03798">https://doi.org/10.1021/acs.est.6c03798</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>胞外电子传递耦合硫代硫酸盐代谢实现废旧锂离子电池的选择性锂浸出</title>
-    <link>https://doi.org/10.1021/acs.est.6c14810</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c14810</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Wei Chen</dc:creator>
-    <description>异化金属还原菌可通过胞外电子传递（EET）在温和条件下促进锂离子电池中锂的浸出，但效率有限且过渡金属共浸出问题阻碍了实际应用。本研究表明，硫代硫酸盐可增强奥奈达希瓦氏菌MR-1对废旧NCM622的选择性锂生物浸出。5天后，锂浸出率从7.00%提升至71.37%，而镍、钴、锰的浸出率均低于3.2%。遗传分析支持EET途径和硫代硫酸盐呼吸参与锂释放，在缺乏硫代硫酸盐还原的突变体中仅观察到15.67%的</description>
-    <content:encoded><![CDATA[<h2>胞外电子传递耦合硫代硫酸盐代谢实现废旧锂离子电池的选择性锂浸出</h2>
-<p><em>Extracellular Electron Transfer Coupled with Thiosulfate Metabolism Enables Selective Lithium Leaching from Spent Lithium-Ion Battery</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-12</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Wei Chen¹²³, Jing Zhang¹², Chen Geng¹², Haichun Gao⁴, Feng Zhao¹², Yong Xiao¹²³</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Institute of Urban Environment；³University of Chinese Academy of Sciences；⁴Zhejiang University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>异化金属还原菌可通过胞外电子传递（EET）在温和条件下促进锂离子电池中锂的浸出，但效率有限且过渡金属共浸出问题阻碍了实际应用。本研究表明，硫代硫酸盐可增强奥奈达希瓦氏菌MR-1对废旧NCM622的选择性锂生物浸出。5天后，锂浸出率从7.00%提升至71.37%，而镍、钴、锰的浸出率均低于3.2%。遗传分析支持EET途径和硫代硫酸盐呼吸参与锂释放，在缺乏硫代硫酸盐还原的突变体中仅观察到15.67%的锂浸出。同时，XPS、TOF-SIMS和元素分布结果与还原硫物种和过渡金属的关联一致。生理学和转录组学分析进一步揭示了细胞氧化还原状态、能量代谢及呼吸电子传递相关基因表达的变化，这可能与增强的EET活性有关。在优化条件下，锂浸出率达到96.87%，且过渡金属溶出极少。这些结果支持一个涉及EET相关NCM622转化和硫相关过渡金属固相保留的机制模型，凸显了硫代硫酸盐辅助生物浸出在选择性锂回收和可控金属分配方面的潜力。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c14810">https://doi.org/10.1021/acs.est.6c14810</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>欧盟农业有机转型：环境压力与经济结果分析</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109343</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109343</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Zelda Brutti</dc:creator>
-    <description></description>
-    <category>有机农业</category>
-    <category>欧盟</category>
-    <category>环境压力</category>
-    <category>经济结果</category>
-    <content:encoded><![CDATA[<h2>欧盟农业有机转型：环境压力与经济结果分析</h2>
-<p><em>Organic transition in EU agriculture: an analysis of environmental pressures and economic outcomes</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-12</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：有机农业，欧盟，环境压力，经济结果</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Zelda Brutti¹, Marzia Freo¹</li>
-<li><strong>作者单位</strong>：¹Joint Research Centre</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109343">https://doi.org/10.1016/j.ecolecon.2026.109343</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>湖泊中月内尺度热波动的加剧</title>
-    <link>https://www.science.org/doi/abs/10.1126/sciadv.aeg7799?af=R</link>
-    <guid isPermaLink="false">doi:10.1126/sciadv.aeg7799</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Haoran Shi</dc:creator>
-    <description>湖泊中的多种物理和生态过程会对月内时间尺度的热波动产生响应，这促使我们更深入地研究其特征、驱动因素及未来变化。利用全球湖泊模拟，我们预测在21世纪，全球约四分之三的湖泊在数天至数周时间尺度上的温度变率将增加。一个随机模型将这种增加主要归因于湖泊分层物候的变化，这种变化降低了湖泊的热惯性。热波动的加剧与一类此前被忽视的极端事件强度的增强相关，这类事件的特征是连续数周之间出现大幅温度摆动。我们表明，在</description>
-    <content:encoded><![CDATA[<h2>湖泊中月内尺度热波动的加剧</h2>
-<p><em>Intensified intramonthly-scale thermal volatility in lakes</em></p>
-<ul>
-<li><strong>期刊</strong>：Science Advances</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Haoran Shi, Lei Huang, Zeli Tan, Yan Tong, Weijia Wang, D. A. Barry, R. Iestyn Woolway</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>湖泊中的多种物理和生态过程会对月内时间尺度的热波动产生响应，这促使我们更深入地研究其特征、驱动因素及未来变化。利用全球湖泊模拟，我们预测在21世纪，全球约四分之三的湖泊在数天至数周时间尺度上的温度变率将增加。一个随机模型将这种增加主要归因于湖泊分层物候的变化，这种变化降低了湖泊的热惯性。热波动的加剧与一类此前被忽视的极端事件强度的增强相关，这类事件的特征是连续数周之间出现大幅温度摆动。我们表明，在所研究的湖泊中，这些极端事件的发生率和事件次数分别增加了67%至72%和83%至88%。这些发现凸显了气候变化放大湖泊热波动的风险，并强调在评估气候对湖泊生态系统影响时，除了长期变暖外，还需考虑极端温度摆动。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1126/sciadv.aeg7799</li>
-<li><strong>链接</strong>：<a href="https://www.science.org/doi/abs/10.1126/sciadv.aeg7799?af=R">https://www.science.org/doi/abs/10.1126/sciadv.aeg7799?af=R</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>A data-driven framework for rethinking global biodiversity hotspots</title>
-    <link>https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R</link>
-    <guid isPermaLink="false">doi:10.1126/sciadv.aeg8389</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Xin Liu</dc:creator>
-    <description>Global biodiversity hotspots guide conservation investment and action, yet their designation relies on subjective endemism assessments and a fixed habitat loss threshold. Here, we developed a reproduc</description>
-    <content:encoded><![CDATA[<h2>A data-driven framework for rethinking global biodiversity hotspots</h2>
-<ul>
-<li><strong>期刊</strong>：Science Advances</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Xin Liu, David Lindenmayer, Colin A. Chapman, Paul A. Garber, Rong Li, Cyril C. Grueter, Ruidong Wu, Yin Yang</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1126/sciadv.aeg8389</li>
-<li><strong>链接</strong>：<a href="https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R">https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>现代湖泊变暖速率在过去两万年中前所未有</title>
-    <link>https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R</link>
-    <guid isPermaLink="false">doi:10.1126/sciadv.aek4194</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Can Zhang</dc:creator>
-    <description>理解长期湖泊温度动态对于评估近期变暖是否超过自然变率以及相关的淡水生态系统风险至关重要。在此，我们呈现了一个多时间尺度的全球湖泊表面水温（LSWT）综合数据集，结合了覆盖过去两万年（20 ka）的73项古湖泊学记录、覆盖过去一个世纪的50项高分辨率近现代记录，以及1981–2020年相应的仪器记录。我们的结果表明，全球平均LSWT在末次冰消期期间上升了约3.6°C，在全新世期间下降了约1.1°C，</description>
-    <category>湖泊温度</category>
-    <category>全球变暖</category>
-    <category>古气候</category>
-    <category>淡水生态系统</category>
-    <category>变暖速率</category>
-    <content:encoded><![CDATA[<h2>现代湖泊变暖速率在过去两万年中前所未有</h2>
-<p><em>Modern lake warming at rates unprecedented over the past 20,000 years</em></p>
-<ul>
-<li><strong>期刊</strong>：Science Advances</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：湖泊温度，全球变暖，古气候，淡水生态系统，变暖速率</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Can Zhang, Yunlin Zhang, Shi-Yong Yu, Haixia Zhang, James M. Russell, Bin Xue, Xiangzhen Kong, Jianjun Wang, Enlou Zhang, John P. Smol, R. Iestyn Woolway</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>理解长期湖泊温度动态对于评估近期变暖是否超过自然变率以及相关的淡水生态系统风险至关重要。在此，我们呈现了一个多时间尺度的全球湖泊表面水温（LSWT）综合数据集，结合了覆盖过去两万年（20 ka）的73项古湖泊学记录、覆盖过去一个世纪的50项高分辨率近现代记录，以及1981–2020年相应的仪器记录。我们的结果表明，全球平均LSWT在末次冰消期期间上升了约3.6°C，在全新世期间下降了约1.1°C，然后在过去一个世纪中迅速上升了约1.2°C。在2011–2020年，LSWT略微超过了全新世大暖期，而到2100年的预计增幅接近冰消期变暖的幅度。LSWT变暖速率在过去20 ka平均约为0.018°C/十年，但在过去一个世纪上升至约0.199°C/十年，快了大约一个数量级，且近86%的湖泊超过了其自身20 ka速率分布的第95百分位数。因此，现代湖泊正处于“快进”的温度时期，曾经需要数千年才发生的变化被压缩到数十年内，增加了跨越生态阈值的风险。这些发现强调了在快速变暖的世界中，需要制定考虑变化速率的管理策略，以保障生态系统的韧性。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1126/sciadv.aek4194</li>
-<li><strong>链接</strong>：<a href="https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R">https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>海洋-沙漠交界处极端湿热天气的干空气盖层调节的物理极限</title>
-    <link>https://www.science.org/doi/abs/10.1126/sciadv.ael0100?af=R</link>
-    <guid isPermaLink="false">doi:10.1126/sciadv.ael0100</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yiling Zheng</dc:creator>
-    <description>沿海沙漠是危及生命的热浪的全球中心。在这些环境中，自由对流层干空气夹带起到对流屏障的作用，抑制深对流并困住近地表湿热。然而，这种对湿热波的“盖层效应”在气候变化下如何演变仍是一个悬而未决的问题。以中东作为海洋-沙漠交界处的天然实验室，我们追溯了这一屏障的演化连续体。作为发展阶段，红海地区异常的沙漠风正在迅速增强盖层，并加剧了近期湿热波。沿着这一进程进一步推进，阿拉伯湾地区已经表现出严重受抑制的对流</description>
-    <category>extreme heat</category>
-    <category>humidity</category>
-    <category>coastal desert</category>
-    <category>atmospheric convection</category>
-    <category>climate change</category>
-    <category>Middle East</category>
-    <content:encoded><![CDATA[<h2>海洋-沙漠交界处极端湿热天气的干空气盖层调节的物理极限</h2>
-<p><em>Physical limits of dry-air lid regulation on extreme humid heat at marine-desert interfaces</em></p>
-<ul>
-<li><strong>期刊</strong>：Science Advances</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：extreme heat，humidity，coastal desert，atmospheric convection，climate change，Middle East</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yiling Zheng, Chi-Yung Tam, Matthew Collins, Jingyi Ma, Hongxing Cui, Ibrahim Hoteit</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>沿海沙漠是危及生命的热浪的全球中心。在这些环境中，自由对流层干空气夹带起到对流屏障的作用，抑制深对流并困住近地表湿热。然而，这种对湿热波的“盖层效应”在气候变化下如何演变仍是一个悬而未决的问题。以中东作为海洋-沙漠交界处的天然实验室，我们追溯了这一屏障的演化连续体。作为发展阶段，红海地区异常的沙漠风正在迅速增强盖层，并加剧了近期湿热波。沿着这一进程进一步推进，阿拉伯湾地区已经表现出严重受抑制的对流环境，并预计在未来变暖下接近“干抑制饱和”状态。在这一物理极限下，系统对高空进一步干燥的调节敏感性大幅减弱。随着这种盖层效应趋于平稳，极端湿热的放大与局部抑制脱钩，转而随大尺度背景变暖而缩放。这种未缓解的热量积累可能日益超过人类生理极限，标志着一种临界状态转变，威胁着全球沿海沙漠的可居住性。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1126/sciadv.ael0100</li>
-<li><strong>链接</strong>：<a href="https://www.science.org/doi/abs/10.1126/sciadv.ael0100?af=R">https://www.science.org/doi/abs/10.1126/sciadv.ael0100?af=R</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>使水研究的相关性明确化</title>
-    <link>https://www.nature.com/articles/s44221-026-00771-1</link>
-    <guid isPermaLink="false">doi:10.1038/s44221-026-00771-1</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <description>拟议发布‘对人类和地球的相关性声明’是将科学发现转化为解决水挑战方案的关键一步。</description>
-    <category>water research</category>
-    <category>relevance statement</category>
-    <category>science-policy</category>
-    <content:encoded><![CDATA[<h2>使水研究的相关性明确化</h2>
-<p><em>Making the relevance of water research explicit</em></p>
+    <title>甲烷谜题的新拼图</title>
+    <link>https://www.nature.com/articles/s44221-026-00757-z</link>
+    <guid isPermaLink="false">doi:10.1038/s44221-026-00757-z</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Leonard Ernst</dc:creator>
+    <description>含氧地表水的甲烷排放对全球甲烷预算有贡献，微生物甲基膦酸降解是已知来源之一。现在，一项实验研究表明，非甲基膦酸的溶解有机磷也能在淡水中促进甲烷生成。</description>
+    <category>methane</category>
+    <category>freshwater</category>
+    <category>dissolved organic phosphorus</category>
+    <category>microbial process</category>
+    <content:encoded><![CDATA[<h2>甲烷谜题的新拼图</h2>
+<p><em>A new piece of the methane puzzle</em></p>
 <ul>
 <li><strong>期刊</strong>：Nature Water</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-15</li>
 <li><strong>类型</strong>：editorial</li>
-<li><strong>建议关注</strong>：矿产生态组（水环境与水处理）</li>
-<li><strong>标签</strong>：water research，relevance statement，science-policy</li>
-</ul>
-<p><strong>中文摘要</strong><br>拟议发布‘对人类和地球的相关性声明’是将科学发现转化为解决水挑战方案的关键一步。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：doi:10.1038/s44221-026-00771-1</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s44221-026-00771-1">https://www.nature.com/articles/s44221-026-00771-1</a></li>
-</ul>
-<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44221-026-00771-1/MediaObjects/44221_2026_771_Figa_HTML.png" alt=""></p>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>新热带地区再造林与森林损失的耦合动态</title>
-    <link>https://doi.org/10.1016/j.gloenvcha.2026.103267</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.gloenvcha.2026.103267</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Sean Sloan</dc:creator>
-    <description>热带再造林动态仍存在争议，这给森林恢复、森林变化及其背后的人类维度带来了不确定性。通过观察约74,000个新热带景观的森林变化（1982–2022年）和人口迁移（2000–2019年），我们将再造林重新定义为由不同阶段或“层级”区分的森林增益-损失耦合动态谱系。最初，净自然再造林（NNR）与森林损失增加相耦合（在52%的景观中r²=26%，p&lt;0.05），每个景观的NNR最高达13.5%，此后与森</description>
-    <category>reforestation</category>
-    <category>forest loss</category>
-    <category>afforestation</category>
-    <category>natural regeneration</category>
-    <category>forest restoration</category>
-    <category>land use change</category>
-    <category>tropical forest</category>
-    <category>coupled dynamics</category>
-    <content:encoded><![CDATA[<h2>新热带地区再造林与森林损失的耦合动态</h2>
-<p><em>Coupled dynamics of neotropical reforestation and forest losses</em></p>
-<ul>
-<li><strong>期刊</strong>：Global Environmental Change</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）</li>
-<li><strong>标签</strong>：reforestation，forest loss，afforestation，natural regeneration，forest restoration，land use change，tropical forest，coupled dynamics</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Sean Sloan¹, Yohana Gisell Jimenez¹²³⁴</li>
-<li><strong>作者单位</strong>：¹Vancouver Island University；²National University of Tucumán；³Consejo Nacional de Investigaciones Científicas y Técnicas；⁴Swiss Federal Institute for Forest, Snow and Landscape Research</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>热带再造林动态仍存在争议，这给森林恢复、森林变化及其背后的人类维度带来了不确定性。通过观察约74,000个新热带景观的森林变化（1982–2022年）和人口迁移（2000–2019年），我们将再造林重新定义为由不同阶段或“层级”区分的森林增益-损失耦合动态谱系。最初，净自然再造林（NNR）与森林损失增加相耦合（在52%的景观中r²=26%，p&lt;0.05），每个景观的NNR最高达13.5%，此后与森林损失下降相耦合（在44%的景观中r²=35%，p&lt;0.05）。初始NNR层级（强度&lt;13.5%）占NNR景观的92%，而后者（高强度层级）占NNR面积的39%，主要通过造林实现。NNR通常与净迁出无关，但在中美洲高强度NNR层级的景观中尤为显著。包含人工林和/或自然再造林的净总再造林（NTR）同样表现出先增后减的森林损失动态，但也涉及造林，以每个景观21%的NTR为中心。53%的NTR面积超过该阈值，主要来自人工林，其与造林呈负耦合（在96%的景观中r²=40%，p&lt;0.05）。在NTR的第二个高强度层级中，森林转为人工林的比例增加到总森林损失的67%，但由于自然再造林减少，总森林损失仍然较低。高强度NTR层级和人工林在空间上集中，而NNR分布广泛但通常强度较低（例如&lt;3%），且不成熟（平均造林年龄5.7年）并与森林损失耦合。因此，促进自然再造林而非人工林再造林的森林恢复政策，可能难以实现稳健的森林碳收益，除非同时解决耦合的森林损失问题。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.gloenvcha.2026.103267">https://doi.org/10.1016/j.gloenvcha.2026.103267</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>优先把握生物精炼厂碳效率提升的早期机遇</title>
-    <link>https://doi.org/10.1021/acs.est.6c10316</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c10316</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Wenjun Guo</dc:creator>
-    <description>生物精炼厂是社会从化石燃料向生物基燃料和化学品生产转型的关键组成部分，但其生命周期碳效率常因加工过程中生物质原料利用不足而受损。本文通过过程设计、模拟、技术经济分析和不确定性下的生命周期评估，探讨将废碳利用整合到商业规模生物精炼厂的可行性和可持续性影响。以纤维素乙醇生产为例，评估了两种甲醇合成路径（天然气与CO2双重整和CO2加氢），氢气可现场生产或外部采购。结果表明，整合CO2制甲醇合成可将碳利</description>
-    <content:encoded><![CDATA[<h2>优先把握生物精炼厂碳效率提升的早期机遇</h2>
-<p><em>Prioritizing Early Opportunities to Enhance Carbon Efficiency at Biorefineries</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：未分类</li>
+<li><strong>标签</strong>：methane，freshwater，dissolved organic phosphorus，microbial process</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Wenjun Guo¹, Yoel Rene Cortes-Pena², Sarang S. Bhagwat¹, Lavanya Kudli¹, Jeremy S. Guest¹</li>
-<li><strong>作者单位</strong>：¹University of Illinois Urbana-Champaign；²University of Wisconsin–Madison</li>
+<li><strong>作者</strong>：Leonard Ernst¹</li>
+<li><strong>作者单位</strong>：¹Department of Microbiology, Biomedicine Discovery Institute, Monash University, Clayton, Australia</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>生物精炼厂是社会从化石燃料向生物基燃料和化学品生产转型的关键组成部分，但其生命周期碳效率常因加工过程中生物质原料利用不足而受损。本文通过过程设计、模拟、技术经济分析和不确定性下的生命周期评估，探讨将废碳利用整合到商业规模生物精炼厂的可行性和可持续性影响。以纤维素乙醇生产为例，评估了两种甲醇合成路径（天然气与CO2双重整和CO2加氢），氢气可现场生产或外部采购。结果表明，整合CO2制甲醇合成可将碳利用效率从约30%显著提高至约70%。然而，环境和经济结果取决于具体配置。基于化石能源的使用削弱了系统碳强度（CI）优势，尽管天然气路径相比基础乙醇生产降低了成本。低碳强度路径在经济上受可再生电力和氢气成本制约，甲醇价格溢价和碳信用可部分抵消。在基准假设下，与基础乙醇生产成本持平需要80%的可再生电力，而达到相当的碳强度则需要96%的可再生能源渗透率。这些条件阈值会随区域电力供应条件而变化。总体而言，这些发现强调，近乎完全的电网脱碳、低成本清洁氢气和支持性政策框架对于生物精炼厂中CO2利用的部署至关重要。</p>
+</details><p><strong>中文摘要</strong><br>含氧地表水的甲烷排放对全球甲烷预算有贡献，微生物甲基膦酸降解是已知来源之一。现在，一项实验研究表明，非甲基膦酸的溶解有机磷也能在淡水中促进甲烷生成。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c10316">https://doi.org/10.1021/acs.est.6c10316</a></li>
+<li><strong>DOI</strong>：doi:10.1038/s44221-026-00757-z</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s44221-026-00757-z">https://www.nature.com/articles/s44221-026-00757-z</a></li>
 </ul>
+<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44221-026-00757-z/MediaObjects/44221_2026_757_Fig1_HTML.png" alt=""></p>
 ]]></content:encoded>
   </item>
   <item>
-    <title>高北极地区全氟烷基羧酸大气来源与季节行为的约束研究</title>
-    <link>https://doi.org/10.1021/acs.est.6c11954</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c11954</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Bo Sha</dc:creator>
-    <description>海喷雾气溶胶（SSA）被认为是全氟烷基羧酸（PFCAs）进入大气的一种潜在途径，特别是在受海洋影响的地区，但其在高北极地区的重要性尚不清楚。在本研究中，我们于2023年和2024年在加拿大阿勒特每月收集7天气溶胶样本，以评估SSA对大气PFCAs的贡献，并确定控制其季节变化的因素。尽管SSA表现出明显的冬季增强，但C4-C12 PFCAs的浓度在春季和夏季达到峰值，且与钠无正相关，表明SSA对该地</description>
-    <category>PFCA</category>
-    <category>高北极</category>
-    <category>海喷雾气溶胶</category>
-    <category>长距离传输</category>
-    <category>气粒分配</category>
-    <category>季节变化</category>
-    <content:encoded><![CDATA[<h2>高北极地区全氟烷基羧酸大气来源与季节行为的约束研究</h2>
-<p><em>Constraining Atmospheric Sources and Seasonal Behavior of Perfluoroalkyl Carboxylic Acids in the High Arctic</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：PFCA，高北极，海喷雾气溶胶，长距离传输，气粒分配，季节变化</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Bo Sha¹, Matthew Edward Salter¹², Jana H. Johansson³, Alexander Kasperkiewicz⁴, Debora Griffin⁴, Hayley Hung⁴, Ian T. Cousins¹</li>
-<li><strong>作者单位</strong>：¹Stockholm University；²Bolin Centre for Climate Research；³Linköping University；⁴Environment and Climate Change Canada</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>海喷雾气溶胶（SSA）被认为是全氟烷基羧酸（PFCAs）进入大气的一种潜在途径，特别是在受海洋影响的地区，但其在高北极地区的重要性尚不清楚。在本研究中，我们于2023年和2024年在加拿大阿勒特每月收集7天气溶胶样本，以评估SSA对大气PFCAs的贡献，并确定控制其季节变化的因素。尽管SSA表现出明显的冬季增强，但C4-C12 PFCAs的浓度在春季和夏季达到峰值，且与钠无正相关，表明SSA对该地点PFCA变化的贡献有限。与同时进行的气相和颗粒相测量相比，大气PFCAs的相当大一部分存在于气相中，尤其是短链同系物。在北极雾霾季节，长链PFCAs的颗粒结合比例升高，表明在累积模态气溶胶负荷增加的情况下，颗粒分配增强。气溶胶样本中PFCA浓度升高持续到夏季，超过了气候学上的北极雾霾期，表明仅气溶胶负荷无法解释观测到的PFCA浓度季节性。这些观测表明，PFCA的季节性变化受大气光化学、气粒分配和长距离传输过程的共同控制。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c11954">https://doi.org/10.1021/acs.est.6c11954</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>全球脱碳路径下智利铜尾矿水质风险的热点与缓解</title>
-    <link>https://doi.org/10.1021/acs.est.6c13117</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c13117</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Javiera Cepeda-Kato</dc:creator>
-    <description>低碳转型正在增加铜需求，对生产国的尾矿产生和水质风险产生影响。然而，这些影响仍缺乏充分描述，因为下游需求、矿山层面异质性和区域水条件很少在统一框架内评估，限制了热点识别和针对性缓解。在此，我们开发了一个动态框架，使用灰水足迹（GWF）量化矿山特定尾矿产生和相关水质压力，随后通过GWF-水风险指数（GWF-WR）与区域水风险整合，用于在替代脱碳路径下对智利进行热点优先排序。在全球碳中和路径下，智利铜</description>
-    <category>铜尾矿</category>
-    <category>水质风险</category>
-    <category>灰水足迹</category>
-    <category>脱碳路径</category>
-    <category>智利</category>
-    <category>热点识别</category>
-    <category>水风险指数</category>
-    <content:encoded><![CDATA[<h2>全球脱碳路径下智利铜尾矿水质风险的热点与缓解</h2>
-<p><em>Hotspots and Mitigation of Water Quality Risks from Copper Tailings in Chile under Global Decarbonization Pathways</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（矿产资源与开采、水环境与水处理）；SDG-建模组（脱碳路径与情景）</li>
-<li><strong>标签</strong>：铜尾矿，水质风险，灰水足迹，脱碳路径，智利，热点识别，水风险指数</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Javiera Cepeda-Kato¹, Binze Wang¹, Xin Ouyang², Kazuyo Matsubae¹</li>
-<li><strong>作者单位</strong>：¹Tohoku University；²The University of Tokyo</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>低碳转型正在增加铜需求，对生产国的尾矿产生和水质风险产生影响。然而，这些影响仍缺乏充分描述，因为下游需求、矿山层面异质性和区域水条件很少在统一框架内评估，限制了热点识别和针对性缓解。在此，我们开发了一个动态框架，使用灰水足迹（GWF）量化矿山特定尾矿产生和相关水质压力，随后通过GWF-水风险指数（GWF-WR）与区域水风险整合，用于在替代脱碳路径下对智利进行热点优先排序。在全球碳中和路径下，智利铜产量预计在2020-2050年产生128.2 Gt累计尾矿，导致GWF为6.7 × 10^3 Gm3（1000年累积）。尾矿产生、水质压力和区域水安全脆弱性之间出现空间错配，前10个矿山占全国GWF的93.7%，而GWF-WR识别出不同的优先热点。在碳中和路径下，下游技术转变和上游生产重新分配相结合，使累计尾矿产生减少17.8%，GWF减少43.2%。这些发现强调了需求侧和供给侧协调缓解的机会，同时支持对尾矿相关水质压力进行空间差异化管理的必要性。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c13117">https://doi.org/10.1021/acs.est.6c13117</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>野火和露天燃烧重塑全球二噁英排放</title>
-    <link>https://doi.org/10.1093/nsr/nwag771</link>
-    <guid isPermaLink="false">https://doi.org/10.1093/nsr/nwag771</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Xiwen Song</dc:creator>
-    <description>多氯二苯并-p-二噁英和二苯并呋喃（PCDD/Fs）是最有毒的持久性有机污染物之一，其排放历史上以工业和城市燃烧为主。然而，人为监管和气候变化正在增加不可控野火和露天燃烧这一被忽视的贡献。在这里，我们通过整合现场测量和预测建模，揭示了全球大气二噁英排放从受监管工业向气候敏感野火和治理缺失露天燃烧的范式转变。野火和露天燃烧的排放因子现在比受控工业源高出1-3个数量级。尽管中国的清洁空气行动自2012</description>
-    <content:encoded><![CDATA[<h2>野火和露天燃烧重塑全球二噁英排放</h2>
-<p><em>Wildfires and Open Burning Reshape Global Dioxin Emissions</em></p>
-<ul>
-<li><strong>期刊</strong>：National Science Review</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Xiwen Song¹, Di Wu¹, Jiaying Xu¹, Lili Yang²³⁴, Haotian Zheng⁵, Yi Su¹, Yanting Wang¹, Shuxiao Wang⁶, Jianmin Chen¹, Minghui Zheng²³⁴, Qing Li¹, Eddy Yongping Zeng⁷</li>
-<li><strong>作者单位</strong>：¹Fudan University；²Chinese Academy of Sciences；³Research Center for Eco-Environmental Sciences；⁴State Key Laboratory of Environmental Chemistry and Ecotoxicology；⁵Nanjing University；⁶Tsinghua University；⁷South China University of Technology</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>多氯二苯并-p-二噁英和二苯并呋喃（PCDD/Fs）是最有毒的持久性有机污染物之一，其排放历史上以工业和城市燃烧为主。然而，人为监管和气候变化正在增加不可控野火和露天燃烧这一被忽视的贡献。在这里，我们通过整合现场测量和预测建模，揭示了全球大气二噁英排放从受监管工业向气候敏感野火和治理缺失露天燃烧的范式转变。野火和露天燃烧的排放因子现在比受控工业源高出1-3个数量级。尽管中国的清洁空气行动自2012年以来减少了2.5千克TEQ的PCDD/F排放，但2021年北方和温带森林的野火PCDD/F排放强度相对于2012年增加了25%。到2021年，野火和露天燃烧分别主导了全球31%和34%土地的排放，并共同成为59%人口的主要大气暴露源。在2°C升温情景下，预计到2100年野火贡献将占总排放的43-73%。这些发现表明，二噁英的大气负荷现在更多地受到气候驱动或不受监管的火灾制度的影响，为全球环境政策提供了启示。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1093/nsr/nwag771">https://doi.org/10.1093/nsr/nwag771</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>构造作用对全球植物生物多样性分布的控制</title>
-    <link>https://doi.org/10.1038/s41467-026-80504-w</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80504-w</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Ao Luo</dc:creator>
-    <description>构造和地貌过程通过形成山地起伏创造新栖息地，从而产生生物多样性，但这一效应难以与栖息地破碎化（同样能促进物种形成）区分开来。我们结合全球观测与建模来分离这些机制。利用278,067种维管植物的分布数据，我们构建了1°分辨率的全球丰富度图，并将丰富度分解为反映当地资源可用性和区域环境变异的环境组分，以及反映区域生物地理历史的残差组分。尽管地形起伏解释了全球植物丰富度的大部分变异，但仍存在显著的空间连</description>
-    <category>biodiversity</category>
-    <category>plant diversity</category>
-    <category>species richness</category>
-    <category>tectonics</category>
-    <category>biogeography</category>
-    <content:encoded><![CDATA[<h2>构造作用对全球植物生物多样性分布的控制</h2>
-<p><em>Tectonic controls on global plant biodiversity distributions</em></p>
+    <title>光与截获能力在全球范围内塑造生态系统光利用效率</title>
+    <link>https://doi.org/10.1038/s41467-026-80386-y</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80386-y</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Yong Lin</dc:creator>
+    <description>生态系统光利用效率（LUE）是碳固存的关键决定因素，但其空间变异性和驱动因素仍缺乏约束。在此，我们提供了LUE生物地理学控制的全球量化，重点关注三个主要变体：最大、入射和实际LUE。利用跨生物群落的510个涡度协方差站点，我们证明它们分别为0.55-4.84、0.07-1.24和0.44-2.54 gC MJ⁻¹。最大和入射LUE在热带地区达到峰值，而实际LUE在亚热带和温带农田中最大。光和截获能</description>
+    <category>light use efficiency</category>
+    <category>carbon sequestration</category>
+    <category>eddy covariance</category>
+    <category>ecosystem productivity</category>
+    <category>global biogeography</category>
+    <content:encoded><![CDATA[<h2>光与截获能力在全球范围内塑造生态系统光利用效率</h2>
+<p><em>Light and interception capacity shape ecosystem light use efficiency globally</em></p>
 <ul>
 <li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-15</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：biodiversity，plant diversity，species richness，tectonics，biogeography</li>
+<li><strong>标签</strong>：light use efficiency，carbon sequestration，eddy covariance，ecosystem productivity，global biogeography</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Ao Luo¹²³, Yanyan Wang³, Zhiheng Wang¹, Sean Douglas Willett³, Loïc Pellissier³⁴</li>
-<li><strong>作者单位</strong>：¹Peking University；²University of Michigan；³ETH Zurich；⁴Swiss Federal Institute for Forest, Snow and Landscape Research</li>
+<li><strong>作者</strong>：Yong Lin, Zhi Chen, Meng Yang, Tianxiang Hao, Trevor F. Keenan, Lexin Ma, Mingyu Sun, Yoshiyuki Takahashi, Hyun Seok Kim, Guirui Yu</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>构造和地貌过程通过形成山地起伏创造新栖息地，从而产生生物多样性，但这一效应难以与栖息地破碎化（同样能促进物种形成）区分开来。我们结合全球观测与建模来分离这些机制。利用278,067种维管植物的分布数据，我们构建了1°分辨率的全球丰富度图，并将丰富度分解为反映当地资源可用性和区域环境变异的环境组分，以及反映区域生物地理历史的残差组分。尽管地形起伏解释了全球植物丰富度的大部分变异，但仍存在显著的空间连贯性偏离地形起伏预期的现象。正残差丰富度集中在构造和地貌活跃区域，支持地表动力学在促进物种形成和特有性方面的作用，而负残差则与冰川作用和负面气候效应相关。这些结果确定了构造和地貌活动是全球植物多样性模式的基本控制因素。</p>
+</details><p><strong>中文摘要</strong><br>生态系统光利用效率（LUE）是碳固存的关键决定因素，但其空间变异性和驱动因素仍缺乏约束。在此，我们提供了LUE生物地理学控制的全球量化，重点关注三个主要变体：最大、入射和实际LUE。利用跨生物群落的510个涡度协方差站点，我们证明它们分别为0.55-4.84、0.07-1.24和0.44-2.54 gC MJ⁻¹。最大和入射LUE在热带地区达到峰值，而实际LUE在亚热带和温带农田中最大。光和截获能力——以漫射辐射比例、叶片叶绿素含量和冠层结构为代表——解释了70-83%的变异，这与先前的水热控制相反。至关重要的是，最大和入射LUE随气候梯度变化，而实际LUE对气候的敏感性较低。最大LUE依赖于冠层生理，而入射和实际LUE受冠层结构和生理的协同调节。值得注意的是，我们确定了最大LUE与生长季长度之间，以及实际LUE与植被密度之间的权衡，这与生态进化最优性原理一致：生态系统通过增强LUE来补偿较短的季节或较少的叶片。我们的研究结果揭示了环境适应如何塑造LUE，并强调了将LUE动态纳入基于LUE的模型以改进陆地碳循环预测的重要性。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80504-w">https://doi.org/10.1038/s41467-026-80504-w</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80386-y">https://doi.org/10.1038/s41467-026-80386-y</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>温室蔬菜中甲氧苄啶转化产物的一种重要但被忽视的膳食暴露</title>
-    <link>https://doi.org/10.1021/acs.est.6c07857</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c07857</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Lishu Chen</dc:creator>
-    <description>全球温室栽培正在扩大以满足世界范围内快速增长的粮食需求，多种农业管理措施涉及抗生素无意输入温室系统。抗生素可经历多种转化过程并在温室蔬菜中积累，引起人们对人类潜在暴露于抗生素及其转化产物的担忧。本文选择甲氧苄啶作为代表性抗生素，研究四种温室蔬菜（即生菜、番茄、青椒和红椒）中抗生素及其转化产物的每日摄入量。甲氧苄啶在温室蔬菜系统中频繁检出，在温室土壤和蔬菜中的检出频率分别为68.8%和59.4%。三</description>
-    <category>抗生素转化产物</category>
-    <category>温室蔬菜</category>
-    <category>膳食暴露</category>
-    <category>土壤-植物迁移</category>
-    <category>食品安全</category>
-    <content:encoded><![CDATA[<h2>温室蔬菜中甲氧苄啶转化产物的一种重要但被忽视的膳食暴露</h2>
-<p><em>An Important but Overlooked Dietary Exposure to Trimethoprim Transformation Products in Greenhouse Vegetables</em></p>
+    <title>发育启动通过表观遗传和微生物组介导机制提高模式鱼类的铜耐受性</title>
+    <link>https://doi.org/10.1021/acs.est.6c09655</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c09655</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Tamsyn M. Uren Webster</dc:creator>
+    <description>自然种群快速产生对化学胁迫因子耐受性的能力可能是其在受污染水生生态系统中恢复力的关键决定因素。我们研究了早期生命阶段的启动是否通过发育可塑性增强模式鱼类的终身铜耐受性。在早期发育期间，将刺鱼胚胎预先暴露于低浓度且与环境相关的铜（10 μg/L），与对照组一起在清水中饲养九个月，然后在成年期暴露于铜（0、10和20 μg/L）96小时。启动在转录水平上显著减少了成年鳃中铜毒性的证据（包括减少细胞应激</description>
+    <category>copper tolerance</category>
+    <category>developmental priming</category>
+    <category>epigenetics</category>
+    <category>microbiome</category>
+    <category>aquatic toxicology</category>
+    <category>fish</category>
+    <content:encoded><![CDATA[<h2>发育启动通过表观遗传和微生物组介导机制提高模式鱼类的铜耐受性</h2>
+<p><em>Developmental Priming Increases Copper-Tolerance in a Model Fish Species via Epigenetic- and Microbiome-Mediated Mechanisms</em></p>
 <ul>
 <li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（土地利用与农业）</li>
-<li><strong>标签</strong>：抗生素转化产物，温室蔬菜，膳食暴露，土壤-植物迁移，食品安全</li>
+<li><strong>建议关注</strong>：矿产生态组（水环境与水处理、生态与生物多样性）</li>
+<li><strong>标签</strong>：copper tolerance，developmental priming，epigenetics，microbiome，aquatic toxicology，fish</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Lishu Chen¹, Kaixuan Li¹, Jingwen Xiao¹, Wenzhuo Li¹, Jing Zhang¹, Qiao Xu¹, Xiaoman Jiang¹, Yingying Yang¹, Yanna Liu², Feng Guo, Qing Zhang¹, Xinghui Xia¹</li>
-<li><strong>作者单位</strong>：¹Beijing Normal University；²Chinese Academy of Sciences</li>
+<li><strong>作者</strong>：Tamsyn M. Uren Webster¹, Lauren V. Laing², Jemima Onime², Hannah R. Littler², Rob J. McFarling², Josephine R. Paris², Jennifer A. Fitzgerald², Anke Lange², Audrey Farbos², Karen Moore², Matthew D. Hitchings¹, Ronny van Aerle³, Nicolas R. Bury⁴, Eduarda M. Santos²</li>
+<li><strong>作者单位</strong>：¹Swansea University；²University of Exeter；³Centre for Environment, Fisheries and Aquaculture Science；⁴University of Southampton</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>全球温室栽培正在扩大以满足世界范围内快速增长的粮食需求，多种农业管理措施涉及抗生素无意输入温室系统。抗生素可经历多种转化过程并在温室蔬菜中积累，引起人们对人类潜在暴露于抗生素及其转化产物的担忧。本文选择甲氧苄啶作为代表性抗生素，研究四种温室蔬菜（即生菜、番茄、青椒和红椒）中抗生素及其转化产物的每日摄入量。甲氧苄啶在温室蔬菜系统中频繁检出，在温室土壤和蔬菜中的检出频率分别为68.8%和59.4%。三种蔬菜（青椒、红椒和生菜）倾向于积累甲氧苄啶，可食部分含量为0.71-3.62 μg/kg，比温室土壤高1-2个数量级。此外，在温室系统中鉴定出11种置信水平为1-3的甲氧苄啶转化产物。对温室土壤-蔬菜样品对的LC-HRMS分析揭示了这些转化产物在温室土壤和蔬菜中的潜在来源。值得注意的是，植物对甲氧苄啶的代谢归因于在温室蔬菜中检测到并积累的大量转化产物，其累积平均浓度范围为30.2至92.4 μg/kg。此外，转化产物的累积平均浓度是温室蔬菜中母体甲氧苄啶的24.3-467倍。因此，这些被忽视的抗生素转化产物必须在温室蔬菜系统中进行监测，并在膳食暴露评估中予以考虑。</p>
+</details><p><strong>中文摘要</strong><br>自然种群快速产生对化学胁迫因子耐受性的能力可能是其在受污染水生生态系统中恢复力的关键决定因素。我们研究了早期生命阶段的启动是否通过发育可塑性增强模式鱼类的终身铜耐受性。在早期发育期间，将刺鱼胚胎预先暴露于低浓度且与环境相关的铜（10 μg/L），与对照组一起在清水中饲养九个月，然后在成年期暴露于铜（0、10和20 μg/L）96小时。启动在转录水平上显著减少了成年鳃中铜毒性的证据（包括减少细胞应激反应和离子稳态破坏），并增加了金属结合蛋白金属硫蛋白的可诱导性。同时，我们确定了可能促成这种耐受性的表观遗传和微生物组介导机制。预暴露诱导了持久的DNA甲基化变化，与细胞应激反应和离子稳态通路的启动一致。我们发现在启动鱼类的鳃微生物群中铜耐受性增强，这可能也有助于宿主的耐受性。总之，这些发现证明了动物中化学诱导的发育可塑性，并强调了微生物组-表观遗传反应如何促进对污染的快速和持久恢复力。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c07857">https://doi.org/10.1021/acs.est.6c07857</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c09655">https://doi.org/10.1021/acs.est.6c09655</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>中国冬季硫酸盐形成的变化及其驱动因素：历史归因与未来预测</title>
-    <link>https://doi.org/10.1021/acs.est.6c07094</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c07094</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yunyi Liang</dc:creator>
-    <description>硫酸盐是中国冬季雾霾污染的重要贡献者，但在排放和气象变化下，其一次和二次途径的时空转变仍不清楚。使用更新的硫酸盐化学模拟显示，2014年一次贡献达到10-25%，到2019年大多数地区降至15%以下。同时，锰催化的气溶胶表面氧化（MN-AS）在全国范围内下降，但在京津冀地区仍占主导地位。相比之下，气溶胶水H2O2氧化（H2O2-AW）在2014-2019年间加强，在低硫酸盐地区占主导地位，而云过程</description>
-    <category>硫酸盐</category>
-    <category>冬季雾霾</category>
-    <category>大气化学</category>
-    <category>排放驱动</category>
-    <category>气象变化</category>
-    <category>SSP情景</category>
-    <category>中国</category>
-    <content:encoded><![CDATA[<h2>中国冬季硫酸盐形成的变化及其驱动因素：历史归因与未来预测</h2>
-<p><em>Variation in and Drivers of Wintertime Sulfate Formation across China: Historical Attribution and Future Projections</em></p>
+    <title>帕累托前沿揭示生态位进化的约束</title>
+    <link>https://doi.org/10.1073/pnas.2607212123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2607212123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jason Laurich</dc:creator>
+    <description>权衡是生物多样性的核心，因为它们通过限制多个适应度组分的同步优化来阻止优势表型的出现。然而，当整体表现的变化产生掩盖潜在约束的正相关时，权衡往往难以在经验上检测到。这里我们使用帕累托前沿——捕捉最优权衡解的边界——来检验浮游植物中决定生态位的性状（包括低资源耐受性、温度广度、盐耐受性和种群增长率）的进化约束。通过对经历资源限制和盐胁迫的实验进化莱茵衣藻种群，我们检测到广泛的帕累托前沿限制了生长速率</description>
+    <category>Pareto frontier</category>
+    <category>trade-offs</category>
+    <category>niche evolution</category>
+    <category>phytoplankton</category>
+    <category>experimental evolution</category>
+    <content:encoded><![CDATA[<h2>帕累托前沿揭示生态位进化的约束</h2>
+<p><em>Pareto fronts reveal constraints on the evolution of ecological niches</em></p>
 <ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：硫酸盐，冬季雾霾，大气化学，排放驱动，气象变化，SSP情景，中国</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：Pareto frontier，trade-offs，niche evolution，phytoplankton，experimental evolution</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yunyi Liang¹, Jingyi Li¹, Haochen Zuo¹, Mingxuan Xu¹, Qi Ying², Yunjiang Zhang¹, Junfeng Wang¹, Miao Feng, Yina Luo, Qinwen Tan, Song Guo³, Yele Sun⁴⁵, Min Hu³, Xiaodong Xie¹, Momei Qin¹, Jianlin Hu¹</li>
-<li><strong>作者单位</strong>：¹Nanjing University of Information Science and Technology；²Hong Kong University of Science and Technology；³Peking University；⁴Chinese Academy of Sciences；⁵Institute of Atmospheric Physics</li>
+<li><strong>作者</strong>：Jason Laurich¹, Anita Narwani², Joey R. Bernhardt¹</li>
+<li><strong>作者单位</strong>：¹University of Guelph；²Swiss Federal Institute of Aquatic Science and Technology</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>硫酸盐是中国冬季雾霾污染的重要贡献者，但在排放和气象变化下，其一次和二次途径的时空转变仍不清楚。使用更新的硫酸盐化学模拟显示，2014年一次贡献达到10-25%，到2019年大多数地区降至15%以下。同时，锰催化的气溶胶表面氧化（MN-AS）在全国范围内下降，但在京津冀地区仍占主导地位。相比之下，气溶胶水H2O2氧化（H2O2-AW）在2014-2019年间加强，在低硫酸盐地区占主导地位，而云过程在2016-2019年间在四川盆地和长三角地区变得至关重要（25-50%）。这些转变是由排放引起的前体物/氧化剂/催化剂水平和反应动力学变化，以及气象驱动的云液态水变化共同驱动的。在协同空气污染物和碳减排以及预测气象条件下，硫酸盐下降最为显著，因为SSP1-2.6下的气象变化进一步促进了硫酸盐的去除。MN-AS途径被大幅抑制，而H2O2-AW到2060年成为中国东部硫酸盐的主要二次来源。这些发现强调了在演变的气象条件下，需要采取区域差异化策略来有效降低硫酸盐浓度并缓解中国冬季雾霾。</p>
+</details><p><strong>中文摘要</strong><br>权衡是生物多样性的核心，因为它们通过限制多个适应度组分的同步优化来阻止优势表型的出现。然而，当整体表现的变化产生掩盖潜在约束的正相关时，权衡往往难以在经验上检测到。这里我们使用帕累托前沿——捕捉最优权衡解的边界——来检验浮游植物中决定生态位的性状（包括低资源耐受性、温度广度、盐耐受性和种群增长率）的进化约束。通过对经历资源限制和盐胁迫的实验进化莱茵衣藻种群，我们检测到广泛的帕累托前沿限制了生长速率和生态位决定性状的联合优化，从而限制了多变量胁迫耐受性的出现。重要的是，即使潜在性状相关性为正，帕累托前沿也揭示了权衡。我们发现帕累托前沿背后的性状协变结构强烈预测了进化结果：种群主要当性状相关性为中性或正性时向帕累托最优表型移动，而负性状相关性与有限的进化优化相关。将该框架扩展到浮游植物多样性，我们汇编了189种浮游植物的生态位决定性状。在宏观进化尺度上，我们检测到显著的帕累托前沿限制了浮游植物生态位决定性状的进化。然而，这些前沿并不总是重现莱茵衣藻种群中明显的权衡结构，表明决定微进化结果的力量（如遗传相关）可能在宏观进化时间尺度上得到解决。总之，我们的结果强调进化轨迹可能在不同尺度上有所不同，但多变量性状优化的基本限制在浮游植物中持续存在。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c07094">https://doi.org/10.1021/acs.est.6c07094</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2607212123">https://doi.org/10.1073/pnas.2607212123</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>私有林主偏好公共参与资助生物多样性保护</title>
-    <link>https://doi.org/10.1038/s41467-026-80047-0</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80047-0</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jesper Svensson</dc:creator>
-    <description>阻止生物多样性丧失需要大量额外资金，但财政压力和竞争性优先事项限制了公共支出。我们通过一项包含1,674名瑞典林主的选择实验，检验融资来源是否影响私有林主提供保护的意愿。我们在高生产力土地利用环境中测试了合同设计、保护措施和融资来源的偏好，该环境中保护涉及大量机会成本。涉及公共参与的融资优于纯私人融资。根据模型设定，私人方案必须每年每公顷多提供30.5-77.3美元，才能达到公共融资的可接受性。对</description>
-    <category>biodiversity conservation</category>
-    <category>private forest owners</category>
-    <category>choice experiment</category>
-    <category>conservation finance</category>
-    <category>public funding</category>
-    <category>Sweden</category>
-    <content:encoded><![CDATA[<h2>私有林主偏好公共参与资助生物多样性保护</h2>
-<p><em>Private forest owners prefer public involvement in financing biodiversity conservation</em></p>
+    <title>保守的候选细胞外电子传递机制在深层泥炭剖面中广泛存在且具有转录活性</title>
+    <link>https://doi.org/10.1038/s41467-026-80363-5</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80363-5</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Giulia Fiorito</dc:creator>
+    <description>北方泥炭地储存了全球约三分之一的土壤有机碳，然而控制碳周转的厌氧呼吸途径仍不清楚。在雨养泥炭沼泽中，无机末端电子受体（TEA）的稀缺和高CO2:CH4比率表明，仅靠产甲烷作用无法解释观测到的CO2产生。泥炭颗粒有机物（POM）被提议作为替代TEA，但使用此类细胞外TEA所需的候选细胞外电子传递（EET）机制的分布和原位表达仍未知。通过对瑞典四个雨养泥炭沼泽的泥炭剖面进行深度分辨的宏基因组学和宏转录</description>
+    <category>泥炭地</category>
+    <category>碳循环</category>
+    <category>微生物生态</category>
+    <category>细胞外电子传递</category>
+    <category>宏基因组学</category>
+    <content:encoded><![CDATA[<h2>保守的候选细胞外电子传递机制在深层泥炭剖面中广泛存在且具有转录活性</h2>
+<p><em>Conserved candidate extracellular electron transfer machinery is widespread and transcriptionally active across deep peat profiles</em></p>
 <ul>
 <li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）；经济学组（可持续金融与ESG）</li>
-<li><strong>标签</strong>：biodiversity conservation，private forest owners，choice experiment，conservation finance，public funding，Sweden</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：泥炭地，碳循环，微生物生态，细胞外电子传递，宏基因组学</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jesper Svensson¹, Lundhede Thomas²³, Nils Droste¹²</li>
-<li><strong>作者单位</strong>：¹Lund University；²University of Copenhagen；³University of Pretoria</li>
+<li><strong>作者</strong>：Giulia Fiorito¹², Taylor Priest¹²³, Bledina Dede¹², Hanna Zehnle¹², Martin H. Schroth¹², Michael Sander¹², Marie Charlotte Schoelmerich¹²</li>
+<li><strong>作者单位</strong>：¹ETH Zurich；²Institute of Biogeochemistry and Pollutant Dynamics；³Institute of Microbiology</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>阻止生物多样性丧失需要大量额外资金，但财政压力和竞争性优先事项限制了公共支出。我们通过一项包含1,674名瑞典林主的选择实验，检验融资来源是否影响私有林主提供保护的意愿。我们在高生产力土地利用环境中测试了合同设计、保护措施和融资来源的偏好，该环境中保护涉及大量机会成本。涉及公共参与的融资优于纯私人融资。根据模型设定，私人方案必须每年每公顷多提供30.5-77.3美元，才能达到公共融资的可接受性。对纯公共和混合融资的偏好没有显著差异。在开放式回答中，林主将公共资助者与信任和可靠性联系起来。这些发现表明，公共资金可以针对高成本、高影响的保护实践，如森林再湿化和提高鸟类多样性。混合融资和政府去风险化也可能有助于扩大保护努力。</p>
+</details><p><strong>中文摘要</strong><br>北方泥炭地储存了全球约三分之一的土壤有机碳，然而控制碳周转的厌氧呼吸途径仍不清楚。在雨养泥炭沼泽中，无机末端电子受体（TEA）的稀缺和高CO2:CH4比率表明，仅靠产甲烷作用无法解释观测到的CO2产生。泥炭颗粒有机物（POM）被提议作为替代TEA，但使用此类细胞外TEA所需的候选细胞外电子传递（EET）机制的分布和原位表达仍未知。通过对瑞典四个雨养泥炭沼泽的泥炭剖面进行深度分辨的宏基因组学和宏转录组学分析，我们在优势但未培养的酸杆菌门和疣微菌门中鉴定了保守的、结构和转录支持的候选EET机制，包括多血红素细胞色素和外膜孔蛋白，排列在共线基因簇中。该机制在数米深度内具有转录活性，同时伴随更广泛的厌氧呼吸途径，而甲烷循环过程在上层更为突出。这些发现为研究泥炭地微生物中候选EET机制及其在碳循环中的更广泛作用建立了分子框架。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80047-0">https://doi.org/10.1038/s41467-026-80047-0</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80363-5">https://doi.org/10.1038/s41467-026-80363-5</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>隧道爆破产生意外有机污染物排放与职业健康风险</title>
-    <link>https://doi.org/10.1021/acs.est.6c09374</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c09374</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Xiaoguang Wang</dc:creator>
-    <description>工业炸药在基础设施建设中的广泛应用导致爆破污染物及相关职业健康风险。以往研究多集中于理想条件下的单一组分炸药，忽视了实际施工现场多介质环境的复杂性。本研究对七个隧道施工地点的气体、颗粒物和土壤进行了系统采样，并开发了一种综合方法，通过气相色谱-轨道阱质谱（GC-Orbitrap）非靶向分析（NTA），结合ToxCast数据库和毒理学优先指数（ToxPi）的计算毒理学方法，识别爆破产生的有机污染物中</description>
-    <category>爆破污染物</category>
-    <category>职业健康风险</category>
-    <category>有机污染物</category>
-    <category>非靶向分析</category>
-    <category>污染物扩散模拟</category>
-    <content:encoded><![CDATA[<h2>隧道爆破产生意外有机污染物排放与职业健康风险</h2>
-<p><em>Tunnel Blasting Generates Unexpected Organic Pollutant Emissions and Occupational Health Risks</em></p>
+    <title>美国食品供应中的食品添加剂：监管分歧、市场集中度与暴露模式</title>
+    <link>https://doi.org/10.1073/pnas.2615759123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2615759123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Sevval Buse Sariman</dc:creator>
+    <description>食品添加剂在现代食品系统中被广泛使用，但其分布、在购买中的普遍程度以及监管情况仍未得到充分理解。我们通过整合监管分类、产品级成分数据和家庭购买行为，对美国某些食品添加剂进行了分类分析。我们识别出34种在政策和媒体讨论中频繁被提及的添加剂，并根据美国、欧盟和加利福尼亚州的监管状态对其进行分类。利用美国农业部全球品牌食品产品数据库，我们记录了超过43万种产品中添加剂的存在情况，并表明添加剂的存在集中在</description>
+    <category>食品添加剂</category>
+    <category>监管分歧</category>
+    <category>市场集中度</category>
+    <category>暴露模式</category>
+    <category>食品政策</category>
+    <content:encoded><![CDATA[<h2>美国食品供应中的食品添加剂：监管分歧、市场集中度与暴露模式</h2>
+<p><em>Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns</em></p>
 <ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：爆破污染物，职业健康风险，有机污染物，非靶向分析，污染物扩散模拟</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Xiaoguang Wang¹, Lihui Liu¹, Yuqing He¹, Yanfen Hao¹, Fengjie Chen¹, Tao He, Yong Liang¹, Yingkang Yao¹, Pu Wang¹, Jingfu Liu¹</li>
-<li><strong>作者单位</strong>：¹Jianghan University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>工业炸药在基础设施建设中的广泛应用导致爆破污染物及相关职业健康风险。以往研究多集中于理想条件下的单一组分炸药，忽视了实际施工现场多介质环境的复杂性。本研究对七个隧道施工地点的气体、颗粒物和土壤进行了系统采样，并开发了一种综合方法，通过气相色谱-轨道阱质谱（GC-Orbitrap）非靶向分析（NTA），结合ToxCast数据库和毒理学优先指数（ToxPi）的计算毒理学方法，识别爆破产生的有机污染物中的关键风险组分。通过综合评估毒性效应、环境行为和暴露因素，最终确定了23种有机污染物的优先控制清单。基于该清单，利用计算流体动力学（CFD）模拟表征污染物扩散模式，并评估全国范围内的排放风险。多环芳烃（PAHs）和挥发性有机化合物（VOCs）的年排放量估计分别为86.3吨和347.8吨。该研究为爆破污染物的准确风险评估和控制提供了重要的理论基础，同时支持基于科学的操作指南和职业暴露管理策略的制定。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c09374">https://doi.org/10.1021/acs.est.6c09374</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>基于质谱成像的妊娠期PFAS跨胎盘转移时空图谱</title>
-    <link>https://doi.org/10.1021/acs.est.6c14720</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c14720</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Hailin Shang</dc:creator>
-    <description>妊娠期是全氟和多氟烷基物质（PFAS）易感的关键时期。跨胎盘PFAS转移通常通过分娩时的母血-脐血比较来评估，但其在妊娠期间的时空动态和跨胎盘机制仍知之甚少。本研究开发了一种解吸电喷雾电离-多反应监测质谱成像（DESI-MRM MSI）方法，能够可视化结构多样的PFAS。我们揭示了全氟辛酸（PFOA）和全氟辛烷磺酸（PFOS）在发育中胎盘和胎儿中的时空异质性。两种化合物在早期阶段胎盘分布相对均匀，</description>
-    <content:encoded><![CDATA[<h2>基于质谱成像的妊娠期PFAS跨胎盘转移时空图谱</h2>
-<p><em>Spatiotemporal Mapping of PFAS Transplacental Transfer during Gestational Development by Mass Spectrometry Imaging</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Hailin Shang¹, Yixuan Huang¹², Zehua Liu¹, Yi Yang¹, Wenyi Li¹, Yaru Tian¹, Jinqi Sun¹, Shengtao Ma², Yuping Ning², Yi Wan¹</li>
-<li><strong>作者单位</strong>：¹Peking University；²Guangzhou Medical University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>妊娠期是全氟和多氟烷基物质（PFAS）易感的关键时期。跨胎盘PFAS转移通常通过分娩时的母血-脐血比较来评估，但其在妊娠期间的时空动态和跨胎盘机制仍知之甚少。本研究开发了一种解吸电喷雾电离-多反应监测质谱成像（DESI-MRM MSI）方法，能够可视化结构多样的PFAS。我们揭示了全氟辛酸（PFOA）和全氟辛烷磺酸（PFOS）在发育中胎盘和胎儿中的时空异质性。两种化合物在早期阶段胎盘分布相对均匀，但从E14.5起逐渐富集于迷路区。在该时间窗口内，胎儿与母体的PFOA分布比达到接近出生水平的79-94%，表明胎儿在发育早期已大量暴露。我们将这些PFAS时空模式与胎盘单核转录组学获得的细胞分化信息相结合，鉴定出OATP4A1是屏障形成过程中介导跨胎盘PFAS转移的关键转运体。分子对接进一步验证了PFAS与OATP4A1的结合亲和力，并发现链长依赖性结合模式，长链PFAS通常表现出更有利的预测相互作用。将时空成像与组学相结合，为识别关键胎儿暴露窗口和阐明跨胎盘机制提供了一种方法。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c14720">https://doi.org/10.1021/acs.est.6c14720</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>羟基自由基介导的有机质转化的耦合途径与选择性调控水稻-旱地轮作土壤碳封存</title>
-    <link>https://doi.org/10.1021/acs.est.6c07811</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c07811</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yanqi Xiao</dc:creator>
-    <description>Fe(II)介导的羟基自由基（•OH）形成在水稻-旱地轮作土壤的有机质（OM）转化中起关键作用。然而，轮作制度对Fe(II)形态、•OH产生和分子组成的影响，以及它们对碳封存的耦合效应仍知之甚少，特别是关于OM转化的分子水平机制。在此，我们研究了长期玉米-水稻（MR）和大豆-水稻（SR）轮作土壤在氧化过程中•OH驱动的OM转化。在土壤氧化过程中，MR土壤由于其丰富的活性Fe(II)相，表现出更高的</description>
-    <category>土壤有机质</category>
-    <category>羟基自由基</category>
-    <category>碳封存</category>
-    <category>水稻-旱地轮作</category>
-    <category>Fe(II)氧化</category>
-    <content:encoded><![CDATA[<h2>羟基自由基介导的有机质转化的耦合途径与选择性调控水稻-旱地轮作土壤碳封存</h2>
-<p><em>Coupled Pathways and Selectivity of Organic Matter Transformation Mediated by Hydroxyl Radical Regulate Carbon Sequestration in Paddy-Upland Rotation Soils</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（土地利用与农业）</li>
-<li><strong>标签</strong>：土壤有机质，羟基自由基，碳封存，水稻-旱地轮作，Fe(II)氧化</li>
+<li><strong>标签</strong>：食品添加剂，监管分歧，市场集中度，暴露模式，食品政策</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yanqi Xiao¹, Wei Peng¹, Pengshuai Feng¹, Taoyuan Ouyang¹, Shuai Wang¹, Ao Qian², Qihong Zhu³⁴, Wenjuan Liao¹, Haojie Cui¹, Fu Liu¹</li>
-<li><strong>作者单位</strong>：¹Hunan Agricultural University；²Jianghan University；³Chinese Academy of Sciences；⁴Institute of Subtropical Agriculture</li>
+<li><strong>作者</strong>：Sevval Buse Sariman¹, Jeta Rudi Polloshka¹, David Just², Vincenzina Caputo¹³</li>
+<li><strong>作者单位</strong>：¹Michigan State University；²Cornell University；³Korea University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>Fe(II)介导的羟基自由基（•OH）形成在水稻-旱地轮作土壤的有机质（OM）转化中起关键作用。然而，轮作制度对Fe(II)形态、•OH产生和分子组成的影响，以及它们对碳封存的耦合效应仍知之甚少，特别是关于OM转化的分子水平机制。在此，我们研究了长期玉米-水稻（MR）和大豆-水稻（SR）轮作土壤在氧化过程中•OH驱动的OM转化。在土壤氧化过程中，MR土壤由于其丰富的活性Fe(II)相，表现出更高的•OH产生，而SR土壤的CO2产生量高出1.26-1.38倍。基于光学光谱和超高分辨率质谱的分子分析表明，SR特有的OM含有更多低氧、高度不饱和的化合物，比MR特有的OM更容易受到•OH诱导的碳矿化。精确质量差计算进一步表明，SR土壤中的OM通过C═C断裂和加氧经历了更多氧化，而MR土壤中的OM表现出涉及酚类和醌类化合物的大分子聚合物形成增强。此外，含N和S的分子式比CHO化合物更容易发生氧化降解，从而促进碳矿化。这些发现提供了分子水平的机制见解，说明OM组成而非仅•OH产量如何调控水稻-旱地轮作土壤的碳封存。</p>
+</details><p><strong>中文摘要</strong><br>食品添加剂在现代食品系统中被广泛使用，但其分布、在购买中的普遍程度以及监管情况仍未得到充分理解。我们通过整合监管分类、产品级成分数据和家庭购买行为，对美国某些食品添加剂进行了分类分析。我们识别出34种在政策和媒体讨论中频繁被提及的添加剂，并根据美国、欧盟和加利福尼亚州的监管状态对其进行分类。利用美国农业部全球品牌食品产品数据库，我们记录了超过43万种产品中添加剂的存在情况，并表明添加剂的存在集中在零食、饮料和烘焙产品等包装食品类别中。将这些数据与NielsenIQ消费者面板食品购买记录相关联，使我们能够估计购买加权添加剂流行度，并检查其经济和社会人口统计学相关性。结果表明，少数添加剂在含有研究添加剂的产品和购买中占据了不成比例的份额。含有这些添加剂的产品定价低于可比替代品，且这些产品的购买与收入和受教育程度呈负相关，即低收入和受教育程度较低的家庭在大多数食品类别中花费更多购买含有目标添加剂的产品。这些发现提供了关于添加剂使用如何转化为现实世界购买模式的证据。通过强调价格和监管结构在塑造这些模式中的作用，我们的发现为美国当前的政策辩论和监管行动提供了信息。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c07811">https://doi.org/10.1021/acs.est.6c07811</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2615759123">https://doi.org/10.1073/pnas.2615759123</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>优化食物-生物能源共生以实现食物系统脱碳的系统性协同效益</title>
-    <link>https://doi.org/10.1021/acs.est.6c11662</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c11662</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jiahao Xing</dc:creator>
-    <description>食物系统脱碳面临一个被忽视的约束：全链条的能源使用对气候影响贡献显著，但其分布式特性使集中式可再生能源难以匹配。生物废物转化为能源提供了一种通过本地生物能源解决的方案，但尚不存在空间优化的框架来整合生物废物、转化技术和终端用途以实现系统级协同效益。在此，我们为中国开发了省级食物-生物能源共生系统。我们优化了可用生物废物在转化技术之间的分配，按照需求和排序规则将产生的能源产品分配给兼容的终端用途，并</description>
+    <title>两个温带站点不同海洋环境下Synechococcus色素多样性的季节模式</title>
+    <link>https://doi.org/10.1073/pnas.2624314123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2624314123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Louison Dufour</dc:creator>
+    <description>对光的竞争推动了浮游植物物种间广泛的色素多样化，然而这种多样性如何影响它们在野外的时空分布至今很少被研究。蓝藻Synechococcus是解决这一问题的理想模型，因为该群体已占据了海洋环境中大多数光谱生态位。本文采用基于标记序列招募的宏基因组方法，分析了法国海岸外两个具有不同海洋环境的时间序列站点中Synechococcus色素类型（PTs）的季节演替。两个站点均观察到显著的季节性。浅层、永久混合</description>
+    <category>海洋浮游植物</category>
+    <category>Synechococcus</category>
+    <category>色素多样性</category>
+    <category>季节演替</category>
+    <category>宏基因组</category>
+    <content:encoded><![CDATA[<h2>两个温带站点不同海洋环境下Synechococcus色素多样性的季节模式</h2>
+<p><em>Seasonal patterns in Synechococcus pigment diversity at two temperate sites with contrasting oceanic regimes</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：海洋浮游植物，Synechococcus，色素多样性，季节演替，宏基因组</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Louison Dufour¹²³, Emile Faure¹²³, Frédéric Partensky¹²³, F. Mattei¹³⁴, Julia Uitz¹³⁴, Flavien Petit¹³⁴, Vincenzo Vellucci¹³⁴⁵⁶⁷, Melek Golbol¹³⁴⁶⁷, Morgane Ratin¹²³, Bastian Gouriou¹²³, Martin Gachenot¹²³, Julia Clairet¹²³, Gregory K. Farrant, Mark Hoebeke¹²³, Erwan Corre¹²³, David Antoine¹³⁴⁸, Anne‐Claire Baudoux¹²³, Estelle Bigeard¹²³, Sarah Bureau¹³⁵, Jade Castel¹³⁵, Aurélie Chambouvet¹²³, Douglas Couet¹²³, Romain Cre hriou¹³⁵, Colomban de Vargas¹²³, Céline Dimier¹³⁴⁶⁷, Florence Le Gall¹²³, Laure Guillou¹²³, Nicolas Henry¹²³, Fabienne Rigaut‐Jalabert¹²³, Christian Jeanthon¹²³, Sarah Romac¹²³, Nathalie Simon¹²³, Jérémy Szymczak¹²³, Clara Trellu¹²³, Marie Walde¹²³, Anna E. Hickman⁹, Stephanie Dutkiewicz¹⁰, David M. Kehoe¹¹, Fabrice Not¹²³, Éric Thiébaut¹²³⁵, Laurence Garczarek¹²³</li>
+<li><strong>作者单位</strong>：¹Centre National de la Recherche Scientifique；²Station Biologique de Roscoff；³Sorbonne Université；⁴Laboratoire d’Océanographie de Villefranche；⁵Unité d&#39;Appui et de Recherche OSUPS；⁶Laboratoire de Biologie du Développement de Villefranche-sur-Mer；⁷Institut de la Mer de Villefranche；⁸Curtin University；⁹University of Southampton；¹⁰Massachusetts Institute of Technology；¹¹Indiana University Bloomington</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>对光的竞争推动了浮游植物物种间广泛的色素多样化，然而这种多样性如何影响它们在野外的时空分布至今很少被研究。蓝藻Synechococcus是解决这一问题的理想模型，因为该群体已占据了海洋环境中大多数光谱生态位。本文采用基于标记序列招募的宏基因组方法，分析了法国海岸外两个具有不同海洋环境的时间序列站点中Synechococcus色素类型（PTs）的季节演替。两个站点均观察到显著的季节性。浅层、永久混合的英吉利海峡站点SOMLIT-Astan以绿色光专性类型（PT 3a）在春季达到峰值，以及色适应型A（PT 3dA）在冬季占Synechococcus群落的大部分为特征，两者交替出现。相比之下，深层的地中海站点BOUSSOLE的色素多样性要高得多。在上层，两种主要的PT是蓝光专性类型（PT 3c），在夏季和秋季主导群落，以及PT 3dA细胞，在春季更丰富。第三丰富的PT是色适应型B（PT 3dB），在深秋时占表层群落的15%。引人注目的是，PT 3dA在一年中的大部分时间里在深层占主导地位。PT丰度、进化枝丰度和环境因素（特别是水色指数）之间的多变量分析表明，PT、特定进化枝和生态位之间存在不寻常的关联。这项研究将有助于完善Synechococcus PTs以及一般浮游植物群体的分布模型。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2624314123">https://doi.org/10.1073/pnas.2624314123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>从干涸的田野到空空的盘子：追踪欧洲农业供应链中的干旱暴露</title>
+    <link>https://doi.org/10.1021/acs.est.6c08935</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c08935</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Francis Isidore Barre</dc:creator>
+    <description>气候变化预计将加剧欧洲干旱的频率和严重程度，危及农业生产和粮食系统。由于干旱严重程度在一个国家内可能差异很大，供应链风险建模必须捕捉次国家级的生产和出口专业化，以准确地将干旱情景和观测与面临风险的消费者联系起来。本研究通过开发国家食品和农业生物质投入产出（FABIO）模型的次国家级（NUTS-2）版本实现了这一点。我们评估了食品商品如何暴露于2018年北欧干旱，通过区域间贸易追踪干旱暴露的作物生产</description>
+    <category>drought</category>
+    <category>agricultural supply chain</category>
+    <category>input-output model</category>
     <category>food system</category>
-    <category>bioenergy</category>
-    <category>waste-to-energy</category>
-    <category>spatial optimization</category>
-    <category>decarbonization</category>
-    <category>co-benefits</category>
-    <category>China</category>
-    <category>provincial analysis</category>
-    <content:encoded><![CDATA[<h2>优化食物-生物能源共生以实现食物系统脱碳的系统性协同效益</h2>
-<p><em>Optimized Food-Bioenergy Symbiosis for Systemic Cobenefits in Food System Decarbonization</em></p>
+    <category>climate change</category>
+    <category>trade</category>
+    <category>risk assessment</category>
+    <content:encoded><![CDATA[<h2>从干涸的田野到空空的盘子：追踪欧洲农业供应链中的干旱暴露</h2>
+<p><em>From Dry Fields to Empty Plates: Tracing Drought Exposure across European Agriculture Supply Chains</em></p>
 <ul>
 <li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：SDG-建模组（能源系统建模、脱碳路径与情景）；资源循环组（固废管理与处理、资源回收与再利用、循环经济）</li>
-<li><strong>标签</strong>：food system，bioenergy，waste-to-energy，spatial optimization，decarbonization，co-benefits，China，provincial analysis</li>
+<li><strong>建议关注</strong>：SDG-建模组（LCA与足迹分析）；矿产生态组（土地利用与农业）</li>
+<li><strong>标签</strong>：drought，agricultural supply chain，input-output model，food system，climate change，trade，risk assessment</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jiahao Xing¹², Junnian Song¹, Chaoshuo Liu¹, Tingyu Hu¹, Qilin Cao¹, Tianfu Yao¹, Aiyuan Jia¹³, Jingzheng Ren⁴, Wei Yang¹</li>
-<li><strong>作者单位</strong>：¹Jilin University；²Chinese Academy of Sciences；³Xiamen University；⁴Hong Kong Polytechnic University</li>
+<li><strong>作者</strong>：Francis Isidore Barre¹², Jaime Gaona³, Edgar G. Hertwich⁴, Anders Hammer Strømman¹, Daniel Dean Moran²⁵</li>
+<li><strong>作者单位</strong>：¹Norwegian University of Science and Technology；²NILU；³Research Institute for Geo-Hydrological Protection；⁴International Institute for Applied Systems Analysis；⁵Tohoku University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>食物系统脱碳面临一个被忽视的约束：全链条的能源使用对气候影响贡献显著，但其分布式特性使集中式可再生能源难以匹配。生物废物转化为能源提供了一种通过本地生物能源解决的方案，但尚不存在空间优化的框架来整合生物废物、转化技术和终端用途以实现系统级协同效益。在此，我们为中国开发了省级食物-生物能源共生系统。我们优化了可用生物废物在转化技术之间的分配，按照需求和排序规则将产生的能源产品分配给兼容的终端用途，并评估了由此产生的在废物减少、能源供应、养分循环、温室气体减排和经济回报方面的涌现性协同效益。结果表明，国家食物系统气候影响中可归因于其能源使用的比例超过40%。黑龙江优先将固体燃料用于作物生产，而广东则倾向于将液体生物燃料用于城市食品服务，展示了主导原料在重塑食物-生物能源共生下游配置中的作用。在全国范围内，当食物系统外使用的剩余能源被计入时，食物-生物能源共生可减缓19%的食物系统气候影响。在同一核算边界下，区域减缓份额从4%到56%不等，揭示了数量级的次国家级不平等。本研究提供了一个将生物能源嵌入食物系统的框架，以协调气候减缓与次国家级能力和公平性。</p>
+</details><p><strong>中文摘要</strong><br>气候变化预计将加剧欧洲干旱的频率和严重程度，危及农业生产和粮食系统。由于干旱严重程度在一个国家内可能差异很大，供应链风险建模必须捕捉次国家级的生产和出口专业化，以准确地将干旱情景和观测与面临风险的消费者联系起来。本研究通过开发国家食品和农业生物质投入产出（FABIO）模型的次国家级（NUTS-2）版本实现了这一点。我们评估了食品商品如何暴露于2018年北欧干旱，通过区域间贸易追踪干旱暴露的作物生产（干旱条件由欧空局MetOp卫星上的EUMETSAT ASCAT仪器测量）直至最终需求。我们表明干旱事件可能影响遥远地区，因为贸易在区域间重新分配风险。国家模型可能显著掩盖区域差异，显示出人为的均匀干旱暴露。这些发现证明了高分辨率贸易模型对于识别脆弱供应链和为欧洲粮食系统气候适应策略提供信息的重要性。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c11662">https://doi.org/10.1021/acs.est.6c11662</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c08935">https://doi.org/10.1021/acs.est.6c08935</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>住宅太阳能电池板划算吗？美国西南部住房市场的私人、市场和环境回报</title>
-    <link>https://doi.org/10.1016/j.reseneeco.2026.101620</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.reseneeco.2026.101620</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Lawrence D. LaPlue</dc:creator>
-    <description></description>
-    <content:encoded><![CDATA[<h2>住宅太阳能电池板划算吗？美国西南部住房市场的私人、市场和环境回报</h2>
-<p><em>Do residential solar panels pay? Private, market, and environmental returns in a southwestern U.S. housing market</em></p>
+    <title>模拟北美森林衰退对全新世中期春季和夏季干燥的响应</title>
+    <link>https://doi.org/10.1073/pnas.2616010123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2616010123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Alfred Wilson</dc:creator>
+    <description>植被调节全球碳、水和能量循环，但其分布和生产力对气候变化的响应尚不确定。古气候重建提供了过去植被-气候相互作用的观测，有助于评估未来变化。孢粉学数据集表明，全新世中期（1万至4千年前）夏季比工业化前更温暖，导致北美大平原干燥、森林衰退和以草地为主的更开阔景观。然而，这种植被变化的机制强迫尚不清楚。我们使用英国地球系统模型v1.1对全新世中期（6000年前）进行了古气候模拟，再现了代用记录中识别的主</description>
+    <category>paleoclimate</category>
+    <category>forest decline</category>
+    <category>vegetation-climate interaction</category>
+    <category>Earth system model</category>
+    <category>drought</category>
+    <category>mid-Holocene</category>
+    <content:encoded><![CDATA[<h2>模拟北美森林衰退对全新世中期春季和夏季干燥的响应</h2>
+<p><em>North American forest dieback simulated in response to mid-Holocene spring and summer drying</em></p>
 <ul>
-<li><strong>期刊</strong>：Resource and Energy Economics</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：comment</li>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：paleoclimate，forest decline，vegetation-climate interaction，Earth system model，drought，mid-Holocene</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Alfred Wilson¹², Peter Hopcroft³, Charles J. R. Williams⁴⁵, Paul A. Wilson¹²</li>
+<li><strong>作者单位</strong>：¹National Oceanography Centre；²University of Southampton；³University of Birmingham；⁴University of Bristol；⁵University College London</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>植被调节全球碳、水和能量循环，但其分布和生产力对气候变化的响应尚不确定。古气候重建提供了过去植被-气候相互作用的观测，有助于评估未来变化。孢粉学数据集表明，全新世中期（1万至4千年前）夏季比工业化前更温暖，导致北美大平原干燥、森林衰退和以草地为主的更开阔景观。然而，这种植被变化的机制强迫尚不清楚。我们使用英国地球系统模型v1.1对全新世中期（6000年前）进行了古气候模拟，再现了代用记录中识别的主要气候特征。模拟显示，由于全新世中期与工业化前之间副热带大气环流差异减少了对中大陆的水分输送并增加了水分胁迫，大平原森林广泛退缩。在公认的夏季干燥之上，我们报告了由纬向环流远程强迫驱动的大型春季水分亏缺。尽管所有植物类型的能量生产普遍下降，但大平原的干燥有利于草地扩张，因为树木对光照的竞争被消除。因此，草地悖论性地在水分胁迫最大、树木最接近其生理极限的地方扩张最多。我们的结果证明了生态系统对水文气候变化的敏感非线性响应，增进了我们对未来气候变化对北美这一粮食生产关键区域植被潜在影响的理解。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2616010123">https://doi.org/10.1073/pnas.2616010123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>全农场优化个性化建议帮助小农户提高盈利和收入</title>
+    <link>https://doi.org/10.1073/pnas.2616111123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2616111123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Junji Koide</dc:creator>
+    <description>资源错配阻碍农业发展：全球小农户在异质性约束下，在竞争性需求之间分配稀缺资源时面临复杂的权衡。然而，农业政策与咨询服务往往一刀切或只关注单一杠杆（一种投入、一种作物或一种做法），导致错配和分配权衡及其对家庭结果的影响在很大程度上未被解决。我们通过将全农场优化——长期局限于基于模型的模拟——转化为个性化推广工具，并通过对莫桑比克小农户的随机田间实验展示其实用价值，来帮助弥合这一差距。接受干预的家庭获</description>
+    <category>smallholder farmers</category>
+    <category>farm optimization</category>
+    <category>agricultural extension</category>
+    <category>Mozambique</category>
+    <category>randomized field experiment</category>
+    <category>income</category>
+    <content:encoded><![CDATA[<h2>全农场优化个性化建议帮助小农户提高盈利和收入</h2>
+<p><em>Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（土地利用与农业）</li>
+<li><strong>标签</strong>：smallholder farmers，farm optimization，agricultural extension，Mozambique，randomized field experiment，income</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Junji Koide¹, Cassamo Sumila², Guenwoo Lee¹</li>
+<li><strong>作者单位</strong>：¹Japan International Research Center for Agricultural Sciences；²Instituto de Investigação Agrária de Moçambique</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>资源错配阻碍农业发展：全球小农户在异质性约束下，在竞争性需求之间分配稀缺资源时面临复杂的权衡。然而，农业政策与咨询服务往往一刀切或只关注单一杠杆（一种投入、一种作物或一种做法），导致错配和分配权衡及其对家庭结果的影响在很大程度上未被解决。我们通过将全农场优化——长期局限于基于模型的模拟——转化为个性化推广工具，并通过对莫桑比克小农户的随机田间实验展示其实用价值，来帮助弥合这一差距。接受干预的家庭获得了完全基于其自身数据生成的农场范围分配计划，旨在在资源、生计和生存约束下最大化净作物收入。该干预提高了净作物收入以及计入家庭劳动力后的作物利润。行为证据表明，资源向模型推荐作物重新分配。我们没有发现营养、牲畜资产或非农收入恶化的证据；作物收入增长转化为更高的家庭总收入。这些发现凸显了将全农场规划转化为基于实证的决策支持，以改善小农户盈利能力和提高收入的潜力。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2616111123">https://doi.org/10.1073/pnas.2616111123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>2022年森林砍伐和退化加剧抵消了巴西的REDD+成果</title>
+    <link>https://doi.org/10.1038/s41467-026-81135-x</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-81135-x</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Celso H. L. Silva</dc:creator>
+    <description>2022年和2023年巴西的森林砍伐和森林火灾增加，但官方排放量将在下一份双年更新报告中报告。我们独立复制了巴西的国家森林参考排放水平（FREL），并将基于核算的评估与基于自助重采样和贝叶斯结构时间序列的概率推断相结合，在官方报告之前评估REDD+绩效。2022年排放量超过FREL 2.46亿吨二氧化碳当量（37%），逆转了自2006年以来报告减少的趋势，并超出了2017-2021年动态的预期范围</description>
+    <content:encoded><![CDATA[<h2>2022年森林砍伐和退化加剧抵消了巴西的REDD+成果</h2>
+<p><em>Increased deforestation and forest degradation counteract Brazil’s REDD+ results in 2022</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：未分类</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Lawrence D. LaPlue¹, Jamal Mamkhezri¹²</li>
-<li><strong>作者单位</strong>：¹New Mexico State University；²Georgia Institute of Technology</li>
+<li><strong>作者</strong>：Celso H. L. Silva¹², Edriano A. B. de Souza¹, Ane A. C. Alencar¹, Camila V. J. Silva¹, Adriano de L. Santos², Phelipe S. de Araújo², Ana T. G. Freire², Bárbara Zimbres¹, Paulo R. S. Moutinho¹, Patricia Fernanda Pinho¹, Ana Carolina Moreira Pessôa¹, Gabriela C. P. S. Savian¹, Nathália S. Carvalho³, João Reis, David M. Lapola⁴, Thais Michele Rosan⁵, Viola Heinrich⁶⁷, Jos Barlow³, Joice Ferreira⁸, Érika Berenguer³⁹, Sassan S Saatchi¹⁰¹¹, Liana O. Anderson¹², Luiz E. O. C. Aragão⁵¹³</li>
+<li><strong>作者单位</strong>：¹Instituto de Pesquisa Ambiental da Amazônia；²Universidade Federal do Maranhão；³Lancaster University；⁴Universidade Estadual de Campinas (UNICAMP)；⁵University of Exeter；⁶University of Bristol；⁷GFZ Helmholtz Centre for Geosciences；⁸Embrapa Amazônia Oriental；⁹University of Oxford；¹⁰California Institute of Technology；¹¹Jet Propulsion Laboratory；¹²Centro Nacional de Monitoramento e Alertas de Desastres Naturais；¹³Instituto Nacional de Pesquisas Espaciais</li>
 </ul>
-</details><p><strong>资源信息</strong>  </p>
+</details><p><strong>中文摘要</strong><br>2022年和2023年巴西的森林砍伐和森林火灾增加，但官方排放量将在下一份双年更新报告中报告。我们独立复制了巴西的国家森林参考排放水平（FREL），并将基于核算的评估与基于自助重采样和贝叶斯结构时间序列的概率推断相结合，在官方报告之前评估REDD+绩效。2022年排放量超过FREL 2.46亿吨二氧化碳当量（37%），逆转了自2006年以来报告减少的趋势，并超出了2017-2021年动态的预期范围。2023年，排放量比FREL低1700万吨二氧化碳当量，约为巴西2006-2020年平均结果的23倍。模拟包含管理森林外火灾和几何选择性采伐（作为合法采伐的代理）的修改后FREL，将基线提高8.3%，并表明目前仅报告了39%的退化排放。</p>
+<p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.reseneeco.2026.101620">https://doi.org/10.1016/j.reseneeco.2026.101620</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-81135-x">https://doi.org/10.1038/s41467-026-81135-x</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>德国农民采用现代农林复合系统的意愿、自我认同与气候变化风险感知</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109344</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109344</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Pallauf Magdalena</dc:creator>
-    <description>农林复合系统可以通过多样化收入来源和提供调节性生态系统服务来增强农场韧性。然而，其采用率仍然较低。本研究调查了与农民采用农林复合系统用于牛放牧和树木商业利用意愿相关的行为因素。德国于2023年取消了农田树木商业利用的主要监管障碍，为行为分析提供了及时的背景。我们通过将农民对当前牧场系统易受气候变化影响的评估与对拟采用的现代农林复合系统的评估相结合，扩展了许多行为研究中的新技术视角。基于对174个拥</description>
-    <category>农林复合系统</category>
-    <category>农民采用意愿</category>
-    <category>气候变化风险感知</category>
-    <category>行为因素</category>
-    <category>政策建议</category>
-    <content:encoded><![CDATA[<h2>德国农民采用现代农林复合系统的意愿、自我认同与气候变化风险感知</h2>
-<p><em>German farmers&#39; intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions</em></p>
+    <title>自然时间变化驱动拟采矿深海底栖生物群落的生物多样性与耦合生态系统转变</title>
+    <link>https://doi.org/10.1038/s41467-026-79807-9</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79807-9</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jeroen Ingels</dc:creator>
+    <description>多金属结核采矿正在中东部太平洋的克拉里昂-克利珀顿断裂带（CCZ）进行商业勘探，但检测其影响需要捕捉自然生态变异的参考条件。大多数CCZ调查是空间快照，时间重复有限，因此无法将自然变异与人为变化分开。我们展示了NORI-D地区（约1700个样本，约36万个标本）跨微生物、有孔虫、小型底栖动物和大型底栖动物的综合三年基线。时间变异主导了群落变化，解释了约30%的总变异，而三个管理区之间的空间差异约占</description>
+    <category>深海采矿</category>
+    <category>底栖生物群落</category>
+    <category>生物多样性</category>
+    <category>自然时间变异</category>
+    <category>克拉里昂-克利珀顿断裂带</category>
+    <content:encoded><![CDATA[<h2>自然时间变化驱动拟采矿深海底栖生物群落的生物多样性与耦合生态系统转变</h2>
+<p><em>Natural temporal variation drives biodiversity and coupled ecosystem shifts in abyssal benthos targeted for mining</em></p>
 <ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-11</li>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、矿产资源与开采）</li>
+<li><strong>标签</strong>：深海采矿，底栖生物群落，生物多样性，自然时间变异，克拉里昂-克利珀顿断裂带</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jeroen Ingels¹, Bryan J. O’Malley², Olivier Laroche³, Patrick Schwing², Giovanni dos Santos⁴</li>
+<li><strong>作者单位</strong>：¹Earth Sciences New Zealand；²Eckerd College；³Cawthron Institute；⁴Universidade Federal de Pernambuco</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>多金属结核采矿正在中东部太平洋的克拉里昂-克利珀顿断裂带（CCZ）进行商业勘探，但检测其影响需要捕捉自然生态变异的参考条件。大多数CCZ调查是空间快照，时间重复有限，因此无法将自然变异与人为变化分开。我们展示了NORI-D地区（约1700个样本，约36万个标本）跨微生物、有孔虫、小型底栖动物和大型底栖动物的综合三年基线。时间变异主导了群落变化，解释了约30%的总变异，而三个管理区之间的空间差异约占12%。变化由有机质质量而非总碳供应驱动：第三年不稳定性下降，而总有机碳保持稳定。不同类群的响应不同，但在大小类别之间相互关联；动物密度和多样性随食物质量下降而下降，而有孔虫密度和多样性以及微生物多样性增加，网络分析表明存在与竞争、捕食和氮循环反馈相关的关联。记录了超过3700个分类群，稀疏分析表明捕获了估计丰富度的58-98%。因此，深海平原群落可能经历大规模的自然重组，为检测采矿影响和指导采矿前后区域环境监测提供了所需的时间和生态背景。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79807-9">https://doi.org/10.1038/s41467-026-79807-9</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>适度膳食转变是实现中国猪肉生产净零排放的关键杠杆</title>
+    <link>https://doi.org/10.1021/acs.est.6c10669</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c10669</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ling Zhang</dc:creator>
+    <description>畜牧业是温室气体排放的主要来源，但由于固有的生物学限制，它仍然是最难脱碳的部门之一。现有的减缓策略主要关注生产链上的技术改进，但其有效性日益被需求驱动的扩张所抵消。在此，我们开发了一个整合技术减缓、膳食转变和基于土地的碳移除的框架，以评估中国猪肉系统实现碳中和的路径。我们表明，技术改进可以将排放强度降低高达17.3%，但不足以抵消预计的需求增长。相比之下，膳食转变减少了猪肉需求，并释放了大量饲料耕</description>
+    <content:encoded><![CDATA[<h2>适度膳食转变是实现中国猪肉生产净零排放的关键杠杆</h2>
+<p><em>Moderate Dietary Shifts as a Key Lever for Achieving Net-Zero Pork Production in China</em></p>
+<ul>
+<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：农林复合系统，农民采用意愿，气候变化风险感知，行为因素，政策建议</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Pallauf Magdalena¹, Stephan von Cramon‐Taubadel¹, Silke Hüttel¹²</li>
-<li><strong>作者单位</strong>：¹University of Göttingen；²University of Bonn</li>
+<li><strong>作者</strong>：Ling Zhang¹, Lei Feng², Yi Yang², Minghao Zhuang¹</li>
+<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Chongqing University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>农林复合系统可以通过多样化收入来源和提供调节性生态系统服务来增强农场韧性。然而，其采用率仍然较低。本研究调查了与农民采用农林复合系统用于牛放牧和树木商业利用意愿相关的行为因素。德国于2023年取消了农田树木商业利用的主要监管障碍，为行为分析提供了及时的背景。我们通过将农民对当前牧场系统易受气候变化影响的评估与对拟采用的现代农林复合系统的评估相结合，扩展了许多行为研究中的新技术视角。基于对174个拥有放牧牛的德国农场的调查，我们使用偏最小二乘结构方程模型（PLS-SEM）探索了这一双重评估模型及替代路径。样本中只有少数农民打算采用现代农林复合系统。农民对农林复合系统的评估是行为意愿最重要的预测因子，尤其是对农林复合系统的态度、认同感和感知行为控制。对农林复合系统的态度与农民对农林复合系统的认同、对经济可行性的感知以及对生物多样性保护的贡献相关。农民对当前牧场系统易受气候变化影响的评估与对替代系统的开放性相关，但这些因素对采用农林复合系统意愿的预测作用较弱。为提高接受度，政策可以通过信息宣传展示农林复合系统如何有助于韧性农业系统，并提供咨询服务以增强感知控制，从而解决感知到的经济约束。</p>
+</details><p><strong>中文摘要</strong><br>畜牧业是温室气体排放的主要来源，但由于固有的生物学限制，它仍然是最难脱碳的部门之一。现有的减缓策略主要关注生产链上的技术改进，但其有效性日益被需求驱动的扩张所抵消。在此，我们开发了一个整合技术减缓、膳食转变和基于土地的碳移除的框架，以评估中国猪肉系统实现碳中和的路径。我们表明，技术改进可以将排放强度降低高达17.3%，但不足以抵消预计的需求增长。相比之下，膳食转变减少了猪肉需求，并释放了大量饲料耕地。将这些腾出的土地重新用于通过造林或生物能源与碳捕获和储存（BECCS）进行碳封存，成为实现净零排放的主要途径。根据土地利用策略的不同，膳食采用率在8.7%至59.8%之间即可实现净零排放，而全面采用可实现净负排放，达到-513.5 Tg CO2e。这些发现揭示了畜牧业脱碳中一个先前被低估的机制：需求诱导的土地重新分配能够实现大规模碳移除，从而抵消剩余排放。这种“土地换碳”路径为将畜牧业从排放源转变为碳汇提供了可扩展的策略，对全球粮食系统可持续性具有广泛影响。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109344">https://doi.org/10.1016/j.ecolecon.2026.109344</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c10669">https://doi.org/10.1021/acs.est.6c10669</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>整合生态经济学</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109342</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109342</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Arild Vatn</dc:creator>
-    <description>尽管取得了重要成功，生态经济学仍然是一个高度异质的领域，其特征是对经济学的定义、哲学基础以及市场与人类行为的理解存在分歧。这种内部多样性削弱了其作为新古典经济学明确替代方案的能力，也削弱了其为向可持续经济转型提供学术基础的核心目标。本文为生态经济学构建了一个连贯的基础，阐明了明确的伦理框架和对经济学是什么的独特定义。文章认为批判实在论是最合适的哲学基础，并提出将经济视为嵌入生物物理系统以及社会和政</description>
-    <category>生态经济学</category>
-    <category>批判实在论</category>
-    <category>可持续经济</category>
-    <category>新古典经济学批判</category>
-    <content:encoded><![CDATA[<h2>整合生态经济学</h2>
-<p><em>Consolidating ecological economics</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-11</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：生态经济学，批判实在论，可持续经济，新古典经济学批判</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Arild Vatn¹</li>
-<li><strong>作者单位</strong>：¹Norwegian University of Life Sciences</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>尽管取得了重要成功，生态经济学仍然是一个高度异质的领域，其特征是对经济学的定义、哲学基础以及市场与人类行为的理解存在分歧。这种内部多样性削弱了其作为新古典经济学明确替代方案的能力，也削弱了其为向可持续经济转型提供学术基础的核心目标。本文为生态经济学构建了一个连贯的基础，阐明了明确的伦理框架和对经济学是什么的独特定义。文章认为批判实在论是最合适的哲学基础，并提出将经济视为嵌入生物物理系统以及社会和政治制度中的概念。文章拒绝新古典的理性与行为模型，主张生态经济学应在对人类行为的制度性理解基础上发展。最后，文章展示了这种重新思考的生态经济学如何能够实现更强的分析贡献，并在关于如何实现可持续未来的对话中进行更富有成效的参与。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109342">https://doi.org/10.1016/j.ecolecon.2026.109342</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>微生物金属还原法从电子废弃物浸出液中回收具有催化活性的金纳米颗粒</title>
-    <link>https://doi.org/10.1021/acs.est.6c06835</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c06835</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jinxin Xie</dc:creator>
-    <description>本研究利用金属还原菌Shewanella oneidensis MR-1对合成溶液和真实电子废弃物浸出液中的Au(III)进行生物还原，生成具有催化活性的Au(0)纳米颗粒（AuNPs）。氢气是最佳电子供体，氢化酶缺失突变体证实HyaB促进了合成溶液中快速H2依赖的Au(III)生物还原。透射电镜显示AuNPs定位于细胞表面和周质，粒径随初始Au(III)浓度增加而增大。在真实电子废弃物浸出液（p</description>
-    <category>电子废弃物</category>
-    <category>贵金属回收</category>
-    <category>微生物还原</category>
-    <category>金纳米颗粒</category>
-    <category>催化</category>
-    <content:encoded><![CDATA[<h2>微生物金属还原法从电子废弃物浸出液中回收具有催化活性的金纳米颗粒</h2>
-<p><em>Application of Microbial Metal Reduction to Recover Catalytically Active Gold Nanoparticles from E-Waste Leachates</em></p>
+    <title>微塑料通过藻类代谢和DOM动态调节小型水库有氧甲烷产生</title>
+    <link>https://doi.org/10.1021/acs.est.6c06483</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c06483</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Zhongjing Zhao</dc:creator>
+    <description>藻类驱动的有氧甲烷（CH4）产生（AOMP）日益被认为是淡水环境中“甲烷悖论”的关键机制。小型水体分布广泛且通常位于人口稠密地区，由于其单位面积排放量高且易受人为干扰（包括微塑料（MP）污染和富营养化）的影响，正成为潜在的CH4热点。尽管这些系统中微塑料和浮游植物频繁共存，但微塑料是否以及如何影响AOMP仍知之甚少。在这里，我们整合了多个小型水库的季节性现场调查和实验室规模培养实验。现场数据显示，</description>
+    <content:encoded><![CDATA[<h2>微塑料通过藻类代谢和DOM动态调节小型水库有氧甲烷产生</h2>
+<p><em>Microplastics Regulate Oxic Methane Production in Small Reservoirs via Algal Metabolism and DOM Dynamics</em></p>
 <ul>
 <li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-10</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：资源循环组（资源回收与再利用）</li>
-<li><strong>标签</strong>：电子废弃物，贵金属回收，微生物还原，金纳米颗粒，催化</li>
+<li><strong>建议关注</strong>：未分类</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jinxin Xie¹, Natalie Byrd¹, Ane Bueno²³, Victoria S. Coker¹, Meenakshisundaram Sankar³, Rongsheng Cai¹, Sarah J. Haigh¹, Jonathan Richard Lloyd¹</li>
-<li><strong>作者单位</strong>：¹University of Manchester；²University of the Basque Country；³Cardiff University</li>
+<li><strong>作者</strong>：Zhongjing Zhao¹²³, Yunjie Shi², Qiang Kong², Zhonghua Zhao¹³⁴, Xiaolong Yao¹³⁴, Cangjian Xu, Lu Zhang¹³⁴, Jian Zhang²</li>
+<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Shandong Normal University；³Nanjing Institute of Geography and Limnology；⁴University of Chinese Academy of Sciences</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>本研究利用金属还原菌Shewanella oneidensis MR-1对合成溶液和真实电子废弃物浸出液中的Au(III)进行生物还原，生成具有催化活性的Au(0)纳米颗粒（AuNPs）。氢气是最佳电子供体，氢化酶缺失突变体证实HyaB促进了合成溶液中快速H2依赖的Au(III)生物还原。透射电镜显示AuNPs定位于细胞表面和周质，粒径随初始Au(III)浓度增加而增大。在真实电子废弃物浸出液（pH约1.8）中，S. oneidensis以三角形和六边形AuNPs形式回收了超过40%的Au(III)；调节pH至4.5后，生物回收率提高至90%以上，且XRD未检测到额外晶相。回收的含金材料在测试条件下还能催化HMF氧化，为下游增值利用提供了初步概念验证。总体而言，该研究证明从工业废物流中微生物回收金是一种环境友好的贵金属回收和纳米颗粒合成途径，符合可持续发展目标。</p>
+</details><p><strong>中文摘要</strong><br>藻类驱动的有氧甲烷（CH4）产生（AOMP）日益被认为是淡水环境中“甲烷悖论”的关键机制。小型水体分布广泛且通常位于人口稠密地区，由于其单位面积排放量高且易受人为干扰（包括微塑料（MP）污染和富营养化）的影响，正成为潜在的CH4热点。尽管这些系统中微塑料和浮游植物频繁共存，但微塑料是否以及如何影响AOMP仍知之甚少。在这里，我们整合了多个小型水库的季节性现场调查和实验室规模培养实验。现场数据显示，有氧水体中CH4过饱和与MP丰度、藻类光合活性和溶解有机物（DOM）组成相关。原水培养结合13C示踪证实CH4来源于光依赖的藻类代谢。藻类培养实验（铜绿微囊藻和小球藻）表明，可降解（聚乳酸，PLA）和不可降解（聚氯乙烯，PVC）微塑料使AOMP提高了29.05%至54.64%。机制上，PLA可能通过刺激藻类生长和酶代谢促进持续CH4产生，而PVC可能通过氧化应激和活性氧（ROS）介导的胞内和胞外有机物降解诱导快速CH4释放。这些发现强调了小型水库作为被忽视的CH4排放热点的重要性，并强调在评估淡水生态系统的碳循环和温室气体排放时，需要考虑微塑料污染及其间接效应。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c06835">https://doi.org/10.1021/acs.est.6c06835</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c06483">https://doi.org/10.1021/acs.est.6c06483</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>溶解度驱动的MgSO4回流实现低品质硫酸盐型盐湖卤水无化学药剂选择性锂结晶</title>
-    <link>https://doi.org/10.1021/acs.est.6c13068</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c13068</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yang Liu</dc:creator>
-    <description>太阳能驱动的界面蒸发-结晶为从丰富的低品质硫酸盐型盐湖卤水中提取锂以满足日益增长的锂需求提供了一条有前景的途径。蒸发过程中，MgSO4不可避免地与Li2SO4共结晶，在蒸发器表面形成致密结垢，除非引入化学添加剂。这种结垢会终止蒸发结晶并破坏稳定的锂提取。由于MgSO4溶解度更高，它比Li2SO4更倾向于回流到源卤水中。基于这一原理，我们开发了一种无结垢的选择性结晶策略，通过调控MgSO4回流来抑制</description>
-    <category>锂提取</category>
-    <category>盐湖卤水</category>
-    <category>太阳能蒸发</category>
-    <category>选择性结晶</category>
-    <category>硫酸镁回流</category>
-    <content:encoded><![CDATA[<h2>溶解度驱动的MgSO4回流实现低品质硫酸盐型盐湖卤水无化学药剂选择性锂结晶</h2>
-<p><em>Solubility-Driven MgSO4 Backflow for Chemical-Free Selective Lithium Crystallization from Low-Quality Sulfate-Type Salt-Lake Brines</em></p>
+    <title>升温超过2°C降低水资源受限地区植物的有性繁殖成功率：一项荟萃分析</title>
+    <link>https://doi.org/10.1038/s41467-026-80081-y</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80081-y</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jian Sun</dc:creator>
+    <description>植物的有性繁殖与重要的生态结果和功能密切相关，但强升温（即与《巴黎协定》相关的2°C阈值）如何影响这一点仍不确定。我们对1204项全球观测的荟萃分析发现，升温（&gt;0°C）对植物繁殖努力和成功率的影响与水分可用性呈负相关。与轻度升温（0-2°C）相比，强升温（≥2°C）降低了干旱地区（潜在蒸散量减去年平均降水量≥0毫米）的植物繁殖成功率。我们进一步确定了物种和气候依赖的升温对繁殖成功率的影响：强升温</description>
+    <content:encoded><![CDATA[<h2>升温超过2°C降低水资源受限地区植物的有性繁殖成功率：一项荟萃分析</h2>
+<p><em>Warming over 2 °C reduces plant sexual reproductive success in water-limited regions: a meta-analysis</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：未分类</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jian Sun¹²³, Tiancai Zhou²³, Miao Liu⁴, Peter B. Reich⁵⁶⁷, Yuchuan He²³, Lingfan Wan²⁸⁹, Jianghang Wu²³, Michael Edward Meadows¹⁰, Eryuan Liang²³, Tien Ming Lee¹¹, Isabel C. Barrio¹², Tao Deng²¹³, Shuang Zhang²⁸⁹, Xingliang Xu²¹⁴¹⁵, Josep Peñuelas¹⁶¹⁷¹⁸¹⁹</li>
+<li><strong>作者单位</strong>：¹Yunnan Normal University；²Chinese Academy of Sciences；³Institute of Tibetan Plateau Research；⁴China Agricultural University；⁵University of Minnesota；⁶University of Michigan；⁷Western Sydney University；⁸Research Center for Eco-Environmental Sciences；⁹State Key Laboratory of Urban and Regional Ecology；¹⁰University of Cape Town；¹¹Sun Yat-sen University；¹²Agricultural University of Iceland；¹³Kunming Institute of Botany；¹⁴Institute of Geographic Sciences and Natural Resources Research；¹⁵University of Chinese Academy of Sciences；¹⁶Universitat Autònoma de Barcelona；¹⁷Consejo Superior de Investigaciones Científicas；¹⁸Centre for Research on Ecology and Forestry Applications；¹⁹Global Ecology Unit CREAF-CSIC-UAB</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>植物的有性繁殖与重要的生态结果和功能密切相关，但强升温（即与《巴黎协定》相关的2°C阈值）如何影响这一点仍不确定。我们对1204项全球观测的荟萃分析发现，升温（&gt;0°C）对植物繁殖努力和成功率的影响与水分可用性呈负相关。与轻度升温（0-2°C）相比，强升温（≥2°C）降低了干旱地区（潜在蒸散量减去年平均降水量≥0毫米）的植物繁殖成功率。我们进一步确定了物种和气候依赖的升温对繁殖成功率的影响：强升温显著提高了寒冷湿润地区（潜在蒸散量减去年平均降水量约-655毫米，年平均温度约-2.3°C）五个物种的繁殖成功率，但显著降低了水分亏缺严重的干旱地区（潜在蒸散量减去年平均降水量约583毫米）11个物种的繁殖成功率。持续的全球强升温预示着植物繁殖成功潜力的下降，并可能导致水资源受限地区的物种丧失；将原位实验和繁殖经济学谱系纳入未来的气候研究对于生态系统的保护和可持续性至关重要。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80081-y">https://doi.org/10.1038/s41467-026-80081-y</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>将DAC与HVAC系统集成：迈向净零碳建筑的路径</title>
+    <link>https://doi.org/10.1021/acs.est.5c16962</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.5c16962</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Junyao Wang</dc:creator>
+    <description>建筑和施工部门约占全球温室气体排放的五分之一，在实现全球气候目标中发挥着关键作用。然而，鉴于碳密集型建筑材料的广泛使用、建成区的持续扩张以及对改善室内环境质量的需求不断上升，该部门的脱碳面临重大挑战。直接空气捕获（DAC）作为一种分布式碳移除技术，与建筑供暖、通风和空调（HVAC）系统具有很强的集成潜力，为实现建筑零碳甚至负碳排放提供了一条有前景的技术路线。本综述全面探讨了这一技术路径，涵盖关键材</description>
+    <content:encoded><![CDATA[<h2>将DAC与HVAC系统集成：迈向净零碳建筑的路径</h2>
+<p><em>Integrating DAC with HVAC Systems: A Pathway toward Net-Zero Carbon Buildings</em></p>
 <ul>
 <li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-09</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（矿产资源与开采）</li>
-<li><strong>标签</strong>：锂提取，盐湖卤水，太阳能蒸发，选择性结晶，硫酸镁回流</li>
+<li><strong>建议关注</strong>：未分类</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yang Liu¹², Jiayi Huang¹, Jinjuan Chen¹, Canjie Lin¹, Chao Wang¹, Yongwang Lan¹, Mousa Alharthi³, Mohammed B. Al Rayaan³, Saud A. Aldrees⁴, Mohammed A. Alhussaini⁴, Noreddine Ghaffour⁵, Jianping Cao¹⁶, Wenbin Wang¹, Peng Wang¹</li>
-<li><strong>作者单位</strong>：¹Sun Yat-sen University；²City University of Hong Kong；³Saudi Aramco (Saudi Arabia)；⁴King Abdulaziz City for Science and Technology；⁵King Abdullah University of Science and Technology；⁶Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)</li>
+<li><strong>作者</strong>：Junyao Wang¹, Yuhang Zhong¹, Shuangjun Li², Yuanting Qiao³, Hao Li⁴, Xiangkun Elvis Cao⁵, Shuai Deng⁶</li>
+<li><strong>作者单位</strong>：¹Guangdong University of Technology；²Korea University；³Swansea University；⁴China Academy of Building Research；⁵Imperial College London；⁶Tianjin University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>太阳能驱动的界面蒸发-结晶为从丰富的低品质硫酸盐型盐湖卤水中提取锂以满足日益增长的锂需求提供了一条有前景的途径。蒸发过程中，MgSO4不可避免地与Li2SO4共结晶，在蒸发器表面形成致密结垢，除非引入化学添加剂。这种结垢会终止蒸发结晶并破坏稳定的锂提取。由于MgSO4溶解度更高，它比Li2SO4更倾向于回流到源卤水中。基于这一原理，我们开发了一种无结垢的选择性结晶策略，通过调控MgSO4回流来抑制其界面结晶，同时维持Li2SO4结晶，从而实现稳定的锂提取。作为概念验证，设计了一种三维太阳能蒸发器，通过精确控制蒸发界面与源卤水之间的传输距离来调控MgSO4回流。模拟指导优化的蒸发器在单太阳光照下以13.3 g m-2 h-1的速率生产出纯度为98.3%的工业级Li2SO4。使用复杂模拟盐湖卤水进一步验证了实际适用性，稳定生产出纯度为96.54%的Li2CO3。这项工作确立了溶解度驱动的回流调控作为从未充分利用的硫酸盐型盐湖卤水中稳定回收锂的通用设计原则。</p>
+</details><p><strong>中文摘要</strong><br>建筑和施工部门约占全球温室气体排放的五分之一，在实现全球气候目标中发挥着关键作用。然而，鉴于碳密集型建筑材料的广泛使用、建成区的持续扩张以及对改善室内环境质量的需求不断上升，该部门的脱碳面临重大挑战。直接空气捕获（DAC）作为一种分布式碳移除技术，与建筑供暖、通风和空调（HVAC）系统具有很强的集成潜力，为实现建筑零碳甚至负碳排放提供了一条有前景的技术路线。本综述全面探讨了这一技术路径，涵盖关键材料、系统配置、运行策略以及室内碳利用和封存的潜在途径。我们还讨论了此类集成系统的技术经济性和环境可行性，并指出了关键观点和挑战。本综述展望了一个未来，分布式DAC技术广泛部署在室内环境中，作为建筑部门的零排放解决方案。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c13068">https://doi.org/10.1021/acs.est.6c13068</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.5c16962">https://doi.org/10.1021/acs.est.5c16962</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>揭示认知因素动态：排序、信息和先前熟悉度如何影响公众对CO2减排策略的接受度</title>
-    <link>https://doi.org/10.1016/j.reseneeco.2026.101622</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.reseneeco.2026.101622</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jiwon Kim</dc:creator>
-    <description>不利的公众舆论对实施气候减缓政策构成重大挑战。本研究利用在丹麦开展的基于调查的实验，考察了信息提供和问题排序如何影响公众对十五种CO₂减排策略的接受度，以及先前对CCS的熟悉度如何与接受度及处理效应的差异相关联。结果表明，问题排序显著影响陈述性偏好，受访者倾向于对调查中较早呈现的减缓选项表达更大的支持。这一模式更符合首因效应，而非主导性的负面锚定机制。此外，先前对CCS的熟悉度与对若干非CCS减缓</description>
-    <category>CO2减排</category>
-    <category>公众接受度</category>
-    <category>信息提供</category>
-    <category>问题排序</category>
-    <category>CCS</category>
-    <content:encoded><![CDATA[<h2>揭示认知因素动态：排序、信息和先前熟悉度如何影响公众对CO2减排策略的接受度</h2>
-<p><em>Unveiling cognitive factor dynamics: How ordering, information, and prior familiarity shape public acceptance for CO2 mitigation strategies</em></p>
-<ul>
-<li><strong>期刊</strong>：Resource and Energy Economics</li>
-<li><strong>日期</strong>：2026-12-09</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：气候经济</li>
-<li><strong>标签</strong>：CO2减排，公众接受度，信息提供，问题排序，CCS</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jiwon Kim¹²</li>
-<li><strong>作者单位</strong>：¹Korea Advanced Institute of Science and Technology；²Technical University of Denmark</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>不利的公众舆论对实施气候减缓政策构成重大挑战。本研究利用在丹麦开展的基于调查的实验，考察了信息提供和问题排序如何影响公众对十五种CO₂减排策略的接受度，以及先前对CCS的熟悉度如何与接受度及处理效应的差异相关联。结果表明，问题排序显著影响陈述性偏好，受访者倾向于对调查中较早呈现的减缓选项表达更大的支持。这一模式更符合首因效应，而非主导性的负面锚定机制。此外，先前对CCS的熟悉度与对若干非CCS减缓策略的接受度呈正相关，表明对CCS的熟悉度与对气候减缓政策的更广泛支持之间可能存在关联。然而，结果几乎没有提供系统性信息溢出效应跨减缓策略存在的证据。总体而言，研究结果强调了信息提供、问题排序和先前熟悉度在理解公众对气候减缓政策接受度方面的重要性。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.reseneeco.2026.101622">https://doi.org/10.1016/j.reseneeco.2026.101622</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>界面太阳能蒸发：无尽的前沿</title>
-    <link>https://doi.org/10.1093/nsr/nwag753</link>
-    <guid isPermaLink="false">https://doi.org/10.1093/nsr/nwag753</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jia Zhu</dc:creator>
+    <title>从灭绝到希望：长江治理经验对拯救小型鲸类的启示</title>
+    <link>https://doi.org/10.1093/nsr/nwag773</link>
+    <guid isPermaLink="false">https://doi.org/10.1093/nsr/nwag773</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Songhai Li</dc:creator>
     <description></description>
-    <category>interfacial solar evaporation</category>
-    <category>solar thermal</category>
-    <category>solar energy</category>
-    <content:encoded><![CDATA[<h2>界面太阳能蒸发：无尽的前沿</h2>
-<p><em>Interfacial solar evaporation: endless frontier</em></p>
+    <category>长江治理</category>
+    <category>小型鲸类保护</category>
+    <category>生态修复</category>
+    <category>水生态</category>
+    <content:encoded><![CDATA[<h2>从灭绝到希望：长江治理经验对拯救小型鲸类的启示</h2>
+<p><em>From extinction to hope: governance lessons from the Yangtze for saving small cetaceans</em></p>
 <ul>
 <li><strong>期刊</strong>：National Science Review</li>
-<li><strong>日期</strong>：2026-12-08</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（光伏与太阳能）</li>
-<li><strong>标签</strong>：interfacial solar evaporation，solar thermal，solar energy</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：长江治理，小型鲸类保护，生态修复，水生态</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jia Zhu¹²</li>
-<li><strong>作者单位</strong>：¹National Laboratory of Solid State Microstructures；²Nanjing University</li>
+<li><strong>作者</strong>：Songhai Li¹²³, Agathe Serres¹³, Mingli Lin¹³, Mingming Liu¹³, Jinsong Zheng², Yujiang Hao², Lijun Dong¹³, Inge Seim¹³, A Rus Hoelzel⁴, Zhigang Mei², Fei Fan², Samuel T. Turvey⁵, Lindsay Porter⁶⁷, Elisabeth Slooten⁸, Jay P. Barlow⁹, Axel Meyer¹⁰¹¹¹², Kexiong Wang², Barbara Taylor¹³, Ding Wang²</li>
+<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Institute of Hydrobiology；³Institute of Deep-Sea Science and Engineering；⁴Durham University；⁵Zoological Society of London；⁶East Asia Research；⁷International Whaling Commission；⁸University of Otago；⁹Oregon State University；¹⁰Harvard University；¹¹University of Konstanz；¹²South China Sea Institute Of Oceanology；¹³Oldham Council</li>
 </ul>
 </details><p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1093/nsr/nwag753">https://doi.org/10.1093/nsr/nwag753</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1093/nsr/nwag773">https://doi.org/10.1093/nsr/nwag773</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>超声波驱动的两栖机器人：具备机动性和负载能力的移动平台</title>
-    <link>https://doi.org/10.1038/s41467-026-79985-6</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79985-6</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Zhaochun Ding</dc:creator>
-    <description>探索/监测复杂的近海环境需要能够无缆、机动且可负载的两栖机器人。然而，米级电磁电机驱动的两栖机器人外形庞大，限制了其机动性；厘米级电磁电机驱动的两栖机器人因传动和推进机构难以实现平衡运动；而采用形状记忆合金或磁驱动等其他驱动方式的机器人大多难以实现无缆操作且承载能力有限。基于超声波能够推动固体和液体介质的能力，我们开发了一种超声波驱动的两栖机器人，通过协同设计（i）产生大振动位移的陆地换能器，（i</description>
-    <category>amphibious robot</category>
-    <category>ultrasonic actuation</category>
-    <category>mobile platform</category>
-    <content:encoded><![CDATA[<h2>超声波驱动的两栖机器人：具备机动性和负载能力的移动平台</h2>
-<p><em>Ultrasonically-actuating amphibious robot with maneuverable and load-carriable locomotion</em></p>
+    <title>观测到亚马逊森林砍伐规模扩大时降水从增益转为损失</title>
+    <link>https://doi.org/10.1073/pnas.2532582123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2532582123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Shuai Ma</dc:creator>
+    <description>亚马逊森林砍伐破坏了水分循环并改变大气环流，影响局地和区域降水，进而对干旱、生物多样性和生态系统恢复力产生级联效应。然而，在不同空间尺度和砍伐强度下，降水对亚马逊森林砍伐的响应尚未在生物群落层面得到系统评估。本研究利用高分辨率森林覆盖数据和七套卫星降水数据集，量化了2001年至2023年间六个空间尺度（0.05°至2.0°，约5至200公里）上森林损失引起的降水变化。结果表明，中等尺度森林损失（0</description>
+    <category>亚马逊</category>
+    <category>森林砍伐</category>
+    <category>降水变化</category>
+    <category>森林-降水反馈</category>
+    <category>尺度依赖</category>
+    <category>土地利用变化</category>
+    <category>水文循环</category>
+    <content:encoded><![CDATA[<h2>观测到亚马逊森林砍伐规模扩大时降水从增益转为损失</h2>
+<p><em>Observed shifts in precipitation from gains to losses as Amazon deforestation scales up</em></p>
 <ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-08</li>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）</li>
+<li><strong>标签</strong>：亚马逊，森林砍伐，降水变化，森林-降水反馈，尺度依赖，土地利用变化，水文循环</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Shuai Ma¹², Sha Zhou², Arie Staal³, David Ellison⁴, Callum Smith⁵, Taylor Smith⁶⁷, Grégory Duveiller⁸, Adriaan J. Teuling⁹, Yao Zhang¹⁰</li>
+<li><strong>作者单位</strong>：¹Zhejiang A &amp; F University；²Beijing Normal University；³Utrecht University；⁴Swedish University of Agricultural Sciences；⁵University of Leeds；⁶University of Potsdam；⁷Technical University of Munich；⁸Max Planck Institute for Biogeochemistry；⁹Wageningen University &amp; Research；¹⁰Peking University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>亚马逊森林砍伐破坏了水分循环并改变大气环流，影响局地和区域降水，进而对干旱、生物多样性和生态系统恢复力产生级联效应。然而，在不同空间尺度和砍伐强度下，降水对亚马逊森林砍伐的响应尚未在生物群落层面得到系统评估。本研究利用高分辨率森林覆盖数据和七套卫星降水数据集，量化了2001年至2023年间六个空间尺度（0.05°至2.0°，约5至200公里）上森林损失引起的降水变化。结果表明，中等尺度森林损失（0.1°至0.5°）使局地降水增加0.9至9.3毫米/年，而大尺度森林损失（≥1°）使降水减少6.4至32.0毫米/年。这些相反响应可能源于主导机制从热力和动力驱动的环流转变为随森林损失规模扩大而减弱的水分循环。重要的是，我们识别出森林损失的尺度依赖转变阈值（0.1°至0.5°下为34%至49%），超过该阈值局地降水增益转为损失，随着森林损失扩大威胁区域淡水供应。当前气候模型无法捕捉这些大尺度观测模式，多数高估降水减少，另一些则模拟出不切实际的广泛增加。我们的研究调和了相反的森林-降水反馈，并为预测水文影响和指导森林保护与恢复策略提供了尺度依赖框架。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2532582123">https://doi.org/10.1073/pnas.2532582123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>2026年3月北美热浪因异常早季大气共振事件而加剧</title>
+    <link>https://doi.org/10.1073/pnas.2629360123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2629360123</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Xueke Li</dc:creator>
+    <description>2026年3月席卷美国西南部的热浪构成了一次极其罕见的极端高温事件，许多地区气温超过100华氏度（37.8摄氏度），这一数值更接近仲夏而非三月中旬。持续超过10天的极端高温影响了美国约西部三分之二的地区，若没有人为气候变化，这几乎不可能发生。考虑历史变暖的初步归因研究表明，即使在今天，这也是一次极不可能（约500年一遇）的事件。然而，我们表明，该事件背后异常强烈且持久的阻塞高压是由两个同时发生的行</description>
+    <content:encoded><![CDATA[<h2>2026年3月北美热浪因异常早季大气共振事件而加剧</h2>
+<p><em>The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：amphibious robot，ultrasonic actuation，mobile platform</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Zhaochun Ding¹, Jiang Wu¹, Shanzu Xie¹, Xiang Li¹, Cui Mingyang¹, Xuewen Rong¹, Rui Song¹, Yibin Li¹</li>
-<li><strong>作者单位</strong>：¹Shandong University</li>
+<li><strong>作者</strong>：Xueke Li¹, Michael E. Mann²</li>
+<li><strong>作者单位</strong>：¹City University of Hong Kong；²University of Pennsylvania</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>探索/监测复杂的近海环境需要能够无缆、机动且可负载的两栖机器人。然而，米级电磁电机驱动的两栖机器人外形庞大，限制了其机动性；厘米级电磁电机驱动的两栖机器人因传动和推进机构难以实现平衡运动；而采用形状记忆合金或磁驱动等其他驱动方式的机器人大多难以实现无缆操作且承载能力有限。基于超声波能够推动固体和液体介质的能力，我们开发了一种超声波驱动的两栖机器人，通过协同设计（i）产生大振动位移的陆地换能器，（ii）向水中高指向性发射超声波的水声换能器，以及（iii）可在千赫兹和兆赫兹频率范围内产生可调电压的机载电路。该机器人在陆地运动中的平移速度、转弯速度和有效载荷分别为26.41 cm/s（1.78倍身长/秒）、127°/s和2700 g（自身重量的9.84倍），在水中的相应值分别为13.23 cm/s、64.3°/s和67.7 g。当外部波浪高度达到其身高约一半时，该机器人仍能保持运动；可通过远程控制轨迹或推开漂浮障碍物穿过狭窄空间；能自主跟踪另一台同类机器人，且不干扰附近锦鲤游动。此外，它还能检查大型两栖机器人难以到达的隐蔽环境，显示出探索近海场景的潜力。由于其无传动、无推进机构的结构，该机器人实现了无缆、机动、可负载的运动，并在水中运动时具有环境友好性，证明超声波可作为厘米级两栖机器人的一种替代驱动方式。</p>
+</details><p><strong>中文摘要</strong><br>2026年3月席卷美国西南部的热浪构成了一次极其罕见的极端高温事件，许多地区气温超过100华氏度（37.8摄氏度），这一数值更接近仲夏而非三月中旬。持续超过10天的极端高温影响了美国约西部三分之二的地区，若没有人为气候变化，这几乎不可能发生。考虑历史变暖的初步归因研究表明，即使在今天，这也是一次极不可能（约500年一遇）的事件。然而，我们表明，该事件背后异常强烈且持久的阻塞高压是由两个同时发生的行星波共振的异常早季汇合所促成的，而这一现象也因人为变暖而更可能发生。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79985-6">https://doi.org/10.1038/s41467-026-79985-6</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2629360123">https://doi.org/10.1073/pnas.2629360123</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>利用OCO-2/3观测估算2014-2025年全球32座大型燃煤电厂的CO2排放率</title>
-    <link>https://doi.org/10.1021/acs.est.6c15191</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c15191</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yongliang Yang</dc:creator>
-    <description>从空间准确量化人为CO2排放有助于评估气候减缓目标的进展。设施尺度的羽流反演对局地风场、大气背景和卫星采样的表征敏感。本研究扩展了可扩展大气与地表参数反演（XBAER）算法系列，该算法将轨道碳观测站2/3（OCO-2/3）观测与高斯羽流反演以及由ERA5初始化和侧边界强迫的区域天气研究与预报（WRF）模拟相结合。三个嵌套域在最内层提供约1公里的水平网格间距。我们分析了2014-2025年间9个国家</description>
-    <category>CO2 emission</category>
-    <category>coal power plant</category>
-    <category>satellite remote sensing</category>
-    <category>OCO-2</category>
-    <category>OCO-3</category>
-    <category>Gaussian plume inversion</category>
-    <content:encoded><![CDATA[<h2>利用OCO-2/3观测估算2014-2025年全球32座大型燃煤电厂的CO2排放率</h2>
-<p><em>Estimating CO2 Emission Rates from 32 Large Coal-Fired Power Plants Worldwide Using OCO-2/3 Observations from 2014–2025</em></p>
+    <title>通过加工枢纽奥地利追踪全球森林的木材碳</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109318</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109318</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Nicolas Roux</dc:creator>
+    <description>常规LULUCF核算将森林碳损失归因于采伐发生的国家，同时将木材加工的排放设为零。虽然全球一致，但这种方法在评估木材加工影响时会导致错误的政策激励。为此，必须将加工工业与原产国的森林碳流联系起来。以奥地利——一个主要的木材加工枢纽——为重点，我们将详细的国内木材供应链数据与全球木材贸易模型FORBIO整合，基于2015-2017年的平均值。通过应用特定国家的采伐损失因子，我们估算了奥地利木材流中隐</description>
+    <category>木材碳</category>
+    <category>森林碳核算</category>
+    <category>LULUCF</category>
+    <category>木材贸易</category>
+    <category>奥地利</category>
+    <content:encoded><![CDATA[<h2>通过加工枢纽奥地利追踪全球森林的木材碳</h2>
+<p><em>Tracing wood carbon from global forests through the processing hub Austria</em></p>
 <ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-08</li>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（碳管理与CCUS）；矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：CO2 emission，coal power plant，satellite remote sensing，OCO-2，OCO-3，Gaussian plume inversion</li>
+<li><strong>建议关注</strong>：资源与生态经济</li>
+<li><strong>标签</strong>：木材碳，森林碳核算，LULUCF，木材贸易，奥地利</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yongliang Yang¹²³⁴, Linlu Mei¹²³⁴, Wenqiang Guo⁵, Zhitao Zhou⁶, Zhibin Lai¹²³⁴, Kai Ji¹²⁴, Rui Xu¹²³⁴, F. Q. Wang¹²³⁴</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Aerospace Information Research Institute；³University of Chinese Academy of Sciences；⁴International Research Center of Big Data for Sustainable Development Goals；⁵Harbin Normal University；⁶Wuhan University</li>
+<li><strong>作者</strong>：Nicolas Roux¹, Mathieu Maguet, Sarah Matej¹, Martin Brückner², Zully L. Rosadio Cayllahua², Simone Gingrich¹, Karl-Heinz Erb¹</li>
+<li><strong>作者单位</strong>：¹BOKU University；²Vienna University of Economics and Business</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>从空间准确量化人为CO2排放有助于评估气候减缓目标的进展。设施尺度的羽流反演对局地风场、大气背景和卫星采样的表征敏感。本研究扩展了可扩展大气与地表参数反演（XBAER）算法系列，该算法将轨道碳观测站2/3（OCO-2/3）观测与高斯羽流反演以及由ERA5初始化和侧边界强迫的区域天气研究与预报（WRF）模拟相结合。三个嵌套域在最内层提供约1公里的水平网格间距。我们分析了2014-2025年间9个国家32座大型燃煤电厂的107个选定羽流事件；该时期描述的是汇总观测记录，而非对每个设施的连续监测。风场验证涵盖7个国家的10个站点；用于指定风误差输入的10站12小时案例比较显示，风速平均绝对误差（MAE）相对于ERA5降低了27.29%。三个托克托（Togtoh）过境事件显示，使用WRF时对常见羽流高度假设的敏感性降低了37.0%至53.5%。使用规定的风误差输入，配对传播在107个事件中的100个（93.5%）中降低了WRF相对组合标准不确定度，平均降低7.70%，最大降低68.10%。在139个电厂-清单配对中，平均绝对差为12.26 kt day-1，平均偏差为-2.18 kt day-1。该框架提供了事件尺度排放估算，并确定了更广泛设施尺度监测所需的验证和不确定度表征。</p>
+</details><p><strong>中文摘要</strong><br>常规LULUCF核算将森林碳损失归因于采伐发生的国家，同时将木材加工的排放设为零。虽然全球一致，但这种方法在评估木材加工影响时会导致错误的政策激励。为此，必须将加工工业与原产国的森林碳流联系起来。以奥地利——一个主要的木材加工枢纽——为重点，我们将详细的国内木材供应链数据与全球木材贸易模型FORBIO整合，基于2015-2017年的平均值。通过应用特定国家的采伐损失因子，我们估算了奥地利木材流中隐含的总采伐量，并将其与原产国的森林碳动态进行比较。奥地利的总采伐量是其森林碳汇的四倍多。从主要邻国进口中隐含的总采伐量相当于其自身森林碳汇或碳源的15-170%。在所有加工工业中，锯木厂和纸浆造纸工业的隐含总采伐量最高（分别为6.7和4.6 Mt C/年）；在最终用途中，能源使用隐含7.1 Mt C/年，材料使用隐含3.8 Mt C/年，出口隐含6.0 Mt C/年。基于投入的隐含总采伐量核算，即国内开采加上进口的总采伐量，是消费端足迹的1.6倍。虽然锯木厂主要依赖欧洲来源，但造纸部门12%的隐含采伐量来自亚洲和美洲。我们的结果相对化了木材加工和最终用途的气候中性声明，显示了基于投入的核算对枢纽国家的重要性，并细化了区域性声明。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c15191">https://doi.org/10.1021/acs.est.6c15191</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109318">https://doi.org/10.1016/j.ecolecon.2026.109318</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>洪水保险是否帮助社区从洪水中恢复？</title>
-    <link>https://doi.org/10.1016/j.jeem.2026.103455</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.jeem.2026.103455</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Sebastien Box-Couillard</dc:creator>
-    <description>本研究探讨洪水保险对洪水后房价的影响。利用一种使用同伴洪水暴露的移位-份额工具变量法，我们发现，在人口普查区，每套单户住宅的洪水保险索赔每增加1000美元，哈维飓风后的房价上涨1.40%（平均房屋上涨3576美元），部分抵消了与洪水相关的价格下跌。通过邻里溢出效应，即使没有遭受洪水的房屋在哈维飓风后也会因缺乏保险赔付而贬值，但一旦当地索赔达到中位数水平，这种下降基本被消除——这表明未受洪水影响的房</description>
-    <category>洪水保险</category>
-    <category>房价</category>
-    <category>哈维飓风</category>
-    <category>邻里溢出效应</category>
-    <category>NFIP</category>
-    <content:encoded><![CDATA[<h2>洪水保险是否帮助社区从洪水中恢复？</h2>
-<p><em>Does flood insurance help neighborhoods recover from flooding?</em></p>
+    <title>自然灾害造成的死亡：政治竞争和媒体的作用</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109347</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109347</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Yashobanta Parida</dc:creator>
+    <description></description>
+    <category>自然灾害</category>
+    <category>政治竞争</category>
+    <category>媒体</category>
+    <category>死亡</category>
+    <content:encoded><![CDATA[<h2>自然灾害造成的死亡：政治竞争和媒体的作用</h2>
+<p><em>Fatalities from natural disasters: The role of political competition and the media</em></p>
 <ul>
-<li><strong>期刊</strong>：Journal of Environmental Economics and Management</li>
-<li><strong>日期</strong>：2026-12-08</li>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-14</li>
+<li><strong>类型</strong>：comment</li>
+<li><strong>建议关注</strong>：环境经济与政策</li>
+<li><strong>标签</strong>：自然灾害，政治竞争，媒体，死亡</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Yashobanta Parida, Joyita Roy Chowdhury, Prarthna Agarwal Goel</li>
+</ul>
+</details><p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109347">https://doi.org/10.1016/j.ecolecon.2026.109347</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>植树PES在食品供应链中的有效性：西非可可买方主导PES的生态与行为效应</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109327</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109327</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Federico Cammelli</dc:creator>
+    <description>在农业景观中植树日益被推广以增强气候韧性和碳封存，包括通过食品公司为减少供应链排放而采用的生态系统服务付费（PES）。我们提出了对一家跨国贸易商供应链中实施的植树PES的首批影响评估之一，该项目是该公司可持续食品采购政策的一部分。该计划为可可供应商农场的遮荫树种植和存活提供经济激励。我们的研究不仅评估了该干预的生态结果，还评估了其对多种行为驱动因素的影响，包括计划行为理论的要素：规范、态度和感知行</description>
+    <category>PES</category>
+    <category>植树</category>
+    <category>食品供应链</category>
+    <category>可可</category>
+    <category>科特迪瓦</category>
+    <category>行为效应</category>
+    <content:encoded><![CDATA[<h2>植树PES在食品供应链中的有效性：西非可可买方主导PES的生态与行为效应</h2>
+<p><em>The effectiveness of tree-planting PES in food supply chains: ecological and behavioral effects of a buyer-led PES in West African cocoa</em></p>
+<ul>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：洪水保险，房价，哈维飓风，邻里溢出效应，NFIP</li>
+<li><strong>标签</strong>：PES，植树，食品供应链，可可，科特迪瓦，行为效应</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Sebastien Box-Couillard¹, Yilan Xu²</li>
-<li><strong>作者单位</strong>：¹University of Saskatchewan；²University of Illinois Urbana-Champaign</li>
+<li><strong>作者</strong>：Federico Cammelli¹², Thomas Addoah², Constant Yves Adou Yao³, Norina Anna Furrer⁴⁵, Sami Blaise Kambire⁶⁷, Johan Six¹, Rachael Devorah Garrett²</li>
+<li><strong>作者单位</strong>：¹ETH Zurich；²Conservation Leadership Programme；³Université Félix Houphouët-Boigny；⁴Zurich University of Applied Sciences in Business Administration；⁵University of Zurich；⁶Université Nangui Abrogoua；⁷Swiss Centre for Scientific Research</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>本研究探讨洪水保险对洪水后房价的影响。利用一种使用同伴洪水暴露的移位-份额工具变量法，我们发现，在人口普查区，每套单户住宅的洪水保险索赔每增加1000美元，哈维飓风后的房价上涨1.40%（平均房屋上涨3576美元），部分抵消了与洪水相关的价格下跌。通过邻里溢出效应，即使没有遭受洪水的房屋在哈维飓风后也会因缺乏保险赔付而贬值，但一旦当地索赔达到中位数水平，这种下降基本被消除——这表明未受洪水影响的房屋受益于保险注入邻里的流动性。我们进一步发现，弱势社区从洪水保险索赔中获益更大，并提供初步证据表明，保险覆盖良好的地区止赎房产更少，房屋翻新更多。资本化住房价值的增加相当于国家洪水保险计划（NFIP）支付的哈维相关索赔总额的约50%。</p>
+</details><p><strong>中文摘要</strong><br>在农业景观中植树日益被推广以增强气候韧性和碳封存，包括通过食品公司为减少供应链排放而采用的生态系统服务付费（PES）。我们提出了对一家跨国贸易商供应链中实施的植树PES的首批影响评估之一，该项目是该公司可持续食品采购政策的一部分。该计划为可可供应商农场的遮荫树种植和存活提供经济激励。我们的研究不仅评估了该干预的生态结果，还评估了其对多种行为驱动因素的影响，包括计划行为理论的要素：规范、态度和感知行为控制。研究在科特迪瓦进行，该国是世界上最大的可可生产国。我们发现，PES显著增加了可可农场的种植幼苗密度和总体树木密度。然而，它并未影响自然树木的保护或辅助自然更新，表明互补性保护行为变化有限。该计划确实改善了农民的态度、感知行为控制和满意度，但未影响与植树相关的社会规范。这些结果表明，孤立实施的植树PES可以增加农场树木覆盖，但在高度毁林景观中可能不足以产生更广泛的生物多样性或碳额外性。未来的PES如果整合恢复和保护激励并利用社会规范，可能会更有效。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.jeem.2026.103455">https://doi.org/10.1016/j.jeem.2026.103455</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109327">https://doi.org/10.1016/j.ecolecon.2026.109327</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>理解碳泄漏</title>
-    <link>https://doi.org/10.1016/j.jeem.2026.103457</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.jeem.2026.103457</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Christoph Böhringer</dc:creator>
-    <description>碳泄漏是设计旨在减少全球排放的单边气候政策时的关键问题。为评估基于产出的补贴或边境碳调整在应对碳泄漏方面的成本效益，理解导致泄漏的基本机制至关重要。我们对泄漏的两条主要渠道——化石燃料市场渠道和竞争力渠道——进行了理论分析。我们表明，这两条渠道相互强化。此外，我们发现，尽管通过化石燃料市场渠道的泄漏随燃料供给弹性增加而减少、随燃料需求弹性增加而增加，但竞争力渠道的情况则相反。我们表明，基于产出的补</description>
-    <category>碳泄漏</category>
-    <category>单边气候政策</category>
-    <category>边境碳调整</category>
-    <category>基于产出的补贴</category>
-    <category>可计算一般均衡</category>
-    <content:encoded><![CDATA[<h2>理解碳泄漏</h2>
-<p><em>Understanding carbon leakage</em></p>
+    <title>不降温的迁移：维也纳的住宅流动与持续热暴露</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109353</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109353</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Michael Friesenecker</dc:creator>
+    <description>城市热是城市中最紧迫的气候相关风险之一。然而，个体暴露和适应机会存在社会分化。住宅流动性日益被讨论为一种潜在的适应策略，但在城市内迁移是否有效减少热暴露很少被检验。我们针对维也纳（一个拥有广泛社会住房和可负担住房部门的城市）考察了这一问题。使用2011年至2020年间市内迁移的全人口登记数据，结合收入、邻里热暴露和基于租期的居住背景，我们将实际降温与不考虑热因素的重定位（尊重人们的迁移距离及其收入</description>
+    <category>城市热暴露</category>
+    <category>住宅流动</category>
+    <category>气候适应</category>
+    <category>社会分化</category>
+    <category>维也纳</category>
+    <content:encoded><![CDATA[<h2>不降温的迁移：维也纳的住宅流动与持续热暴露</h2>
+<p><em>Moving without cooling: residential mobility and persistent heat exposure in Vienna</em></p>
 <ul>
-<li><strong>期刊</strong>：Journal of Environmental Economics and Management</li>
-<li><strong>日期</strong>：2026-12-08</li>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-14</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：碳泄漏，单边气候政策，边境碳调整，基于产出的补贴，可计算一般均衡</li>
+<li><strong>建议关注</strong>：气候经济</li>
+<li><strong>标签</strong>：城市热暴露，住宅流动，气候适应，社会分化，维也纳</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Christoph Böhringer, Knut Einar Rosendahl</li>
+<li><strong>作者</strong>：Michael Friesenecker¹, Thomas Neier², Thomas Thaler¹</li>
+<li><strong>作者单位</strong>：¹BOKU University；²Austrian Institute of Economic Research</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>碳泄漏是设计旨在减少全球排放的单边气候政策时的关键问题。为评估基于产出的补贴或边境碳调整在应对碳泄漏方面的成本效益，理解导致泄漏的基本机制至关重要。我们对泄漏的两条主要渠道——化石燃料市场渠道和竞争力渠道——进行了理论分析。我们表明，这两条渠道相互强化。此外，我们发现，尽管通过化石燃料市场渠道的泄漏随燃料供给弹性增加而减少、随燃料需求弹性增加而增加，但竞争力渠道的情况则相反。我们表明，基于产出的补贴和边境碳调整在应对碳泄漏方面的有效性随燃料供给弹性增加而增加，随燃料需求弹性增加而减少。我们使用一个更复杂的全球多部门、多区域可计算一般均衡模型对简化理论分析进行数值模拟补充，以量化单边气候政策设计对欧盟的影响。模拟结果表明，除非燃料供给弹性相当高且燃料需求弹性相当低，否则通过化石燃料渠道的泄漏主导通过竞争力渠道的泄漏。此外，我们发现，化石燃料需求弹性越低，用基于产出的补贴或边境碳调整补充单边排放定价所带来的全球成本效益收益就越大。</p>
+</details><p><strong>中文摘要</strong><br>城市热是城市中最紧迫的气候相关风险之一。然而，个体暴露和适应机会存在社会分化。住宅流动性日益被讨论为一种潜在的适应策略，但在城市内迁移是否有效减少热暴露很少被检验。我们针对维也纳（一个拥有广泛社会住房和可负担住房部门的城市）考察了这一问题。使用2011年至2020年间市内迁移的全人口登记数据，结合收入、邻里热暴露和基于租期的居住背景，我们将实际降温与不考虑热因素的重定位（尊重人们的迁移距离及其收入群体的居住地理）进行基准比较。住宅迁移仅在所有收入群体中边际地减少了热暴露，离开最热邻里的迁移者中有56%至60%最终又进入这些邻里。这种持续暴露在很大程度上与空间聚集的热景观中的短距离迁移一致。尽管高收入迁移者实现了稍多的降温，但这些差异在绝对意义上仍然很小，且其部分优势反映了现有的居住地理。尽管不同居住背景的热暴露存在显著差异，我们几乎没有发现迁移者留在租期相似邻里的证据超出其迁移距离的预测，也没有发现最低收入迁移者不成比例地进入更凉爽的社会住房主导背景。我们的研究结果表明，即使在一个相对包容的住房体系中，住宅流动性也能再现现有的热暴露模式，强调了在人们已经居住的地方改善热条件和适应机会的重要性。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.jeem.2026.103457">https://doi.org/10.1016/j.jeem.2026.103457</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109353">https://doi.org/10.1016/j.ecolecon.2026.109353</a></li>
 </ul>
 ]]></content:encoded>
   </item>
