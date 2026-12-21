@@ -8,161 +8,265 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/econ.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>不同经济激励下自然土地动态建模：一种利益相关者驱动的模拟方法</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109355</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109355</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yinuo Zhou</dc:creator>
-    <description>在人口密集且经济活跃的地区，自然保护正面临来自土地用途竞争需求的日益增大的压力。虽然公共资助的补贴是激励保护的关键政策工具，但现有研究往往忽视了公共利益相关者（如市政府）和私人利益相关者（如自然管理者）之间不同的补贴分配如何影响他们的行为、互动以及最终的保护结果。本研究通过应用一个整合利益相关者互动的空间显式土地利用模拟模型，评估不同补贴分配如何影响荷兰兰斯塔德地区的自然土地保护，从而弥补了这一空</description>
-    <category>自然土地保护</category>
-    <category>补贴分配</category>
-    <category>利益相关者模拟</category>
-    <content:encoded><![CDATA[<h2>不同经济激励下自然土地动态建模：一种利益相关者驱动的模拟方法</h2>
-<p><em>Modeling nature land dynamics under distinct economic incentives: A stakeholder-driven simulation approach</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-16</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：自然土地保护，补贴分配，利益相关者模拟</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yinuo Zhou¹, Shahryar Sarabi¹, Qi Han¹</li>
-<li><strong>作者单位</strong>：¹Eindhoven University of Technology</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>在人口密集且经济活跃的地区，自然保护正面临来自土地用途竞争需求的日益增大的压力。虽然公共资助的补贴是激励保护的关键政策工具，但现有研究往往忽视了公共利益相关者（如市政府）和私人利益相关者（如自然管理者）之间不同的补贴分配如何影响他们的行为、互动以及最终的保护结果。本研究通过应用一个整合利益相关者互动的空间显式土地利用模拟模型，评估不同补贴分配如何影响荷兰兰斯塔德地区的自然土地保护，从而弥补了这一空白。研究设计了三种情景，代表公共和私人利益相关者之间不同的补贴安排：（1）补贴完全分配给自然管理者，（2）补贴完全分配给市政府，（3）补贴平均分配给双方。结果表明，纳入利益相关者互动显著提高了土地利用建模的准确性。此外，纳入利益相关者互动使模型能够捕捉不同补贴分配下利益相关者保护偏好的潜在空间差异。这些冲突在很大程度上塑造了该地区自然土地增减的不同空间格局。结果强调了区域特定和目标导向策略的重要性。在面临城市或农业扩张强烈压力的脆弱自然区域，优先将补贴分配给当地自然管理者在防止碎片化自然损失方面最为有效。相反，在现有自然土地附近具有高生态潜力的区域，支持市政府有助于大规模自然恢复。这些发现强调了将经济激励与利益相关者角色和偏好对齐，以解决冲突并提高自然保护政策有效性的关键作用。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109355">https://doi.org/10.1016/j.ecolecon.2026.109355</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>制度沉淀与气候韧性：制度嵌入性如何塑造气候风险下的生态安全</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109352</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109352</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Hao Tian</dc:creator>
+    <title>一种机制，多种反弹效应：潜力、获取与饱和</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109358</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109358</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jaume Freire‐González</dc:creator>
     <description></description>
-    <category>气候韧性</category>
-    <category>制度嵌入性</category>
-    <category>生态安全</category>
-    <content:encoded><![CDATA[<h2>制度沉淀与气候韧性：制度嵌入性如何塑造气候风险下的生态安全</h2>
-<p><em>Institutional sedimentation and climate resilience: how institutional embeddedness shapes ecological security under climate risk</em></p>
+    <category>反弹效应</category>
+    <category>能源效率</category>
+    <category>机制分析</category>
+    <category>潜力</category>
+    <category>饱和</category>
+    <content:encoded><![CDATA[<h2>一种机制，多种反弹效应：潜力、获取与饱和</h2>
+<p><em>One mechanism, many rebound effects: potentials, access and satiation</em></p>
 <ul>
 <li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-16</li>
+<li><strong>日期</strong>：2026-12-19</li>
 <li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：气候经济</li>
-<li><strong>标签</strong>：气候韧性，制度嵌入性，生态安全</li>
+<li><strong>建议关注</strong>：能源经济</li>
+<li><strong>标签</strong>：反弹效应，能源效率，机制分析，潜力，饱和</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Hao Tian¹, Tongpu Zhao², Yi Zhang³, Fan Zhao⁴, Yongjian Huang⁵</li>
-<li><strong>作者单位</strong>：¹Jilin University；²Peking University；³City University of Macau；⁴Tianjin University of Sport；⁵Yanshan University</li>
+<li><strong>作者</strong>：Jaume Freire‐González</li>
 </ul>
 </details><p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109352">https://doi.org/10.1016/j.ecolecon.2026.109352</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109358">https://doi.org/10.1016/j.ecolecon.2026.109358</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>转向有机农业的因果动态</title>
-    <link>https://doi.org/10.1002/ajae.70112</link>
-    <guid isPermaLink="false">https://doi.org/10.1002/ajae.70112</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Paolo Libenzio Brignoli</dc:creator>
-    <description>欧盟农业政策依赖推广有机农业以推动可持续实践采纳，但这是否能带来真正的结构性额外性，抑或仅仅产生意外收益，仍未得到证实。由于现有文献主要依赖静态横截面数据，无法捕捉回答这一问题所必需的多年度适应过程。我们使用双重/去偏机器学习交错双重差分方法，隔离了欧洲（2014–2020年）的这些因果动态。该框架将强制转换期与后续认证期分开，防止预期偏差，并灵活控制使简单评估产生混淆的自我选择问题。结果揭示了不</description>
-    <category>有机农业</category>
-    <category>因果推断</category>
-    <category>双重机器学习</category>
-    <category>欧盟农业政策</category>
-    <content:encoded><![CDATA[<h2>转向有机农业的因果动态</h2>
-<p><em>Causal dynamics of converting to organic farming</em></p>
+    <title>过度乐观家庭的食物浪费</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109346</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109346</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Marisa Faggini</dc:creator>
+    <description>家庭占全球食物浪费的一半以上，证实了食物浪费的最大份额发生在供应链的最终阶段。尽管过度乐观已被认为是这种行为的潜在驱动因素，但其作用尚未被正式建模。本研究通过考虑一个家庭并非完全了解自身利用所购食物能力（即合理规划、准备和储存食物的能力）的设定来填补这一空白。形式上，我们将Bénabou和Tirole的记忆管理博弈嵌入Becker家庭生产框架中，在该框架中，家庭可能策略性地遗忘关于自身能力的不利信</description>
+    <category>食物浪费</category>
+    <category>家庭行为</category>
+    <category>过度乐观</category>
+    <category>认知偏差</category>
+    <category>贝克尔家庭生产</category>
+    <content:encoded><![CDATA[<h2>过度乐观家庭的食物浪费</h2>
+<p><em>Food waste with over-optimistic households</em></p>
 <ul>
-<li><strong>期刊</strong>：American Journal of Agricultural Economics</li>
-<li><strong>日期</strong>：2026-12-16</li>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-18</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：有机农业，因果推断，双重机器学习，欧盟农业政策</li>
+<li><strong>建议关注</strong>：资源与生态经济</li>
+<li><strong>标签</strong>：食物浪费，家庭行为，过度乐观，认知偏差，贝克尔家庭生产</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Paolo Libenzio Brignoli¹², Yann de Mey², Paolo Sckokai³, Alessandro Varacca³</li>
-<li><strong>作者单位</strong>：¹ETH Zurich；²Wageningen University &amp; Research；³Università Cattolica del Sacro Cuore</li>
+<li><strong>作者</strong>：Marisa Faggini¹, Maria Grazia Romano¹</li>
+<li><strong>作者单位</strong>：¹University of Salerno</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>欧盟农业政策依赖推广有机农业以推动可持续实践采纳，但这是否能带来真正的结构性额外性，抑或仅仅产生意外收益，仍未得到证实。由于现有文献主要依赖静态横截面数据，无法捕捉回答这一问题所必需的多年度适应过程。我们使用双重/去偏机器学习交错双重差分方法，隔离了欧洲（2014–2020年）的这些因果动态。该框架将强制转换期与后续认证期分开，防止预期偏差，并灵活控制使简单评估产生混淆的自我选择问题。结果揭示了不同农业系统的分化适应轨迹。畜牧经营在物质生产率或投入成本方面变化极小，表明这些农场在正式认证前就已采用粗放式经营，从而获得了意外补贴。相比之下，混合农场重组了其生产计划，表明产生了额外的环境效益。这些农场的物质生产率损失了20%–24%。其化肥支出呈“U型”轨迹：在转换期（此时尚无法获得有机溢价）下降，许多农场在认证后完全恢复之前完全停止购买化肥。相比之下，农药购买并未恢复。</p>
+</details><p><strong>中文摘要</strong><br>家庭占全球食物浪费的一半以上，证实了食物浪费的最大份额发生在供应链的最终阶段。尽管过度乐观已被认为是这种行为的潜在驱动因素，但其作用尚未被正式建模。本研究通过考虑一个家庭并非完全了解自身利用所购食物能力（即合理规划、准备和储存食物的能力）的设定来填补这一空白。形式上，我们将Bénabou和Tirole的记忆管理博弈嵌入Becker家庭生产框架中，在该框架中，家庭可能策略性地遗忘关于自身能力的不利信号。我们首先刻画了在这种不确定性下家庭的购买和消费选择，然后考察过度乐观这一认知偏差如何影响这些选择。分析表明，食物浪费的发生是因为家庭的选择与其自身能力不一致：过度乐观导致过度购买和食物使用方面的预测误差，从而造成更高的家庭食物浪费。因此，家庭食物浪费是消费决策过程低效率的结果——这种低效率源于可预测的行为偏差。比较静态分析指出，食品价格、食物利用成本和食物管理技能通过直接购买渠道和间接信念管理渠道影响食物浪费。由于家庭没有内化丢弃食物的环境成本，模型识别的行为扭曲为旨在减少家庭食物浪费的政策和管理策略提供了理论依据。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1002/ajae.70112">https://doi.org/10.1002/ajae.70112</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109346">https://doi.org/10.1016/j.ecolecon.2026.109346</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>竞争、合同与可再生能源电力支持拍卖：为市场而竞争但尚未进入市场</title>
-    <link>https://doi.org/10.1177/01956574261506125</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261506125</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Richard Green</dc:creator>
-    <description>本文评述了英国在可接受的系统成本下提供足够规模可再生能源的摸索尝试，并提出了支持合同和输电收费的改革建议。利特尔柴尔德作为首任电力监管机构负责人，监督了首批可再生能源电力合同拍卖。可再生能源义务证书在市场价格之上增加了溢价，并以高成本加速了部署，直到被用于风电和光伏的差价合约所取代，后者现通过拍卖分配。如果在负电价时期暂停支持，并对新进入者的输电收费基于边际扩容成本，则固定接入和分区输电定价可以奏</description>
-    <category>可再生能源</category>
-    <category>电力拍卖</category>
-    <category>差价合约</category>
-    <category>输电定价</category>
-    <category>英国</category>
-    <content:encoded><![CDATA[<h2>竞争、合同与可再生能源电力支持拍卖：为市场而竞争但尚未进入市场</h2>
-<p><em>Competition, Contracts and Auctions for Renewable Electricity Support: Competition for the Market but Not Yet in the Market</em></p>
+    <title>从油箱到里程表：汽油税向里程税转换的赢家与输家</title>
+    <link>https://doi.org/10.1177/01956574261505756</link>
+    <guid isPermaLink="false">https://doi.org/10.1177/01956574261505756</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Christopher R. Knittel</dc:creator>
+    <description>燃油效率的提高以及混合动力和电动汽车的普及导致联邦汽油税收入持续下降。这引发了以车辆行驶里程税（VMT）取代汽油税的兴趣。利用机器学习技术，我们在人口普查区层面分析了VMT-汽油税互换。我们发现，农村和倾向共和党的地区通常从这种税收互换中受益，而城市和倾向民主党的地区通常面临更高的税收。我们还表明，仅根据车辆相对于全国平均水平的燃油经济性，车辆就能从收入中性的VMT-汽油税互换中受益。最后，我们对</description>
+    <category>汽油税</category>
+    <category>里程税</category>
+    <category>税收互换</category>
+    <category>分配效应</category>
+    <category>电动汽车</category>
+    <content:encoded><![CDATA[<h2>从油箱到里程表：汽油税向里程税转换的赢家与输家</h2>
+<p><em>From Tank to Odometer: Winners and Losers from a Gas-to-VMT Tax Shift</em></p>
 <ul>
 <li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-12-16</li>
+<li><strong>日期</strong>：2026-12-18</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：可再生能源，电力拍卖，差价合约，输电定价，英国</li>
+<li><strong>建议关注</strong>：环境经济与政策</li>
+<li><strong>标签</strong>：汽油税，里程税，税收互换，分配效应，电动汽车</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Richard Green¹, David Newbery²</li>
-<li><strong>作者单位</strong>：¹Imperial College London；²University of Cambridge</li>
+<li><strong>作者</strong>：Christopher R. Knittel¹², Gilbert E. Metcalf¹²³, Shereein Saraf⁴</li>
+<li><strong>作者单位</strong>：¹National Bureau of Economic Research；²Massachusetts Institute of Technology；³Tufts University；⁴University of British Columbia</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>本文评述了英国在可接受的系统成本下提供足够规模可再生能源的摸索尝试，并提出了支持合同和输电收费的改革建议。利特尔柴尔德作为首任电力监管机构负责人，监督了首批可再生能源电力合同拍卖。可再生能源义务证书在市场价格之上增加了溢价，并以高成本加速了部署，直到被用于风电和光伏的差价合约所取代，后者现通过拍卖分配。如果在负电价时期暂停支持，并对新进入者的输电收费基于边际扩容成本，则固定接入和分区输电定价可以奏效。基于这种方法，拟议的苏格兰新海底高压直流线路将要求新建风电场达到50%的容量系数，才能与英格兰34%容量系数的风电场竞争，而陆上线路则按当前适中的输电收费即可实现。JEL分类：L94，电力公用事业；Q42，替代能源；Q48，能源：政府政策。</p>
+</details><p><strong>中文摘要</strong><br>燃油效率的提高以及混合动力和电动汽车的普及导致联邦汽油税收入持续下降。这引发了以车辆行驶里程税（VMT）取代汽油税的兴趣。利用机器学习技术，我们在人口普查区层面分析了VMT-汽油税互换。我们发现，农村和倾向共和党的地区通常从这种税收互换中受益，而城市和倾向民主党的地区通常面临更高的税收。我们还表明，仅根据车辆相对于全国平均水平的燃油经济性，车辆就能从收入中性的VMT-汽油税互换中受益。最后，我们对国会2025年最初考虑的对电动汽车和插电式混合动力汽车征收年度费用进行了分析。JEL分类：H22，税收与补贴：归宿；H23，税收与补贴：外部性；再分配效应；环境税与补贴；Q48，能源：政府政策；R48，交通经济学：政府定价与政策。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261506125">https://doi.org/10.1177/01956574261506125</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261505756">https://doi.org/10.1177/01956574261505756</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>中国的跨期食品需求系统及其对污染福利测量的影响：来自省级面板数据的证据</title>
-    <link>https://doi.org/10.1002/ajae.70114</link>
-    <guid isPermaLink="false">https://doi.org/10.1002/ajae.70114</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>K. K. Gary Wong</dc:creator>
-    <description>中国严重的污染，由快速工业化驱动，构成了重大的环境挑战，具有重要的福利影响。本文首次对水和空气污染对中国家庭的福利影响进行了跨期评估。我们开发了一个新颖的结构框架，联合估计了污染增强型食品需求系统和欧拉方程，从而能够识别生命周期一致的福利度量。与传统方法不同，该方法同时考虑了商品间的期内替代和总支出的跨期替代。利用中国省级面板数据，我们证明忽略这些动态调整会导致对污染福利成本的系统性低估。此外，我</description>
-    <category>污染福利成本</category>
-    <category>食品需求系统</category>
-    <category>跨期替代</category>
-    <category>中国</category>
-    <category>环境健康</category>
-    <content:encoded><![CDATA[<h2>中国的跨期食品需求系统及其对污染福利测量的影响：来自省级面板数据的证据</h2>
-<p><em>China&#39;s intertemporal food demand system and its implications for welfare measures of pollution: Evidence from provincial‐level panel data</em></p>
+    <title>温度对劳动力动态的影响</title>
+    <link>https://doi.org/10.1086/745441</link>
+    <guid isPermaLink="false">https://doi.org/10.1086/745441</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Andrew Ireland</dc:creator>
+    <description>我们使用每日纵向数据和工作内识别方法，研究高温对澳大利亚劳动力动态的影响。2001-2019年期间的高温显著减少了出勤和工作时间，且这些损失在随后的几天和几周内没有得到补偿。降幅最大的是较凉爽地区和近年，且并不仅集中在户外工作者中。金融和保险服务业是受影响最严重的行业，温度超过38°C（100°F）时缺勤率增加15%。工作通勤期间和户外工作期间的不利高温影响被证明是关键机制。</description>
+    <category>高温</category>
+    <category>劳动力</category>
+    <category>出勤</category>
+    <category>澳大利亚</category>
+    <content:encoded><![CDATA[<h2>温度对劳动力动态的影响</h2>
+<p><em>Impacts of Temperature on Labor Force Dynamics</em></p>
 <ul>
-<li><strong>期刊</strong>：American Journal of Agricultural Economics</li>
-<li><strong>日期</strong>：2026-12-15</li>
+<li><strong>期刊</strong>：Journal of Labor Economics</li>
+<li><strong>日期</strong>：2026-12-17</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：环境经济与政策</li>
-<li><strong>标签</strong>：污染福利成本，食品需求系统，跨期替代，中国，环境健康</li>
+<li><strong>建议关注</strong>：气候经济</li>
+<li><strong>标签</strong>：高温，劳动力，出勤，澳大利亚</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：K. K. Gary Wong¹, Min Qiang Zhao²</li>
-<li><strong>作者单位</strong>：¹University of Macau；²Xiamen University</li>
+<li><strong>作者</strong>：Andrew Ireland, David W. Johnston¹, Rachel J. Knott</li>
+<li><strong>作者单位</strong>：¹Monash University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>中国严重的污染，由快速工业化驱动，构成了重大的环境挑战，具有重要的福利影响。本文首次对水和空气污染对中国家庭的福利影响进行了跨期评估。我们开发了一个新颖的结构框架，联合估计了污染增强型食品需求系统和欧拉方程，从而能够识别生命周期一致的福利度量。与传统方法不同，该方法同时考虑了商品间的期内替代和总支出的跨期替代。利用中国省级面板数据，我们证明忽略这些动态调整会导致对污染福利成本的系统性低估。此外，我们的分析揭示，COVID-19大流行引发了显著的结构突变，提高了公众对环境健康风险的认识，而区域异质性在决定福利损失程度方面起着关键作用。</p>
+</details><p><strong>中文摘要</strong><br>我们使用每日纵向数据和工作内识别方法，研究高温对澳大利亚劳动力动态的影响。2001-2019年期间的高温显著减少了出勤和工作时间，且这些损失在随后的几天和几周内没有得到补偿。降幅最大的是较凉爽地区和近年，且并不仅集中在户外工作者中。金融和保险服务业是受影响最严重的行业，温度超过38°C（100°F）时缺勤率增加15%。工作通勤期间和户外工作期间的不利高温影响被证明是关键机制。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1002/ajae.70114">https://doi.org/10.1002/ajae.70114</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1086/745441">https://doi.org/10.1086/745441</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>借风之力：风电场开发对市政财政的影响</title>
+    <link>https://doi.org/10.1016/j.jpubeco.2026.105837</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.jpubeco.2026.105837</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Claudia Serra-Sala</dc:creator>
+    <description>风电场开发尽管带来全球性收益，却常因地方负外部性和不确定收益而遭遇当地反对。本研究利用1994年至2022年西班牙市政预算数据，考察风电场开发对所在市政财政的影响。堆叠双重差分和事件研究模型的结果显示，市政人均收入平均增加46%，为实际投资和经常性支出提供了资金。这一收入增长由税基扩张驱动，同时伴随着资本收入的增加以及地方政府针对该基础设施提高税率等税收反应。按人口三分位数的异质性分析表明，收益集</description>
+    <category>风电场</category>
+    <category>市政财政</category>
+    <category>西班牙</category>
+    <category>双重差分</category>
+    <content:encoded><![CDATA[<h2>借风之力：风电场开发对市政财政的影响</h2>
+<p><em>Harnessing the wind: The impact of wind farm development on municipal finances</em></p>
+<ul>
+<li><strong>期刊</strong>：Journal of Public Economics</li>
+<li><strong>日期</strong>：2026-12-17</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：能源经济</li>
+<li><strong>标签</strong>：风电场，市政财政，西班牙，双重差分</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Claudia Serra-Sala¹²³</li>
+<li><strong>作者单位</strong>：¹Universitat de Girona；²Barcelona Institute of Economics；³CESifo</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>风电场开发尽管带来全球性收益，却常因地方负外部性和不确定收益而遭遇当地反对。本研究利用1994年至2022年西班牙市政预算数据，考察风电场开发对所在市政财政的影响。堆叠双重差分和事件研究模型的结果显示，市政人均收入平均增加46%，为实际投资和经常性支出提供了资金。这一收入增长由税基扩张驱动，同时伴随着资本收入的增加以及地方政府针对该基础设施提高税率等税收反应。按人口三分位数的异质性分析表明，收益集中在最小的市政，而在居住着处理组大多数居民的最大市政中，收益在统计上不显著。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.jpubeco.2026.105837">https://doi.org/10.1016/j.jpubeco.2026.105837</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>循环生物经济：总是同样的劫持？——基于Georgescu-Roegen生物经济学重访Pearce与Turner的谱系</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109356</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109356</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Franck-Dominique Vivien</dc:creator>
+    <description>本文批判性地重新审视了循环经济概念的谱系，强调了Pearce和Turner（1990）在对其重新诠释中存在的概念性“劫持”。通过细读基础文本以及Georgescu-Roegen的生物经济学视角，我们分析了循环经济如何从对机械论认识论的批判转变为生态经济学的标志性支柱。我们的发现揭示了一个惊人的逆转：Pearce和Turner将循环经济框定为与强可持续性相一致的创新范式，而Georgescu-Roe</description>
+    <category>循环经济</category>
+    <category>生物经济</category>
+    <category>生态经济学</category>
+    <category>强可持续性</category>
+    <content:encoded><![CDATA[<h2>循环生物经济：总是同样的劫持？——基于Georgescu-Roegen生物经济学重访Pearce与Turner的谱系</h2>
+<p><em>Circular bioeconomy: always the same hijacking? Revisiting Pearce and Turner&#39;s genealogy in light of Georgescu-Roegen&#39;s bioeconomics</em></p>
+<ul>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-17</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：可持续发展</li>
+<li><strong>标签</strong>：循环经济，生物经济，生态经济学，强可持续性</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Franck-Dominique Vivien¹², Baptiste Monsaingeon¹²</li>
+<li><strong>作者单位</strong>：¹REGARDS Recherches en Économie Gestion AgroRessources Durabilité Santé；²Université de Reims Champagne-Ardenne</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>本文批判性地重新审视了循环经济概念的谱系，强调了Pearce和Turner（1990）在对其重新诠释中存在的概念性“劫持”。通过细读基础文本以及Georgescu-Roegen的生物经济学视角，我们分析了循环经济如何从对机械论认识论的批判转变为生态经济学的标志性支柱。我们的发现揭示了一个惊人的逆转：Pearce和Turner将循环经济框定为与强可持续性相一致的创新范式，而Georgescu-Roegen则视其为标准经济学的象征。这种语义漂移掩盖了热力学约束，并延续了技术乐观主义和经济乐观主义的神话。我们认为，当前倡导“循环生物经济”的叙事有可能强化这些误解。解决这一劫持问题需要重新关注物质极限、熵以及生态经济学的规范性基础。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109356">https://doi.org/10.1016/j.ecolecon.2026.109356</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>绿色投资支持措施：欧盟的多部门宏观金融分析</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109345</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109345</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Hugo Bailly</dc:creator>
+    <description>向低碳经济转型需要大量投资来替换依赖化石燃料的生产技术和基础设施。除监管和碳定价外，一系列金融政策被提出以加速绿色投资。本文评估了其中三项政策——直接绿色投资补贴、绿色公共担保和资本市场深化——的影响。这些政策在减排、经济活动和公共债务方面的效果，被估计为碳税和监管的补充，使欧洲能够实现其净零目标。分析基于欧盟经济的存量-流量一致投入产出模型，该模型明确纳入了行业边际减排成本、部门间投入产出关联和</description>
+    <category>绿色投资</category>
+    <category>补贴</category>
+    <category>公共担保</category>
+    <category>资本市场</category>
+    <category>碳税</category>
+    <category>存量-流量一致模型</category>
+    <category>欧盟</category>
+    <category>净零转型</category>
+    <content:encoded><![CDATA[<h2>绿色投资支持措施：欧盟的多部门宏观金融分析</h2>
+<p><em>Green investment support measures: A multi-sectoral, macro-financial analysis for the European Union</em></p>
+<ul>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-17</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：气候经济</li>
+<li><strong>标签</strong>：绿色投资，补贴，公共担保，资本市场，碳税，存量-流量一致模型，欧盟，净零转型</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Hugo Bailly¹</li>
+<li><strong>作者单位</strong>：¹Centre d&#39;Économie de la Sorbonne</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>向低碳经济转型需要大量投资来替换依赖化石燃料的生产技术和基础设施。除监管和碳定价外，一系列金融政策被提出以加速绿色投资。本文评估了其中三项政策——直接绿色投资补贴、绿色公共担保和资本市场深化——的影响。这些政策在减排、经济活动和公共债务方面的效果，被估计为碳税和监管的补充，使欧洲能够实现其净零目标。分析基于欧盟经济的存量-流量一致投入产出模型，该模型明确纳入了行业边际减排成本、部门间投入产出关联和投资融资渠道。模型模拟显示，直接补贴和担保是有效的转型政策，能够实现显著的减排。虽然补贴能带来更大的气候影响，但其公共财政成本高于担保。相比之下，股票市场发展倾向于增强公共财政和经济活动，但仅带来适度的减排效果。结果进一步表明，政策组合可以有效地平衡减排和经济活动，同时不损害公共财政可持续性。• 我们研究了补贴、公共担保和资本市场深化是否促进绿色转型。• 使用欧盟的存量-流量一致投入产出模型评估影响。• 所有三项政策都刺激了经济活动。• 只有补贴和担保带来了实质性减排，但也增加了公共债务。• 政策组合可以在不影响公共财政的情况下支持气候和经济目标。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109345">https://doi.org/10.1016/j.ecolecon.2026.109345</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>审议性贴现</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109351</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109351</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Masakazu Ogami</dc:creator>
+    <description>在气候政策评估中，社会贴现率（SDR）的选择决定了未来气候损害和气候行动未来收益在今天的估值。规范性方法支持伦理判断在SDR选择中的作用，但提出了这些判断应如何纳入民主决策的问题。本文提出了“审议性贴现”（deliberative discounting）方法，即利用审议性迷你公众——由近乎随机选择的公民组成的群体——让替代性贴现选择背后的理由接受知情的公民审查。文章考察了集体审议在引出面向未来的</description>
+    <category>社会贴现率</category>
+    <category>审议民主</category>
+    <category>迷你公众</category>
+    <category>代际公平</category>
+    <category>气候政策评估</category>
+    <category>伦理判断</category>
+    <content:encoded><![CDATA[<h2>审议性贴现</h2>
+<p><em>Deliberative discounting</em></p>
+<ul>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-16</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：气候经济</li>
+<li><strong>标签</strong>：社会贴现率，审议民主，迷你公众，代际公平，气候政策评估，伦理判断</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Masakazu Ogami¹²³, Rintaro Yamaguchi⁴</li>
+<li><strong>作者单位</strong>：¹Keio University；²Institute for Future Initiatives, The University of Tokyo；³The University of Tokyo；⁴National Institute for Environmental Studies</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>在气候政策评估中，社会贴现率（SDR）的选择决定了未来气候损害和气候行动未来收益在今天的估值。规范性方法支持伦理判断在SDR选择中的作用，但提出了这些判断应如何纳入民主决策的问题。本文提出了“审议性贴现”（deliberative discounting）方法，即利用审议性迷你公众——由近乎随机选择的公民组成的群体——让替代性贴现选择背后的理由接受知情的公民审查。文章考察了集体审议在引出面向未来的伦理判断方面的前景与局限，以及这对设计审议性迷你公众的启示。文章认为，精心设计的迷你公众有助于确定一个可审议接受的SDR范围，或构成这些利率基础的伦理参数值组合，并基于参与者对代际公平的深思熟虑的伦理判断。这一范围可以作为对允许选择的约束，或作为公共论证的基准，来指导后续的SDR选择。整个过程中提出的理由以及持续存在的分歧，也可以在更广泛的公共辩论中受到审视。因此，审议性贴现保留了规范性方法的洞见，同时回应了不应仅由专家代表社会做出此类判断的关切。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109351">https://doi.org/10.1016/j.ecolecon.2026.109351</a></li>
 </ul>
 ]]></content:encoded>
   </item>
