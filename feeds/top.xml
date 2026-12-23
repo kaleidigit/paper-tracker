@@ -8,257 +8,486 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/top.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>地方适应融资</title>
-    <link>https://www.nature.com/articles/s41558-026-02843-2</link>
-    <guid isPermaLink="false">doi:10.1038/s41558-026-02843-2</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <description>全球气候融资仍偏向大型复杂项目而非地方项目，国际谈判难以达成共识。扩大小型、灵活的社区驱动赠款提供了一条切实可行的前进道路。</description>
-    <category>气候融资</category>
-    <category>适应融资</category>
-    <category>社区驱动</category>
-    <category>地方项目</category>
-    <content:encoded><![CDATA[<h2>地方适应融资</h2>
-<p><em>Funding for local adaptation</em></p>
+    <title>重新思考Sand时间作为金属阳极电池传输耗尽基准</title>
+    <link>https://doi.org/10.1039/d6ee05007g</link>
+    <guid isPermaLink="false">https://doi.org/10.1039/d6ee05007g</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <dc:creator>Yao Wu</dc:creator>
+    <description>本视角文章区分了四个与Sand相关的时间尺度，并引入了一种基于极化的方法来估算表观Sand型时间。</description>
+    <content:encoded><![CDATA[<h2>重新思考Sand时间作为金属阳极电池传输耗尽基准</h2>
+<p><em>Rethinking Sand&#39;s time as a transport-depletion benchmark for metal-anode batteries</em></p>
 <ul>
-<li><strong>期刊</strong>：Nature Climate Change</li>
-<li><strong>日期</strong>：2026-12-21</li>
-<li><strong>类型</strong>：editorial</li>
-<li><strong>建议关注</strong>：经济学组（可持续金融与ESG）</li>
-<li><strong>标签</strong>：气候融资，适应融资，社区驱动，地方项目</li>
+<li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
+<li><strong>日期</strong>：2027-01-01</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：未分类</li>
 </ul>
-<p><strong>中文摘要</strong><br>全球气候融资仍偏向大型复杂项目而非地方项目，国际谈判难以达成共识。扩大小型、灵活的社区驱动赠款提供了一条切实可行的前进道路。</p>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Yao Wu¹, Bofang Shi¹, Mingbo Ma¹, Honghui Yang¹</li>
+<li><strong>作者单位</strong>：¹Xi&#39;an Jiaotong University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>本视角文章区分了四个与Sand相关的时间尺度，并引入了一种基于极化的方法来估算表观Sand型时间。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：doi:10.1038/s41558-026-02843-2</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41558-026-02843-2">https://www.nature.com/articles/s41558-026-02843-2</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee05007g">https://doi.org/10.1039/d6ee05007g</a></li>
 </ul>
-<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41558-026-02843-2/MediaObjects/41558_2026_2843_Figa_HTML.png" alt=""></p>
 ]]></content:encoded>
   </item>
   <item>
-    <title>地表二氧化氮的广泛急性暴露及其健康影响</title>
-    <link>https://www.nature.com/articles/s41561-026-02145-4</link>
-    <guid isPermaLink="false">doi:10.1038/s41561-026-02145-4</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jing Wei</dc:creator>
-    <description>急性暴露于二氧化氮会带来健康风险，然而由于地面观测有限，其全球模式仍未得到充分表征。在此，我们旨在通过利用卫星观测和机器学习，开发一个覆盖2018–2022年、全球每日无缝的1公里分辨率地表二氧化氮数据集，来表征全球急性二氧化氮暴露模式及其相关健康影响。我们发现，地表二氧化氮表现出强烈的日间变率和显著的污染热点，急性暴露存在明显的全球差异。全球仅有19%的有人居住土地每年至少一次超过世界卫生组织每</description>
-    <category>二氧化氮</category>
-    <category>健康影响</category>
-    <category>卫星遥感</category>
-    <category>机器学习</category>
-    <category>空气污染</category>
-    <content:encoded><![CDATA[<h2>地表二氧化氮的广泛急性暴露及其健康影响</h2>
-<p><em>Widespread acute exposure and health impacts of surface nitrogen dioxide</em></p>
+    <title>未受干扰的森林冠层使欧洲林下增温减缓超过三分之一</title>
+    <link>https://www.nature.com/articles/s41558-026-02824-5</link>
+    <guid isPermaLink="false">doi:10.1038/s41558-026-02824-5</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Stef Haesen</dc:creator>
+    <description>森林通过缓冲冠层下方的气候极端事件，在调节气候变化影响方面发挥着关键作用。然而，冠层下微气候温度的升温速率是否与宏观气候温度不同，这一问题仍未得到解决。本研究利用空间显式机器学习框架，整合了4,373个原位夏季温度时间序列与历史冠层覆盖动态，以30米的空间分辨率重建了欧洲过去四十年（1984–2023年）的森林微气候升温情况。我们表明，冠层下夏季温度（每十年0.30°C）的升温速度比宏观气候温度（</description>
+    <category>forest microclimate</category>
+    <category>canopy buffering</category>
+    <category>climate warming</category>
+    <category>forest disturbance</category>
+    <category>thermal decoupling</category>
+    <category>Europe</category>
+    <content:encoded><![CDATA[<h2>未受干扰的森林冠层使欧洲林下增温减缓超过三分之一</h2>
+<p><em>Undisturbed forest canopies slow understory warming by more than one-third across Europe</em></p>
 <ul>
-<li><strong>期刊</strong>：Nature Geoscience</li>
+<li><strong>期刊</strong>：Nature Climate Change</li>
+<li><strong>日期</strong>：2026-12-22</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：forest microclimate，canopy buffering，climate warming，forest disturbance，thermal decoupling，Europe</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Stef Haesen¹², Cornelius Senf³, Rupert Seidl⁴⁵, Jonas J. Lembrechts⁶⁷, Jonathan Lenoir⁸, Pieter De Frenne⁹, Juha Aalto¹⁰, Ditte Marie Christiansen¹¹, Caroline Greiser¹²¹³, Julia Kemppinen¹⁴¹⁵, David H. Klinges²¹⁶, Martin Kopecký¹⁷¹⁸, Pekka Niittynen¹⁹, Ivan Nijs⁷, Stijn Van de Vondel⁷, Romain Bertrand²⁰, Cristina Blandino²¹²², Malin Borg²³, Josef Brůna¹⁷, Sebastian Bury²⁴, Timo Conradi²⁵, Johan Dahlgren²⁶²⁷, Ika Djukic²⁸, Marcin K. Dyderski²⁹, Johan Ehrlén²³³⁰, Lucia Hederová¹⁷³¹, Marco Heurich³²³³³⁴, Kristoffer Hylander²³³⁰, Bence Kovács³⁵, Miska Luoto³⁶, Martin Macek¹⁷, Matěj Man¹⁷, Radim Matula¹⁸, Sonia Merinero³⁷, Filip Meysman⁷, Roman Plichta³⁸³⁹, René Rausch²⁵, Tuuli Rissanen¹⁵, Angelo Rita⁴⁰, Gesa Römer²⁶²⁷, Sergio Rossi⁴¹, Anna Růžičková¹⁷, Antonio Saracino⁴⁰, Luigi Saulino⁴⁰, Fabien Spicher⁸, Martin Svátek³⁸, Vilna Tyystjärvi⁴², Thomas Vanneste⁹, Sanne Verdonck¹⁴³, Robert Weigel⁴⁴, Jan Wild¹⁷, Franz Zehetner⁴⁵, Florian Zellweger²⁸, Koenraad Van Meerbeek¹⁴⁶</li>
+<li><strong>作者单位</strong>：¹Department of Earth and Environmental Sciences, KU Leuven, Leuven, Belgium；²Yale School of the Environment, Yale University, New Haven, USA；³School of Life Sciences, Earth Observation for Ecosystem Management, Technical University of Munich, Freising, Germany；⁴School of Life Sciences, Ecosystem Dynamics and Forest Management, Technical University of Munich, Freising, Germany；⁵Berchtesgaden National Park, Berchtesgaden, Germany；⁶Ecology and Biodiversity, Utrecht University, Utrecht, the Netherlands；⁷Department Biology, University of Antwerp, Antwerpen, Belgium；⁸UMR CNRS 7058, Ecologie et Dynamique des Systèmes Anthropisés (EDYSAN), Université de Picardie Jules Verne, Amiens, France；⁹Forest and Nature Lab, Department of Environment, Ghent University, Melle-Gontrode, Belgium；¹⁰Climate Impacts and Adaptation, Finnish Meteorological Institute, Helsinki, Finland；¹¹Department of Plant and Environmental Sciences, University of Copenhagen, Copenhagen, Denmark；¹²Department of Physical Geography, Stockholm University, Stockholm, Sweden；¹³Department of Ecology, Swedish University of Agricultural Sciences, Uppsala, Sweden；¹⁴Botany and Mycology Unit, Finnish Museum of Natural History, University of Helsinki, Helsinki, Finland；¹⁵Organismal and Evolutionary Biology Research Programme, Faculty of Biological and Environmental Sciences, University of Helsinki, Helsinki, Finland；¹⁶Department of Ecology, Evolution, and Natural Resources, Rutgers University, New Brunswick, USA；¹⁷Institute of Botany of the Czech Academy of Sciences, Průhonice, Czech Republic；¹⁸Department of Forest Ecology, Faculty of Forestry and Wood Sciences, Czech University of Life Sciences Prague, Prague, Czech Republic；¹⁹Water, Energy and Environmental Engineering Research Unit, University of Oulu, Oulu, Finland；²⁰Centre de Recherche sur la Biodiversité et l’Environnement (CRBE UMR5300), Université de Toulouse, CNRS, IRD, Toulouse INP, Université Toulouse 3 - Paul Sabatier (UT3), Toulouse, France；²¹Department of Biological, Geological and Environmental Sciences, University of Catania, Catania, Italy；²²Royal Botanic Gardens, Kew, Wellcome Trust Millennium Building, Ardingly, UK；²³Department of Ecology, Environment and Plant Sciences, Stockholm University, Stockholm, Sweden；²⁴Forest Biology Center, Institute of Environmental Biology, Adam Mickiewicz University, Poznań, Poland；²⁵Plant Ecology, University of Bayreuth, Bayreuth, Germany；²⁶Interdisciplinary Centre on Population Dynamics (CPop), University of Southern Denmark, Odense, Denmark；²⁷Department of Biology, University of Southern Denmark, Odense, Denmark；²⁸Swiss Federal Research Institute WSL, Birmensdorf, Switzerland；²⁹Department of Systematic and Environmental Botany, Institute of Environmental Biology, Adam Mickiewicz University, Poznań, Poland；³⁰Bolin Centre for Climate Research, Stockholm University, Stockholm, Sweden；³¹Faculty of Forestry, Technical University in Zvolen, Zvolen, Slovakia；³²Bavarian Forest National Park, Department of National Park Monitoring, Grafenau, Germany；³³Institute of Forestry and Wildlife Management, University of Inland Norway, Koppang, Norway；³⁴Wildlife Ecology and Wildlife Management, Faculty of Environment and Natural Resources, University of Freiburg, Freiburg, Germany；³⁵HUN-REN Centre for Ecological Research, Budapest, Hungary；³⁶Department of Geosciences and Geography, University of Helsinki, Helsinki, Finland；³⁷Departamento de Biología, Universidad Rey Juan Carlos, Móstoles, Spain；³⁸Department of Forest Botany, Dendrology and Geobiocoenology, Mendel University in Brno, Brno, Czech Republic；³⁹Department of Experimental Biology, Faculty of Science, Masaryk University, Brno, Czech Republic；⁴⁰Department of Agricultural Sciences, University of Naples Federico II, Portici, Italy；⁴¹Département des Sciences Fondamentales, Université du Québec à Chicoutimi, Saguenay, Canada；⁴²Institute of Crop Science and Resource Conservation, University of Bonn, Bonn, Germany；⁴³Research Institute for Nature and Forest, Brussels, Belgium；⁴⁴Ecological-Botanical Garden, University of Bayreuth, Bayreuth, Germany；⁴⁵Institute of Soil Research, Department of Ecosystem Management, Climate and Biodiversity, BOKU University, Vienna, Austria；⁴⁶KU Leuven Plant Institute, KU Leuven, Leuven, Belgium</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>森林通过缓冲冠层下方的气候极端事件，在调节气候变化影响方面发挥着关键作用。然而，冠层下微气候温度的升温速率是否与宏观气候温度不同，这一问题仍未得到解决。本研究利用空间显式机器学习框架，整合了4,373个原位夏季温度时间序列与历史冠层覆盖动态，以30米的空间分辨率重建了欧洲过去四十年（1984–2023年）的森林微气候升温情况。我们表明，冠层下夏季温度（每十年0.30°C）的升温速度比宏观气候温度（每十年0.51°C）慢约41%。然而，森林干扰可能突然抵消这种热解耦，使林下暴露于相当于额外三十年宏观气候变暖的条件下。我们的研究结果强调，热解耦是完整森林调节气候变暖的关键过程，而干扰可能消除这种效应，这凸显了在气候变化影响评估中明确考虑热解耦对森林生物多样性和功能的必要性。森林林下增温与当代气候变暖脱钩的程度仍未得到解决。作者表明，欧洲冠层下温度的升温速度显著慢于宏观气候温度，但森林干扰可能迅速消除这种热解耦。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：doi:10.1038/s41558-026-02824-5</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41558-026-02824-5">https://www.nature.com/articles/s41558-026-02824-5</a></li>
+</ul>
+<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41558-026-02824-5/MediaObjects/41558_2026_2824_Fig1_HTML.png" alt=""></p>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>兼顾生物多样性保护的可再生能源转型可行且成本可负担</title>
+    <link>https://www.nature.com/articles/s41559-026-03272-2</link>
+    <guid isPermaLink="false">doi:10.1038/s41559-026-03272-2</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description>我们绘制并估算了在昆士兰州生物多样性风险较低区域布局风电、光伏和输电项目的未来可再生能源系统成本。战略性避开全州30%区域的生物多样性影响，可保护约91%的受威胁物种分布区，满足国家清洁能源目标，并使2050年居民电费小幅增加。</description>
+    <category>可再生能源转型</category>
+    <category>生物多样性保护</category>
+    <category>空间规划</category>
+    <category>昆士兰州</category>
+    <category>风电</category>
+    <category>光伏</category>
+    <category>输电</category>
+    <category>成本分析</category>
+    <content:encoded><![CDATA[<h2>兼顾生物多样性保护的可再生能源转型可行且成本可负担</h2>
+<p><em>A renewable energy transition that protects biodiversity is feasible and affordable</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Ecology &amp; Evolution</li>
+<li><strong>日期</strong>：2026-12-22</li>
+<li><strong>类型</strong>：editorial</li>
+<li><strong>建议关注</strong>：油气-电力组（光伏与太阳能、风能）；矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：可再生能源转型，生物多样性保护，空间规划，昆士兰州，风电，光伏，输电，成本分析</li>
+</ul>
+<p><strong>中文摘要</strong><br>我们绘制并估算了在昆士兰州生物多样性风险较低区域布局风电、光伏和输电项目的未来可再生能源系统成本。战略性避开全州30%区域的生物多样性影响，可保护约91%的受威胁物种分布区，满足国家清洁能源目标，并使2050年居民电费小幅增加。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：doi:10.1038/s41559-026-03272-2</li>
+<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41559-026-03272-2">https://www.nature.com/articles/s41559-026-03272-2</a></li>
+</ul>
+<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41559-026-03272-2/MediaObjects/41559_2026_3272_Fig1_HTML.png" alt=""></p>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>气候变化下多重环境需求的分区方案</title>
+    <link>https://doi.org/10.1038/s41467-026-81346-2</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-81346-2</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Philip Audebert</dc:creator>
+    <description>介绍并讨论了一种动态、全球一致的分区方案，以协调全球气候与生态分区。该方法符合UNFCCC报告要求，能够实现自下而上的温室气体排放一致报告，并有望在里约公约中更广泛应用。</description>
+    <content:encoded><![CDATA[<h2>气候变化下多重环境需求的分区方案</h2>
+<p><em>A zoning scheme for multiple environmental needs in a changing climate</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：未分类</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Philip Audebert¹²³⁴, Eleanor Milne², Laure Sophie Schiettecatte², Martial Bernoux², Christoph Gornott¹³⁴</li>
+<li><strong>作者单位</strong>：¹University of Kassel；²Food and Agriculture Organization of the United Nations；³Leibniz Association；⁴Potsdam Institute for Climate Impact Research</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>介绍并讨论了一种动态、全球一致的分区方案，以协调全球气候与生态分区。该方法符合UNFCCC报告要求，能够实现自下而上的温室气体排放一致报告，并有望在里约公约中更广泛应用。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-81346-2">https://doi.org/10.1038/s41467-026-81346-2</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>基于粒径统一观测的全球大气微塑料排放量下调</title>
+    <link>https://doi.org/10.1038/s41467-026-80615-4</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80615-4</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Ian Hough</dc:creator>
+    <description>高保真模型对于约束微塑料在全球循环（包括排放、大气传输和沉降）中的作用至关重要。微塑料粒径分布表征的不一致阻碍了对其大气生命周期的理解。观测报告了不同粒径范围的微塑料数浓度和沉降量，而模型模拟的粒径范围通常离散且较小，导致数据比较常忽略粒径分布不匹配问题。本研究采用自上而下框架，对观测和模型数据进行粒径统一化，并将观测到的粒径分布整合到微塑料排放估算中。结果显示，在0.1-100 µm粒径范围内，</description>
+    <category>microplastic</category>
+    <category>atmospheric emission</category>
+    <category>global budget</category>
+    <category>size distribution</category>
+    <category>top-down estimation</category>
+    <content:encoded><![CDATA[<h2>基于粒径统一观测的全球大气微塑料排放量下调</h2>
+<p><em>Reduced global atmospheric microplastic emissions from size-harmonized observations</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：资源循环组（塑料污染与治理）</li>
+<li><strong>标签</strong>：microplastic，atmospheric emission，global budget，size distribution，top-down estimation</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Ian Hough¹²³⁴⁵⁶, Hélène Angot¹²³⁴⁵⁶, Ruth Price¹²³⁴⁵⁶, Nela Dobiasova¹²³⁴⁵⁶, Théo Segur²⁵⁷⁸, Erfan Jahangir¹²³⁴⁵⁶, Lucas A. J. Bastien¹²³⁴⁵⁶, Yanxu Zhang⁹, Didier Voisin¹²³⁴⁵⁶, Jeroen E. Sonke²⁵⁷⁸, Jennie L. Thomas¹²³⁴⁵⁶</li>
+<li><strong>作者单位</strong>：¹Institut polytechnique de Grenoble；²Centre National de la Recherche Scientifique；³Institut National de Recherche pour l&#39;Agriculture, l&#39;Alimentation et l&#39;Environnement；⁴Institut des Géosciences de l&#39;Environnement；⁵Institut de Recherche pour le Développement；⁶Université Grenoble Alpes；⁷Géosciences Environnement Toulouse；⁸Université de Toulouse；⁹Tulane University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>高保真模型对于约束微塑料在全球循环（包括排放、大气传输和沉降）中的作用至关重要。微塑料粒径分布表征的不一致阻碍了对其大气生命周期的理解。观测报告了不同粒径范围的微塑料数浓度和沉降量，而模型模拟的粒径范围通常离散且较小，导致数据比较常忽略粒径分布不匹配问题。本研究采用自上而下框架，对观测和模型数据进行粒径统一化，并将观测到的粒径分布整合到微塑料排放估算中。结果显示，在0.1-100 µm粒径范围内，全球大气微塑料排放量为14.5（7.4-30.9）Gg/年，较此前GEOS-Chem全球估算值降低22倍，这得益于观测与模型之间的物理一致性比较。陆地排放（10.5 [5.4-19.4] Gg/年）高于海洋排放（4.0 [2.0-11.5] Gg/年），但两者均低于此前自上而下的估算。该工作弥合了自上而下与自下而上微塑料排放估算之间的差距，得出海洋和陆地微塑料排放均显著降低的结论。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80615-4">https://doi.org/10.1038/s41467-026-80615-4</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>提前一年预测前所未有的高温极端事件的发生</title>
+    <link>https://doi.org/10.1038/s41467-026-80888-9</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80888-9</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Paolo De Luca</dc:creator>
+    <description>前所未有的高温极端事件（UTEx）通过超出历史气候范围，甚至在区域上突破潜在的适应能力极限，对人类和自然系统造成严重压力，因此可靠的预测至关重要。利用耦合模式比较计划第六阶段（CMIP6）的初始化十年后报试验和历史强迫模拟，我们探索了UTEx在年际时间尺度上可预测的程度。我们发现，在一些主要的热带地区，使用初始化气候预测可以熟练地预测次年的UTEx发生，而历史气候模拟几乎没有技巧。这表明，要预测U</description>
+    <category>extreme heat</category>
+    <category>climate prediction</category>
+    <category>early warning</category>
+    <category>ENSO</category>
+    <content:encoded><![CDATA[<h2>提前一年预测前所未有的高温极端事件的发生</h2>
+<p><em>Predicting unprecedented hot temperature extreme occurrences up to a year in advance</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：未分类</li>
+<li><strong>标签</strong>：extreme heat，climate prediction，early warning，ENSO</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Paolo De Luca¹, Juan Camilo Acosta Navarro², Erich Markus Fischer³⁴, Markus G. Donat¹⁵</li>
+<li><strong>作者单位</strong>：¹Barcelona Supercomputing Center；²Joint Research Centre；³ETH Zurich；⁴Institute for Atmospheric and Climate Science；⁵Institució Catalana de Recerca i Estudis Avançats</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>前所未有的高温极端事件（UTEx）通过超出历史气候范围，甚至在区域上突破潜在的适应能力极限，对人类和自然系统造成严重压力，因此可靠的预测至关重要。利用耦合模式比较计划第六阶段（CMIP6）的初始化十年后报试验和历史强迫模拟，我们探索了UTEx在年际时间尺度上可预测的程度。我们发现，在一些主要的热带地区，使用初始化气候预测可以熟练地预测次年的UTEx发生，而历史气候模拟几乎没有技巧。这表明，要预测UTEx的年度发生，正确捕捉气候变率的相位是关键。这些地区的UTEx主要发生在厄尔尼诺年，这使此类极端事件的预测建立在热带太平洋可预测性的基础上。我们的发现确立了预测前所未有的气候极端事件年度发生的可行性，为未来的早期预警系统奠定了基础。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80888-9">https://doi.org/10.1038/s41467-026-80888-9</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>瑞典500年森林火灾历史揭示人口密度和降水的显著非单调关系</title>
+    <link>https://doi.org/10.1073/pnas.2623742123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2623742123</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Daniela M. Robles Arias</dc:creator>
+    <description>气候变异和人类土地利用是欧洲北方地区森林火灾活动的重要控制因素。然而，由于缺乏具有足够时空分辨率的记录，对其相对重要性的定量评估仍然有限。在此，我们利用主要来自瑞典的树木年轮火灾重建网络、长期的市政人口记录和网格化夏季降水数据，解开了1559年至2000年气候和人类对森林火灾发生的影响。与以往主要将人类影响视为噪声以分离气候信号的研究不同，我们在统一框架内同时显式建模了这两个驱动因素。人口密度显著</description>
+    <category>forest fire</category>
+    <category>population density</category>
+    <category>climate variability</category>
+    <category>land use</category>
+    <category>Sweden</category>
+    <category>tree-ring reconstruction</category>
+    <content:encoded><![CDATA[<h2>瑞典500年森林火灾历史揭示人口密度和降水的显著非单调关系</h2>
+<p><em>500-year forest fire history in Sweden reveals significant and nonmonotonic relationships to population density and precipitation</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）</li>
+<li><strong>标签</strong>：forest fire，population density，climate variability，land use，Sweden，tree-ring reconstruction</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Daniela M. Robles Arias¹²³⁴, Yves Bergeron¹⁵, Donald A. Falk⁶, Alexander Kryshen⁷⁸⁹, Lennart Andersson Palm¹⁰, Nina Ryzhkova¹¹¹, Gavin L. Simpson¹², Igor Drobyshev²⁴</li>
+<li><strong>作者单位</strong>：¹Université du Québec en Abitibi-Témiscamingue；²Swedish University of Agricultural Sciences；³Instituto Nacional de Biodiversidad；⁴Swedish University of Agricultural Sciences, Alnarp；⁵Université du Québec à Montréal；⁶University of Arizona；⁷Russian Academy of Sciences；⁸Forestry Research Institute of Karelian Research Centre；⁹Karelian Research Centre；¹⁰University of Gothenburg；¹¹University of Eastern Finland；¹²Aarhus University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>气候变异和人类土地利用是欧洲北方地区森林火灾活动的重要控制因素。然而，由于缺乏具有足够时空分辨率的记录，对其相对重要性的定量评估仍然有限。在此，我们利用主要来自瑞典的树木年轮火灾重建网络、长期的市政人口记录和网格化夏季降水数据，解开了1559年至2000年气候和人类对森林火灾发生的影响。与以往主要将人类影响视为噪声以分离气候信号的研究不同，我们在统一框架内同时显式建模了这两个驱动因素。人口密度显著影响火灾发生，但这种关系的方向和强度随时间变化。从1766年到1951年，火灾活动在低至中等人口密度下增加，而在较高人口密度下下降。同期，火灾活动随夏季降水（6月至8月）的增加而减少。气候效应持续到19世纪末和20世纪初，这对人类影响日益掩盖气候控制的观点提出了挑战。我们发现瑞典无火灾期开始的强烈南北梯度，与区域木材采伐和土地利用方式变化模式一致。我们的研究结果为北欧地区火灾活动受气候和人类影响的变化提供了长期视角，对理解高纬度生态系统在持续环境变化下的干扰机制具有重要意义。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2623742123">https://doi.org/10.1073/pnas.2623742123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>农业集约化的全球生物多样性影响集中于少数作物和区域：一项作物分辨评估（2000–2024）</title>
+    <link>https://doi.org/10.1021/acs.est.6c14601</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c14601</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Veronika Schlosser</dc:creator>
+    <description>土地利用是全球生物多样性丧失的主要驱动因素，农业集约化带来的压力日益增加。然而，不同土地利用类型、区域和作物系统的贡献尚未得到随时间的一致量化。本研究整合了2000–2024年25年的高分辨率土地利用数据、作物特定管理强度以及生态区特定物种丧失因子，量化了不同农业管理强度水平、土地利用类型和作物系统下的全球生物多样性影响。我们估计全球潜在物种丧失额外增加了1.7%。增幅最大的地区集中在热带国家，尤</description>
+    <category>biodiversity</category>
+    <category>agricultural intensification</category>
+    <category>land use</category>
+    <category>species loss</category>
+    <category>global assessment</category>
+    <category>crop-specific</category>
+    <content:encoded><![CDATA[<h2>农业集约化的全球生物多样性影响集中于少数作物和区域：一项作物分辨评估（2000–2024）</h2>
+<p><em>Global Biodiversity Impacts of Agricultural Intensification Are Concentrated in a Few Crops and Regions: A Crop-Resolved Assessment (2000–2024)</em></p>
+<ul>
+<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）</li>
+<li><strong>标签</strong>：biodiversity，agricultural intensification，land use，species loss，global assessment，crop-specific</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Veronika Schlosser¹, Laura Scherer², Livia Cabernard¹</li>
+<li><strong>作者单位</strong>：¹Technical University of Munich；²Leiden University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>土地利用是全球生物多样性丧失的主要驱动因素，农业集约化带来的压力日益增加。然而，不同土地利用类型、区域和作物系统的贡献尚未得到随时间的一致量化。本研究整合了2000–2024年25年的高分辨率土地利用数据、作物特定管理强度以及生态区特定物种丧失因子，量化了不同农业管理强度水平、土地利用类型和作物系统下的全球生物多样性影响。我们估计全球潜在物种丧失额外增加了1.7%。增幅最大的地区集中在热带国家，尤其是巴西、印度尼西亚、刚果民主共和国、秘鲁和危地马拉。高强度和中等强度农业系统造成了大部分损失，而低强度系统的生物多样性影响有所下降。生物多样性压力高度集中，全球增量的85%发生在10%的农业用地上。少数作物系统（油棕、玉米、香蕉、可可和大豆）估计占增量的近一半，揭示了刚果民主共和国香蕉种植集约化等热点，仅此一项就占净增量的4%。这些发现表明，针对少数高影响区域和系统的干预措施可带来不成比例的巨大全球生物多样性效益。该统一数据集为跨商品和区域分析提供了稳健基线，支持保护战略和政策制定。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c14601">https://doi.org/10.1021/acs.est.6c14601</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>农药评估-监测-反馈方法保障传粉者安全</title>
+    <link>https://doi.org/10.1038/s41467-026-79647-7</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79647-7</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jessica Knapp</dc:creator>
+    <description>现行农药监管框架未能充分反映真实世界暴露及其对传粉者和其他非目标物种的影响，导致广泛的生态损害。尽管在景观尺度上表征农药‘风险’方面取得进展，但这些指标仍未经验证且与环境风险评估脱节。本文通过将农药风险与熊蜂（Bombus terrestris）蜂群水平结果联系起来，识别并实证支持了蜜蜂的农药风险阈值。这些阈值为简化但现实且具有保护性的农药审批流程提供了基础，并辅以批准后监测，可反馈并完善环境风险</description>
+    <category>pesticide regulation</category>
+    <category>pollinator safety</category>
+    <category>environmental risk assessment</category>
+    <category>bumblebee</category>
+    <category>policy feedback</category>
+    <content:encoded><![CDATA[<h2>农药评估-监测-反馈方法保障传粉者安全</h2>
+<p><em>A pesticide assessment-monitoring-feedback approach for safeguarding pollinators</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）；经济学组（气候政策评估）</li>
+<li><strong>标签</strong>：pesticide regulation，pollinator safety，environmental risk assessment，bumblebee，policy feedback</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jessica Knapp¹, Charlie Nicholson¹², Maj Rundlöf¹</li>
+<li><strong>作者单位</strong>：¹Lund University；²Roger Williams University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>现行农药监管框架未能充分反映真实世界暴露及其对传粉者和其他非目标物种的影响，导致广泛的生态损害。尽管在景观尺度上表征农药‘风险’方面取得进展，但这些指标仍未经验证且与环境风险评估脱节。本文通过将农药风险与熊蜂（Bombus terrestris）蜂群水平结果联系起来，识别并实证支持了蜜蜂的农药风险阈值。这些阈值为简化但现实且具有保护性的农药审批流程提供了基础，并辅以批准后监测，可反馈并完善环境风险评估。该方法应国际政策制定者、科学家和监管机构之需，建立在现有监管工具、标准毒性测试、模式物种和监测项目之上，为将真实世界农药风险纳入环境风险评估提供了一条务实且直接的路径。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79647-7">https://doi.org/10.1038/s41467-026-79647-7</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>全球森林生长恢复力同步性的气候与分类驱动因素</title>
+    <link>https://doi.org/10.1038/s41467-026-80420-z</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80420-z</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jitang Li</dc:creator>
+    <description>森林生长组分，尤其是生长恢复力及其同步性，是预测气候变暖下未来森林生产力和碳储存潜力的重要指标，因为它们反映了树木如何应对气候压力并从中恢复。然而，恢复力同步性的全球时空动态及其主要驱动因素仍不清楚。为解决这一问题，我们分析了2233条全球树木年轮记录，并评估了潜在驱动因素，包括功能和水分传导性状、林分特征（林龄和密度）、生长变异性、气候同步性以及分类和地理因素。干旱地区的恢复力同步性比湿润地区高</description>
+    <category>森林恢复力</category>
+    <category>树木年轮</category>
+    <category>气候变暖</category>
+    <category>生物多样性</category>
+    <content:encoded><![CDATA[<h2>全球森林生长恢复力同步性的气候与分类驱动因素</h2>
+<p><em>Climate and taxonomic drivers of global forest growth resilience synchrony</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：森林恢复力，树木年轮，气候变暖，生物多样性</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jitang Li¹, Antonio Gazol²³, Josep Peñuelas²⁴⁵⁶, Xiaoping Wang¹, Yuyang Xie⁷, Jan Tumajer⁸, Zhenhong Hu¹²⁴⁵⁶, J. Julio Camarero²³</li>
+<li><strong>作者单位</strong>：¹Northwest A&amp;F University；²Consejo Superior de Investigaciones Científicas；³Instituto Pirenaico de Ecología；⁴Universitat Autònoma de Barcelona；⁵Centre for Research on Ecology and Forestry Applications；⁶Global Ecology Unit CREAF-CSIC-UAB；⁷University of North Carolina at Chapel Hill；⁸Charles University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>森林生长组分，尤其是生长恢复力及其同步性，是预测气候变暖下未来森林生产力和碳储存潜力的重要指标，因为它们反映了树木如何应对气候压力并从中恢复。然而，恢复力同步性的全球时空动态及其主要驱动因素仍不清楚。为解决这一问题，我们分析了2233条全球树木年轮记录，并评估了潜在驱动因素，包括功能和水分传导性状、林分特征（林龄和密度）、生长变异性、气候同步性以及分类和地理因素。干旱地区的恢复力同步性比湿润地区高28.6%（0.464±0.007 vs. 0.361±0.004），被子植物比裸子植物高55.1%（加权平均值分别为0.028和0.018，p&lt;0.05）。自20世纪50年代以来，干旱地区的恢复力同步性增加，尤其是在北美和亚洲（0.002年-1）。生长和气候变异性对恢复力同步性贡献很大。旱生被子植物森林较高的恢复力同步性可能反映了对气候极端事件的同步响应，例如由蒸发需求升高驱动的更热干旱，而裸子植物恢复力同步性的变化则更多依赖于降水。在未来变暖和干旱化背景下，恢复力同步性的增加可能增强对气候胁迫的空间一致生长响应，对森林生产力和碳吸收具有潜在影响。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80420-z">https://doi.org/10.1038/s41467-026-80420-z</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>底边界层动力学与共青团员号核潜艇颗粒物释放的归宿</title>
+    <link>https://doi.org/10.1073/pnas.2631375123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2631375123</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Erika E. McPhee‐Shaw</dc:creator>
+    <description></description>
+    <category>海洋污染</category>
+    <category>放射性物质</category>
+    <category>底边界层</category>
+    <category>颗粒物传输</category>
+    <content:encoded><![CDATA[<h2>底边界层动力学与共青团员号核潜艇颗粒物释放的归宿</h2>
+<p><em>Bottom-boundary-layer dynamics and the fate of particle-borne releases from Komsomolets</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（水环境与水处理）</li>
+<li><strong>标签</strong>：海洋污染，放射性物质，底边界层，颗粒物传输</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Erika E. McPhee‐Shaw¹, Arthur R. M. Nowell²</li>
+<li><strong>作者单位</strong>：¹Western Washington University；²University of Washington</li>
+</ul>
+</details><p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2631375123">https://doi.org/10.1073/pnas.2631375123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>秦岭地区季风变率下稳定的温带生物群支持了长期古人类占据</title>
+    <link>https://doi.org/10.1073/pnas.2600145123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2600145123</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Danfeng Zhang</dc:creator>
+    <description>更新世期间欧亚大陆古人类的长期占据受环境稳定性和适应策略的影响。中国中部秦岭地区拥有记录最长的古人类活动序列之一，可追溯至约160万年前，但其生态驱动因素尚不清楚。本研究整合气候-生物群模拟、古气候代用指标以及625处旧石器遗址的数据，表明古人类最常与稳定、多样性相对较低的温带森林和草地镶嵌体相关联。中更新世转型期（约125万至60万年前）季风变率增强与开阔栖息地扩张相关，这与复杂地形中栖息地追踪</description>
+    <category>古人类</category>
+    <category>秦岭</category>
+    <category>季风变率</category>
+    <category>温带生物群</category>
+    <category>栖息地</category>
+    <content:encoded><![CDATA[<h2>秦岭地区季风变率下稳定的温带生物群支持了长期古人类占据</h2>
+<p><em>Long-term hominin occupation supported by stable temperate biomes under monsoon variability in the Qinling Mountains, central East Asia</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
+<li><strong>标签</strong>：古人类，秦岭，季风变率，温带生物群，栖息地</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Danfeng Zhang¹, Xianyan Wang¹, Jiaoyang Ruan²³⁴⁵, Shejiang Wang²⁶, Shuangwen Yi¹, Xuefeng Sun¹, Gaike Zhang, Huayu Lu¹</li>
+<li><strong>作者单位</strong>：¹Nanjing University；²Chinese Academy of Sciences；³Institute for Basic Science；⁴Institute of Geology and Geophysics；⁵IBS Center for Climate Physics；⁶Institute of Vertebrate Paleontology and Paleoanthropology</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>更新世期间欧亚大陆古人类的长期占据受环境稳定性和适应策略的影响。中国中部秦岭地区拥有记录最长的古人类活动序列之一，可追溯至约160万年前，但其生态驱动因素尚不清楚。本研究整合气候-生物群模拟、古气候代用指标以及625处旧石器遗址的数据，表明古人类最常与稳定、多样性相对较低的温带森林和草地镶嵌体相关联。中更新世转型期（约125万至60万年前）季风变率增强与开阔栖息地扩张相关，这与复杂地形中栖息地追踪增强的模式一致。约30万年前，类似阿舍利大型切割工具技术的出现与开阔景观的更广泛利用同步，这可能有助于在气候波动加剧的情况下维持长期占据。研究结果表明，稳定的温带生物群、景观复杂性和技术变革之间的相互作用可能促进了中国中部地区古人类的长期占据，凸显了生态镶嵌体和适应行为在更新世古人类生物地理学中的潜在作用。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2600145123">https://doi.org/10.1073/pnas.2600145123</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>过去五次冰期终止中南极气候与大气CO2相位关系的演变</title>
+    <link>https://doi.org/10.1038/s41467-026-79616-0</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79616-0</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Étienne Legrain</dc:creator>
+    <description>确定冰期终止期间南极气候与大气CO₂变化之间相位关系的演变，是理解全球尺度变暖转型过程中碳循环变化过程的关键。在此，我们使用多种统计方法量化了过去五次冰期终止中南极气候与大气CO₂相位的演变，以从气候信号中区分出方法偏差导致的结果。为此，我们的相位分析基于EPICA Dome C冰芯的新的和现有的高分辨率记录，即大气CO₂浓度和氮同位素组成（δ¹⁵N），后者被认为是冰期终止期间南极地表气候的气相代</description>
+    <category>paleoclimate</category>
+    <category>carbon cycle</category>
+    <category>ice core</category>
+    <category>CO2</category>
+    <category>Antarctica</category>
+    <category>glacial termination</category>
+    <content:encoded><![CDATA[<h2>过去五次冰期终止中南极气候与大气CO2相位关系的演变</h2>
+<p><em>Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations</em></p>
+<ul>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-21</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：未分类</li>
+<li><strong>标签</strong>：paleoclimate，carbon cycle，ice core，CO2，Antarctica，glacial termination</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Étienne Legrain¹²³⁴⁵⁶⁷, Émilie Capron¹²⁵⁶⁷, Marie Bouchet²⁸⁹¹⁰¹¹¹², Frédéric Parrenin¹²⁵⁶⁷, Nicolas Caillon¹²⁵⁶⁷, Antoine Grisart²⁸⁹¹⁰¹¹¹², Frédéric Prié²⁸⁹¹⁰¹¹¹², Jai Chowdhry Beeman, Amaëlle Landais²⁸⁹¹⁰¹¹¹²</li>
+<li><strong>作者单位</strong>：¹Institut polytechnique de Grenoble；²Centre National de la Recherche Scientifique；³Université libre de Bruxelles；⁴Vrije Universiteit Brussel；⁵Institut des Géosciences de l&#39;Environnement；⁶Institut de Recherche pour le Développement；⁷Université Grenoble Alpes；⁸Université de Versailles Saint-Quentin-en-Yvelines；⁹Commissariat à l&#39;Énergie Atomique et aux Énergies Alternatives；¹⁰Université Paris-Saclay；¹¹Laboratoire des Sciences du Climat et de l&#39;Environnement；¹²CEA Paris-Saclay</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>确定冰期终止期间南极气候与大气CO₂变化之间相位关系的演变，是理解全球尺度变暖转型过程中碳循环变化过程的关键。在此，我们使用多种统计方法量化了过去五次冰期终止中南极气候与大气CO₂相位的演变，以从气候信号中区分出方法偏差导致的结果。为此，我们的相位分析基于EPICA Dome C冰芯的新的和现有的高分辨率记录，即大气CO₂浓度和氮同位素组成（δ¹⁵N），后者被认为是冰期终止期间南极地表气候的气相代用指标。我们的分析表明，冰期终止开始时的相位关系取决于所采用的方法和具体的终止事件。相反，在冰期终止结束时，大气CO₂峰值浓度滞后于南极气候变化约500年，且与所用方法无关，这一数值与末次冰期千年尺度变率中观测到的值相似。这些结果表明，冰消期的最后阶段可能以相关的千年尺度机制为特征。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79616-0">https://doi.org/10.1038/s41467-026-79616-0</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>十年原位测量揭示的航空平流层SO2和气溶胶特征</title>
+    <link>https://doi.org/10.1073/pnas.2616895123</link>
+    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2616895123</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Andrew W. Rollins</dc:creator>
+    <description>使用跨越10年和广泛地理区域的飞机测量，我们绘制了民航二氧化硫（SO2）和气溶胶对上对流层和下平流层（UT/LS）影响的垂直和纬度范围。我们的分析表明，SO2是北半球下平流层航空排放的一个关键且持久的特征，导致平流层SO2增加约五倍。由于缺乏当前燃料硫数据，全球航空运营的硫排放鲜为人知，但我们的观测表明，当前机队造成的大气扰动包括北半球下平流层SO2的普遍且急剧增加，以及气溶胶数量和粒径分布的变化</description>
+    <category>aviation emissions</category>
+    <category>stratospheric SO2</category>
+    <category>aerosol</category>
+    <category>upper troposphere</category>
+    <category>lower stratosphere</category>
+    <content:encoded><![CDATA[<h2>十年原位测量揭示的航空平流层SO2和气溶胶特征</h2>
+<p><em>Aviation’s stratospheric SO 2 and aerosol signature revealed by a decade of in situ measurements</em></p>
+<ul>
+<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
 <li><strong>日期</strong>：2026-12-21</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：二氧化氮，健康影响，卫星遥感，机器学习，空气污染</li>
+<li><strong>标签</strong>：aviation emissions，stratospheric SO2，aerosol，upper troposphere，lower stratosphere</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jing Wei¹, Zhanqing Li², Zeyu Yang³, Chi Li⁴, Fan Cheng⁵, Jun Wang⁶, Kai Yang², Daniel Tong⁷, Susan Anenberg⁸, Gaige Hunter Kerr⁸, Folkert Boersma⁹¹⁰, Kai Qin¹¹, Song Liu¹², Lin Sun¹³, Jicheng Gong¹, Yuming Guo¹⁴, Tong Zhu¹</li>
-<li><strong>作者单位</strong>：¹MEEKL-AERM, College of Environmental Sciences and Engineering, Institute of Tibetan Plateau and Center for Environment and Health, Peking University, Beijing, China；²Department of Atmospheric and Oceanic Science, Earth System Science Interdisciplinary Center, University of Maryland, College Park, USA；³School of Environment, Tsinghua University, Beijing, China；⁴Department of Energy, Environmental and Chemical Engineering, Washington University in St. Louis, St. Louis, USA；⁵School of the Environment and Sustainable Engineering, Eastern Institute of Technology, Ningbo, China；⁶Department of Chemical and Biochemical Engineering, Iowa Technology Institute, Center for Global and Regional Environmental Research, University of Iowa, Iowa City, USA；⁷Department of Atmospheric, Oceanic and Earth Sciences and Center for Satellite and Earth System Research, George Mason University, Fairfax, USA；⁸Department of Environmental and Occupational Health, Milken Institute School of Public Health, George Washington University, Washington, USA；⁹Meteorology and Air Quality Department, Wageningen University, Wageningen, the Netherlands；¹⁰Royal Netherlands Meteorological Institute (KNMI), De Bilt, the Netherlands；¹¹School of Environment and Spatial Informatics, China University of Mining and Technology, Xuzhou, China；¹²Institute of Space Earth Science, Nanjing University, Suzhou, China；¹³College of Geodesy and Geomatics, Shandong University of Science and Technology, Qingdao, China；¹⁴Climate, Air Quality Research Unit, School of Public Health and Preventive Medicine, Monash University, Melbourne, Australia</li>
+<li><strong>作者</strong>：Andrew W. Rollins¹², Adam T. Ahern¹²³⁴, Charles A. Brock¹², Zachary C. J. Decker¹²³⁴⁵, Sebastian David Eastham⁶, Colin W. Gurganus¹²³⁴, Agnieszka Kupc⁷, Ming Lyu¹²³⁴, Gordon A. Novak⁸, Pamela S. Rickly⁹, Joshua P. Schwarz¹², Troy Thornberry¹², Eleanor M. Waxman¹²³⁴, Christina J. Williamson¹⁰¹¹</li>
+<li><strong>作者单位</strong>：¹National Oceanic and Atmospheric Administration；²NOAA Chemical Sciences Laboratory；³Cooperative Institute for Research in Environmental Sciences；⁴University of Colorado Boulder；⁵Environmental Defense Fund；⁶Imperial College London；⁷University of Vienna；⁸University of York；⁹Colorado Department of Public Health and Environment；¹⁰Finnish Meteorological Institute；¹¹University of Helsinki</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>急性暴露于二氧化氮会带来健康风险，然而由于地面观测有限，其全球模式仍未得到充分表征。在此，我们旨在通过利用卫星观测和机器学习，开发一个覆盖2018–2022年、全球每日无缝的1公里分辨率地表二氧化氮数据集，来表征全球急性二氧化氮暴露模式及其相关健康影响。我们发现，地表二氧化氮表现出强烈的日间变率和显著的污染热点，急性暴露存在明显的全球差异。全球仅有19%的有人居住土地每年至少一次超过世界卫生组织每日二氧化氮指南值25 μg m−3，但超过62%的全球人口居住在这些受影响地区，且几乎所有特大城市每年至少经历一次此类超标。我们估计，2019年全球急性二氧化氮暴露与每10万人口约7例过早死亡相关（95%置信区间：5–8）。我们还观察到，COVID-19封锁期间二氧化氮急剧下降，随后广泛反弹，表明其对人类活动的突然变化具有敏感性。这些发现揭示了急性二氧化氮暴露的广泛且未被充分认识的程度。根据一项利用卫星观测和机器学习开发的全球每日地表二氧化氮数据集，急性二氧化氮暴露及其相关健康风险在全球范围内广泛存在，对人口稠密地区和几乎所有特大城市造成不成比例的影响。</p>
+</details><p><strong>中文摘要</strong><br>使用跨越10年和广泛地理区域的飞机测量，我们绘制了民航二氧化硫（SO2）和气溶胶对上对流层和下平流层（UT/LS）影响的垂直和纬度范围。我们的分析表明，SO2是北半球下平流层航空排放的一个关键且持久的特征，导致平流层SO2增加约五倍。由于缺乏当前燃料硫数据，全球航空运营的硫排放鲜为人知，但我们的观测表明，当前机队造成的大气扰动包括北半球下平流层SO2的普遍且急剧增加，以及气溶胶数量和粒径分布的变化。喷气发动机排气中颗粒物的直接排放不太可能解释观测到的气溶胶浓度，而航空在平流层中稀释的痕量气体排放形成的新粒子可能有助于增加成核和积聚模态粒子的数量。这对理解当前状态下平流层气溶胶光学深度，以及在平流层气溶胶注入（SAI）气候干预情景下具有重要意义。使用飞机将SO2扩散到LS中经常被讨论为一种潜在的SAI方法，当前机队正在影响北半球LS，其方式可能相当于早期SAI情景。未来可以针对大气这一区域进行测量，以加深对控制SO2-SAI如何影响气候和平流层化学的化学和微物理过程的理解。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：doi:10.1038/s41561-026-02145-4</li>
-<li><strong>链接</strong>：<a href="https://www.nature.com/articles/s41561-026-02145-4">https://www.nature.com/articles/s41561-026-02145-4</a></li>
-</ul>
-<p><strong>主图</strong><br><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41561-026-02145-4/MediaObjects/41561_2026_2145_Fig1_HTML.png" alt=""></p>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>侵蚀信任：储能退化对电网韧性的系统性威胁</title>
-    <link>https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00449-2?rss=yes</link>
-    <guid isPermaLink="false">10.1016/j.xinn.2026.101702</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Sunhua Huang</dc:creator>
-    <description></description>
-    <category>储能退化</category>
-    <category>电网韧性</category>
-    <category>电池老化</category>
-    <category>电力系统</category>
-    <content:encoded><![CDATA[<h2>侵蚀信任：储能退化对电网韧性的系统性威胁</h2>
-<p><em>Eroding trust: The systemic threat of storage degradation to power grid resilience</em></p>
-<ul>
-<li><strong>期刊</strong>：The Innovation</li>
-<li><strong>日期</strong>：2026-12-21</li>
-<li><strong>类型</strong>：comment</li>
-<li><strong>建议关注</strong>：油气-电力组（储能与电池、电力系统与电网）</li>
-<li><strong>标签</strong>：储能退化，电网韧性，电池老化，电力系统</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Sunhua Huang, Zhao Yang Dong, Wentao Huang, Linyun Xiong, Fei Gao, Tianjin Wang, Xudong Li, Kaixuan Mei, Zhe Yang, Muhammad Waseem Khan</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：10.1016/j.xinn.2026.101702</li>
-<li><strong>链接</strong>：<a href="https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00449-2?rss=yes">https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00449-2?rss=yes</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2616895123">https://doi.org/10.1073/pnas.2616895123</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>人类对气候变化的适应加剧病原体溢出风险</title>
-    <link>https://doi.org/10.1038/s41467-026-80482-z</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80482-z</guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Scott L. Nuismer</dc:creator>
-    <description></description>
-    <category>climate adaptation</category>
-    <category>pathogen spillover</category>
-    <category>zoonotic risk</category>
-    <category>ecosystem health</category>
-    <content:encoded><![CDATA[<h2>人类对气候变化的适应加剧病原体溢出风险</h2>
-<p><em>Human adaptation to climate change drives increased pathogen spillover risk</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-21</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：climate adaptation，pathogen spillover，zoonotic risk，ecosystem health</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Scott L. Nuismer, Waiguru Muriuki, Evan A. Eskew, Erin Clancey, Christopher H. Remien, Dismas C.O. Oketch, Dalmas Ochieng Omia, Ruth Njoroge, Samoel Ashimosi Khamadi, Isaac Ngere, John Gachochi, M. Kariuki Njenga, Eric Mogaka Osoro</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80482-z">https://doi.org/10.1038/s41467-026-80482-z</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>荟萃分析揭示系统发育约束影响全球森林生态系统保守的C:N:P化学计量比</title>
-    <link>https://doi.org/10.1038/s41467-026-80707-1</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80707-1</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Peng Zhang</dc:creator>
-    <description>生态系统C:N:P化学计量比反映养分有效性并强烈影响生态系统功能。然而，全球森林生态系统中C:N:P化学计量比的变化及其潜在机制仍不清楚。我们对来自614个样地的397个树种的10030个观测值进行了全球荟萃分析，以检验森林生态系统中C:N:P化学计量比的模式、驱动因素和缩放关系。尽管气候、土壤养分状况和群落属性显著影响生态系统C:N:P化学计量比，但进化历史的解释力最大，占植物组织和生态系统组分</description>
-    <category>forest ecosystem</category>
-    <category>C:N:P stoichiometry</category>
-    <category>phylogenetic constraint</category>
-    <category>meta-analysis</category>
-    <content:encoded><![CDATA[<h2>荟萃分析揭示系统发育约束影响全球森林生态系统保守的C:N:P化学计量比</h2>
-<p><em>Meta-analysis reveals that phylogenetic constraints influence the conservative C:N:P stoichiometry of global forest ecosystems</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-20</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：forest ecosystem，C:N:P stoichiometry，phylogenetic constraint，meta-analysis</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Peng Zhang¹²³⁴⁵, Yibo Wu⁵, Zhili Liu⁵, Jordi Sardans¹²³⁴, Guangze Jin⁵, Josep Peñuelas¹²³⁴</li>
-<li><strong>作者单位</strong>：¹Universitat Autònoma de Barcelona；²Consejo Superior de Investigaciones Científicas；³Centre for Research on Ecology and Forestry Applications；⁴Global Ecology Unit CREAF-CSIC-UAB；⁵Northeast Forestry University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>生态系统C:N:P化学计量比反映养分有效性并强烈影响生态系统功能。然而，全球森林生态系统中C:N:P化学计量比的变化及其潜在机制仍不清楚。我们对来自614个样地的397个树种的10030个观测值进行了全球荟萃分析，以检验森林生态系统中C:N:P化学计量比的模式、驱动因素和缩放关系。尽管气候、土壤养分状况和群落属性显著影响生态系统C:N:P化学计量比，但进化历史的解释力最大，占植物组织和生态系统组分C:N:P化学计量比变异的58.9%。此外，大多数植物组织中C-N-P缩放关系的异速生长指数约为1，但生态系统组分的异速生长指数主要&lt;1，即使在不同树种功能群中也是如此，表明C、N、P之间的缩放关系普遍具有保守性。这些结果强调了进化历史在驱动C:N:P化学计量比差异中的关键作用，表明长期物种适应与环境因素一起对决定化学计量模式至关重要。这些发现应纳入生物地球化学循环模型，以增强对未来气候变化对陆地生态系统碳封存和养分动态影响的预测。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80707-1">https://doi.org/10.1038/s41467-026-80707-1</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>评估能源系统分配正义与公平性的框架</title>
-    <link>https://doi.org/10.1038/s41467-026-80113-7</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80113-7</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Benoit Couraud</dc:creator>
-    <description>确保能源转型的成本和收益在社会中公平分配是能源系统设计的关键挑战。本文介绍了一个评估能源系统分配正义的框架，将方法论结构与定量指标相结合。该框架应用于多种能源系统和市场解决方案，包括动态零售电价、本地能源市场、住宅灵活性方案、批发电力市场以及支持清洁能源的国际资金流。对于每种情况，框架评估结果如何与公平原则（包括平等、公平、基于贡献的公平和功利主义公平）保持一致。结果表明，国家定价、零售固定电价以</description>
-    <category>energy justice</category>
-    <category>distributional justice</category>
-    <category>energy market design</category>
-    <category>fairness</category>
-    <category>energy transition</category>
-    <content:encoded><![CDATA[<h2>评估能源系统分配正义与公平性的框架</h2>
-<p><em>A framework for assessing distributive justice and fairness in energy systems</em></p>
-<ul>
-<li><strong>期刊</strong>：Nature Communications</li>
-<li><strong>日期</strong>：2026-12-20</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：经济学组（能源经济与市场、气候政策评估）</li>
-<li><strong>标签</strong>：energy justice，distributional justice，energy market design，fairness，energy transition</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Benoit Couraud¹, Valentin Robu²³, Erwin Franquet⁴, Merlinda Andoni¹, Ümit Cali⁵⁶, Zoya Pourmirza⁷, Ahmad Taha¹, Si Chen¹, Jamie Rowland Douglas Blanche¹, Meiliu Wu¹, Wenshuo Tang¹, Shilong Yan¹, Satria Putra Kanugrahan¹, Yann Rozier⁴, Clara Crivellaro⁸, Mela Bettega⁸, Mehmet Bozdal⁹, Sonam Norbu¹¹⁰, Jennifer Challinor¹¹⁰, Bridgette A. Wessels¹, David Flynn¹</li>
-<li><strong>作者单位</strong>：¹University of Glasgow；²Centrum Wiskunde &amp; Informatica；³Eindhoven University of Technology；⁴Université Côte d&#39;Azur；⁵American University of Sharjah；⁶University of York；⁷Keele University；⁸Newcastle University；⁹University of Birmingham；¹⁰The Crichton Trust</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>确保能源转型的成本和收益在社会中公平分配是能源系统设计的关键挑战。本文介绍了一个评估能源系统分配正义的框架，将方法论结构与定量指标相结合。该框架应用于多种能源系统和市场解决方案，包括动态零售电价、本地能源市场、住宅灵活性方案、批发电力市场以及支持清洁能源的国际资金流。对于每种情况，框架评估结果如何与公平原则（包括平等、公平、基于贡献的公平和功利主义公平）保持一致。结果表明，国家定价、零售固定电价以及批发、零售和本地能源市场中的注水分配机制分别促进了平等主义结果。相比之下，在可再生能源发电与较高贫困水平重合的地区，通过灵活性方案可以改善公平性。最后，我们讨论了网络-物理-社会能源系统中的解决方案如何支持分配性能源正义结果。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80113-7">https://doi.org/10.1038/s41467-026-80113-7</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>阴谋信念的阻力：社会与制度背景在地方反对风电场中的调节作用</title>
-    <link>https://doi.org/10.1016/j.gloenvcha.2026.103282</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.gloenvcha.2026.103282</guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Kevin Winter</dc:creator>
-    <description>尽管风能对实现净零排放有重要贡献，但它经常面临强烈的本地反对。在先前工作基础上，我们研究了阴谋心态（即相信阴谋论的一般倾向）是否与公民对实际规划中的本地风电场的反应相关。此外，我们考察了社会与制度背景在调节阴谋心态与反对倾向之间关系中的作用。一项在德国中型城市进行的预注册实地研究（N=1018）显示，阴谋心态强烈预测了对风电场的普遍拒绝、对相反说法的认同以及反对性集体行动意图——在控制了政治倾向或</description>
-    <category>wind energy</category>
-    <category>public acceptance</category>
-    <category>conspiracy mentality</category>
-    <category>NIMBY</category>
-    <category>social context</category>
-    <content:encoded><![CDATA[<h2>阴谋信念的阻力：社会与制度背景在地方反对风电场中的调节作用</h2>
-<p><em>Headwinds for conspiracy beliefs: The moderating roles of social and institutional context in local opposition to wind farms</em></p>
-<ul>
-<li><strong>期刊</strong>：Global Environmental Change</li>
-<li><strong>日期</strong>：2026-12-20</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：油气-电力组（风能）</li>
-<li><strong>标签</strong>：wind energy，public acceptance，conspiracy mentality，NIMBY，social context</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Kevin Winter¹, Leonie Ströbele¹, Laura Henn¹</li>
-<li><strong>作者单位</strong>：¹University of Hohenheim</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>尽管风能对实现净零排放有重要贡献，但它经常面临强烈的本地反对。在先前工作基础上，我们研究了阴谋心态（即相信阴谋论的一般倾向）是否与公民对实际规划中的本地风电场的反应相关。此外，我们考察了社会与制度背景在调节阴谋心态与反对倾向之间关系中的作用。一项在德国中型城市进行的预注册实地研究（N=1018）显示，阴谋心态强烈预测了对风电场的普遍拒绝、对相反说法的认同以及反对性集体行动意图——在控制了政治倾向或教育等其他意识形态和人口统计学变量之后仍然如此。与我们的假设一致，在那些认为重要他人赞同风电场且认为决策过程公平的参与者中，阴谋心态与所有三个结果之间的相关性要低得多。这些发现表明，建立有利的社会和制度条件可能防止阴谋信念转化为对风能项目的本地反对。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.gloenvcha.2026.103282">https://doi.org/10.1016/j.gloenvcha.2026.103282</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>深海沉积物中海洋溶解黑碳的水热动员</title>
-    <link>https://doi.org/10.1038/s41467-026-80858-1</link>
-    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80858-1</guid>
+    <title>机场排放与肺部炎症：机场和城市来源颗粒物对人肺泡上皮的对比效应</title>
+    <link>https://doi.org/10.1021/acs.est.6c11117</link>
+    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c11117</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Melina Knoke</dc:creator>
-    <description>海洋含有约15 Pg C的难降解溶解黑碳（DBC），主要归因于陆地燃烧。然而，海洋和河流DBC的稳定碳同位素特征对比表明存在额外来源。水热系统可能对这一碳库有所贡献，但DBC的形成和动员仍知之甚少。本文表明，富含有机质的瓜伊马斯盆地沉积物的水热蚀变与具有海洋同位素特征（平均δ¹³C约-23.6‰）的热成因DBC及其向孔隙水的动员有关。海底以下330米处的浓度和分子剖面表明沉积后转化和流体介导的DB</description>
-    <category>dissolved black carbon</category>
-    <category>hydrothermal</category>
-    <category>marine carbon cycle</category>
-    <category>sediment</category>
-    <category>Guaymas Basin</category>
-    <content:encoded><![CDATA[<h2>深海沉积物中海洋溶解黑碳的水热动员</h2>
-<p><em>Hydrothermal mobilization of marine dissolved black carbon from deep subsurface sediments</em></p>
+    <dc:creator>Georgia May Gamble</dc:creator>
+    <description>机场排放的颗粒物（PM）导致下风向环境颗粒物数量（PN）浓度升高，但其健康影响仍不清楚。为研究这一问题，我们在伦敦盖特威克机场（LGW）东北1.5公里处测量了环境PN浓度，并采集了4小时的环境PM样本，用于人呼吸道上皮细胞系（TT-1）的离体体外细胞暴露研究。PN浓度以超细颗粒物（UFPs）为主，其几何平均直径低于100 nm（占PN总浓度的96.9%）。当风从LGW方向吹来（机场PM，风向180</description>
+    <category>airport emissions</category>
+    <category>particulate matter</category>
+    <category>ultrafine particles</category>
+    <category>health effects</category>
+    <category>lung inflammation</category>
+    <content:encoded><![CDATA[<h2>机场排放与肺部炎症：机场和城市来源颗粒物对人肺泡上皮的对比效应</h2>
+<p><em>Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium</em></p>
 <ul>
-<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
 <li><strong>日期</strong>：2026-12-19</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：dissolved black carbon，hydrothermal，marine carbon cycle，sediment，Guaymas Basin</li>
+<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
+<li><strong>标签</strong>：airport emissions，particulate matter，ultrafine particles，health effects，lung inflammation</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Melina Knoke¹², Thorsten Dittmar¹²³⁴, Jutta Niggemann¹²⁴, Sasha J. Wagner⁵, Oliver Förster¹², Ahlyia J. Leclerc⁵, Andreas Teske⁶, Michael Seidel¹²⁴</li>
-<li><strong>作者单位</strong>：¹Carl von Ossietzky Universität Oldenburg；²Institute for Chemistry and Biology of the Marine Environment；³Helmholtz Institute for Functional Marine Biodiversity；⁴Max Planck Institute for Marine Microbiology；⁵Rensselaer Polytechnic Institute；⁶University of North Carolina at Chapel Hill</li>
+<li><strong>作者</strong>：Georgia May Gamble¹, Roger Teoh¹, Teresa D. Tetley¹, Marc E. J. Stettler¹</li>
+<li><strong>作者单位</strong>：¹Imperial College London</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>海洋含有约15 Pg C的难降解溶解黑碳（DBC），主要归因于陆地燃烧。然而，海洋和河流DBC的稳定碳同位素特征对比表明存在额外来源。水热系统可能对这一碳库有所贡献，但DBC的形成和动员仍知之甚少。本文表明，富含有机质的瓜伊马斯盆地沉积物的水热蚀变与具有海洋同位素特征（平均δ¹³C约-23.6‰）的热成因DBC及其向孔隙水的动员有关。海底以下330米处的浓度和分子剖面表明沉积后转化和流体介导的DBC输出，而活跃喷口区上方的底水浓度（&gt;1.4 µM）高于太平洋值。用陆地和海洋DOM进行的加热实验揭示了缩合芳香族化合物的温度依赖性变化，与环境模式一致。我们的发现为海洋热成因途径对海洋DBC库的贡献提供了直接证据，建立了岩石成因、水热循环和DBC输出之间的机制联系。通量估算支持水热系统与其他海洋和陆地来源一起对深海DBC做出贡献的合理性。</p>
+</details><p><strong>中文摘要</strong><br>机场排放的颗粒物（PM）导致下风向环境颗粒物数量（PN）浓度升高，但其健康影响仍不清楚。为研究这一问题，我们在伦敦盖特威克机场（LGW）东北1.5公里处测量了环境PN浓度，并采集了4小时的环境PM样本，用于人呼吸道上皮细胞系（TT-1）的离体体外细胞暴露研究。PN浓度以超细颗粒物（UFPs）为主，其几何平均直径低于100 nm（占PN总浓度的96.9%）。当风从LGW方向吹来（机场PM，风向180-240°）时，PN浓度为7.95 ± 6.43 × 10^4 cm^-3，比来自其他方向（记为城市PM）时高4.0倍。暴露于机场PM 24小时的TT-1细胞中，IL-6介质释放显著增加（与未处理对照相比增加57%；p &lt; 0.001，95% CI: 3.22-8.94）。相反，暴露于城市PM的TT-1细胞出现显著的线粒体呼吸增加（与未处理对照相比增加8%；p &lt; 0.05，95% CI: 0.01-0.15）和IL-8介质释放增加（与未处理对照相比增加2倍；p &lt; 0.01，95% CI: 2.08-6.57）。这些数据支持PM来源与细胞结果特征之间存在关联的可能性。我们发现航班活动、风向和PN浓度之间呈正相关（r = 0.55）。尽管未超过WHO和英国政府年度空气质量监管目标中的PM和PN浓度，但我们的数据表明，在这些年度监管目标以下已出现炎症，机场附近PM和PN的呼吸系统影响可能被忽视，其对呼吸系统健康的影响机制和规模需要进一步研究。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80858-1">https://doi.org/10.1038/s41467-026-80858-1</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c11117">https://doi.org/10.1021/acs.est.6c11117</a></li>
 </ul>
 ]]></content:encoded>
   </item>
