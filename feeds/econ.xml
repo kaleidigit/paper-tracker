@@ -8,37 +8,101 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/econ.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>金融孪生：将长期合约设计适配新型电力系统</title>
-    <link>https://doi.org/10.1177/01956574261506122</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261506122</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Louis Soumoy</dc:creator>
-    <description>能源转型需要投资于低碳发电和储能，但风险规避的私人投资者在不完整的电力市场中面临日益增长且难以对冲的风险。混合市场设计增加了容量报酬机制、差价合约（CfDs）和其他工具以改善风险分担，但其在可再生能源和储能占比高的系统中的效率仍未得到充分量化。本文通过引入金融孪生（Financial Twins）来填补这一空白：金融孪生是将金融差价合约推广到所有资产（包括储能和需求）的金融合约，并复制每项资产的利</description>
-    <category>电力市场设计</category>
-    <category>长期合约</category>
-    <category>可再生能源</category>
-    <category>储能</category>
-    <category>差价合约</category>
-    <category>风险分担</category>
-    <category>金融孪生</category>
-    <content:encoded><![CDATA[<h2>金融孪生：将长期合约设计适配新型电力系统</h2>
-<p><em>Financial Twins: Adapting Long-Term Contract Designs to New Electricity Systems</em></p>
+    <title>时间不是金钱：关于现金与劳动社区贡献要求的实验</title>
+    <link>https://doi.org/10.1257/app.20240041</link>
+    <guid isPermaLink="false">https://doi.org/10.1257/app.20240041</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Serena Cocciolo</dc:creator>
+    <description>社区贡献要求是发展中国家提供地方公共品项目中普遍存在但研究不足的特征。在孟加拉国农村进行的一项随机实验表明，与免除贡献相比，现金贡献要求显著降低了安全饮用水基础设施项目的接受度和影响。劳动贡献要求则没有这种效果，尽管按市场工资定价时其价值相似，这是因为大多数家庭对其时间的估值低于市场工资，且劳动贡献在协调上似乎成本更低。在考虑协调和监控成本后，两种贡献要求均未提高成本效益，这削弱了其实施的核心理由</description>
+    <category>社区贡献</category>
+    <category>公共品</category>
+    <category>随机实验</category>
+    <category>孟加拉国</category>
+    <category>饮用水</category>
+    <content:encoded><![CDATA[<h2>时间不是金钱：关于现金与劳动社区贡献要求的实验</h2>
+<p><em>Time Is Not Money: An Experiment with Community Contribution Requirements in Cash and Labor</em></p>
 <ul>
-<li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-12-22</li>
+<li><strong>期刊</strong>：American Economic Journal: Applied Economics</li>
+<li><strong>日期</strong>：2026-12-23</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：电力市场设计，长期合约，可再生能源，储能，差价合约，风险分担，金融孪生</li>
+<li><strong>建议关注</strong>：环境经济与政策</li>
+<li><strong>标签</strong>：社区贡献，公共品，随机实验，孟加拉国，饮用水</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Louis Soumoy¹²³⁴, Ibrahim Abada⁵, Andreas Ehrenmann⁶, Olivier Massol¹²⁴</li>
-<li><strong>作者单位</strong>：¹Université Paris-Saclay；²CentraleSupélec；³Engie (France)；⁴Université Paris Dauphine-PSL；⁵Grenoble Ecole de Management；⁶Engie (Belgium)</li>
+<li><strong>作者</strong>：Serena Cocciolo¹, Selene Ghisolfi²³, Md. Ahasan Habib⁴, Anna Tompsett⁵⁶</li>
+<li><strong>作者单位</strong>：¹World Bank；²Università Cattolica del Sacro Cuore；³Bocconi University；⁴KTH Royal Institute of Technology；⁵Royal Swedish Academy of Sciences；⁶Stockholm University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>能源转型需要投资于低碳发电和储能，但风险规避的私人投资者在不完整的电力市场中面临日益增长且难以对冲的风险。混合市场设计增加了容量报酬机制、差价合约（CfDs）和其他工具以改善风险分担，但其在可再生能源和储能占比高的系统中的效率仍未得到充分量化。本文通过引入金融孪生（Financial Twins）来填补这一空白：金融孪生是将金融差价合约推广到所有资产（包括储能和需求）的金融合约，并复制每项资产的利润流。我们证明，在一个包含不确定条件下的投资与签约以及随后现货交易的两阶段随机均衡模型中，每种技术对应一个金融孪生的混合电力市场设计是一阶最优的。在西班牙市场的应用中，我们使用Shapley值对工具进行排序，发现发电和需求的金融孪生比储能的金融孪生创造更多价值，表明这些技术应获得政策优先。JEL分类：C72，非合作博弈；C73，随机与动态博弈；演化博弈；重复博弈；D81，风险与不确定性下的决策标准；Q41，能源：供需与价格。</p>
+</details><p><strong>中文摘要</strong><br>社区贡献要求是发展中国家提供地方公共品项目中普遍存在但研究不足的特征。在孟加拉国农村进行的一项随机实验表明，与免除贡献相比，现金贡献要求显著降低了安全饮用水基础设施项目的接受度和影响。劳动贡献要求则没有这种效果，尽管按市场工资定价时其价值相似，这是因为大多数家庭对其时间的估值低于市场工资，且劳动贡献在协调上似乎成本更低。在考虑协调和监控成本后，两种贡献要求均未提高成本效益，这削弱了其实施的核心理由。（JEL H41, H76, L31, L95, O12, O18）</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261506122">https://doi.org/10.1177/01956574261506122</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1257/app.20240041">https://doi.org/10.1257/app.20240041</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>对富人征税作为减缓策略？瑞典气候、社会与宏观经济效应的建模</title>
+    <link>https://doi.org/10.1016/j.ecolecon.2026.109367</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109367</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jens Ergon</dc:creator>
+    <description>“对富人征税”日益被视为资助气候行动、满足其他紧迫需求或打破当前不平等加剧趋势的一种方式。对财富和资本收入征税可能筹集大量资金，足以填补气候融资的紧迫缺口。然而，关于征收此类税种的实际影响，我们知之甚少。其影响很可能关键取决于收入如何被使用。本文向填补这些知识空白迈出了一步。我们将宏观计量经济模型（E3ME）与汇总微观数据相结合，模拟瑞典提高资本收入税并将收入用于减缓、再分配或公共福利时的气候、分</description>
+    <category>财富税</category>
+    <category>气候融资</category>
+    <category>再分配</category>
+    <category>宏观经济模型</category>
+    <category>瑞典</category>
+    <content:encoded><![CDATA[<h2>对富人征税作为减缓策略？瑞典气候、社会与宏观经济效应的建模</h2>
+<p><em>Tax the rich as a mitigation strategy? Modelling of climate, social, and macroeconomic effects for Sweden</em></p>
+<ul>
+<li><strong>期刊</strong>：Ecological Economics</li>
+<li><strong>日期</strong>：2026-12-23</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：气候经济</li>
+<li><strong>标签</strong>：财富税，气候融资，再分配，宏观经济模型，瑞典</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jens Ergon¹², Markus Åkerlund Larsson², Göran Finnveden², An Vu³</li>
+<li><strong>作者单位</strong>：¹Uppsala University；²KTH Royal Institute of Technology；³Cambridge Econometrics (United Kingdom)</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>“对富人征税”日益被视为资助气候行动、满足其他紧迫需求或打破当前不平等加剧趋势的一种方式。对财富和资本收入征税可能筹集大量资金，足以填补气候融资的紧迫缺口。然而，关于征收此类税种的实际影响，我们知之甚少。其影响很可能关键取决于收入如何被使用。本文向填补这些知识空白迈出了一步。我们将宏观计量经济模型（E3ME）与汇总微观数据相结合，模拟瑞典提高资本收入税并将收入用于减缓、再分配或公共福利时的气候、分配和宏观经济效应。选择瑞典是因为数据可得性，同时也作为说明性案例。瑞典的不平等现象显著加剧。此外，瑞典经历了气候政策的反弹和倒退，这与激进右翼支持率上升以及可能加剧的不平等有关。我们的结果表明，提高资本收入税的效果因收入用途不同而差异显著。将收入用于减缓可大幅减少排放。用于再分配可显著降低收入不平等，但也会使排放略有增加。用于公共福利可提升GDP和就业。排放略有增长，但远低于GDP的增长。值得注意的是，将三种支出方式结合起来，可以在降低收入不平等和排放的同时，提升GDP和就业。在测试避税和逃税的影响时，这些效果有所减弱，但仍然显著。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109367">https://doi.org/10.1016/j.ecolecon.2026.109367</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>电气化的发展效应：来自巴西水电站地形布局的证据：评论</title>
+    <link>https://doi.org/10.1257/app.20230048</link>
+    <guid isPermaLink="false">https://doi.org/10.1257/app.20230048</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jörg Peters</dc:creator>
+    <description>Lipscomb、Mobarak和Barham（2013）记录了巴西电气化由于劳动生产率广泛提高而产生的巨大正效应。他们通过模拟一个仅由地理因素驱动的假设性电网推广来对电气化进行工具变量估计。他们的估计对模拟的重复运行不稳健，在大多数情况下会导致弱工具变量。此外，即使使用原作者发表的勘误中提出的规范，消除编码错误也会使主要结果和大多数最初识别的机制在大多数重复运行中变得统计上不显著。</description>
+    <category>电气化</category>
+    <category>水电站</category>
+    <category>工具变量</category>
+    <category>巴西</category>
+    <category>发展效应</category>
+    <content:encoded><![CDATA[<h2>电气化的发展效应：来自巴西水电站地形布局的证据：评论</h2>
+<p><em>Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment</em></p>
+<ul>
+<li><strong>期刊</strong>：American Economic Journal: Applied Economics</li>
+<li><strong>日期</strong>：2026-12-23</li>
+<li><strong>类型</strong>：article</li>
+<li><strong>建议关注</strong>：能源经济</li>
+<li><strong>标签</strong>：电气化，水电站，工具变量，巴西，发展效应</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Jörg Peters¹², Gunther Bensch¹, Colin Vance¹³</li>
+<li><strong>作者单位</strong>：¹RWI – Leibniz Institute for Economic Research；²University of Passau；³Constructor University</li>
+</ul>
+</details><p><strong>中文摘要</strong><br>Lipscomb、Mobarak和Barham（2013）记录了巴西电气化由于劳动生产率广泛提高而产生的巨大正效应。他们通过模拟一个仅由地理因素驱动的假设性电网推广来对电气化进行工具变量估计。他们的估计对模拟的重复运行不稳健，在大多数情况下会导致弱工具变量。此外，即使使用原作者发表的勘误中提出的规范，消除编码错误也会使主要结果和大多数最初识别的机制在大多数重复运行中变得统计上不显著。</p>
+<p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1257/app.20230048">https://doi.org/10.1257/app.20230048</a></li>
 </ul>
 ]]></content:encoded>
   </item>
