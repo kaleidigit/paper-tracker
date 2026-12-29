@@ -8,551 +8,130 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/combined.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>从冰雹预测到冰雹智能：面向气候韧性未来的AI</title>
-    <link>https://doi.org/10.59717/j.xinn-geo.2026.100273</link>
-    <guid isPermaLink="false">https://doi.org/10.59717/j.xinn-geo.2026.100273</guid>
+    <title>超越弯曲：面向应用的柔性光伏耐久性目标</title>
+    <link>https://doi.org/10.1039/d6ee05362a</link>
+    <guid isPermaLink="false">https://doi.org/10.1039/d6ee05362a</guid>
     <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-    <dc:creator>Linzheng Wang</dc:creator>
-    <description></description>
-    <category>hail prediction</category>
-    <category>AI</category>
-    <category>climate resilience</category>
-    <content:encoded><![CDATA[<h2>从冰雹预测到冰雹智能：面向气候韧性未来的AI</h2>
-<p><em>From hail projections to hail intelligence: AI for a climate-resilient future</em></p>
+    <dc:creator>Reece Henry</dc:creator>
+    <description>提出了机械性能目标和一套测试方法，用于基准测试柔性光伏的可靠性，并指导其开发以满足实际应用的需求。</description>
+    <category>柔性光伏</category>
+    <category>耐久性</category>
+    <category>可靠性测试</category>
+    <category>机械性能</category>
+    <content:encoded><![CDATA[<h2>超越弯曲：面向应用的柔性光伏耐久性目标</h2>
+<p><em>Beyond bending: application-driven durability targets for flexible photovoltaics</em></p>
 <ul>
-<li><strong>期刊</strong>：The Innovation Geoscience</li>
+<li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
 <li><strong>日期</strong>：2027-01-01</li>
-<li><strong>类型</strong>：comment</li>
+<li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：未分类</li>
-<li><strong>标签</strong>：hail prediction，AI，climate resilience</li>
+<li><strong>标签</strong>：柔性光伏，耐久性，可靠性测试，机械性能</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Linzheng Wang¹, Xianyang Jiang², Dongfang Liang³, Xingsen Guo³⁴⁵</li>
-<li><strong>作者单位</strong>：¹Shanghai Jiao Tong University；²Peking University；³University of Cambridge；⁴University College London；⁵Ocean University of China</li>
+<li><strong>作者</strong>：Reece Henry¹, Abdullah Al Shafe¹, Brendan T. O’Connor¹</li>
+<li><strong>作者单位</strong>：¹North Carolina State University</li>
 </ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.59717/j.xinn-geo.2026.100273">https://doi.org/10.59717/j.xinn-geo.2026.100273</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>气候变化下北方针叶林碳氮共同限制的影响</title>
-    <link>https://doi.org/10.1111/gcb.71262</link>
-    <guid isPermaLink="false">https://doi.org/10.1111/gcb.71262</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Annikki Mäkelä</dc:creator>
-    <description>氮（N）是北方森林森林生长的关键限制性养分，但树木的氮营养与光合作用衍生的碳（C）营养密不可分。至关重要的是，在未来的气候中，氮和碳通量预计都会发生变化，而相对可用性存在很大的不确定性。受已发表的理论模型和数据的启发，我们提出了一个“扩展功能平衡”原则来约束碳平衡模型中的碳和氮分配。我们在一个已经校准到大量森林测量和碳通量数据的过程模型中实现了扩展功能平衡。这使我们能够（1）估计当前氮吸收对环境驱</description>
-    <category>boreal forest</category>
-    <category>carbon-nitrogen limitation</category>
-    <category>climate change</category>
-    <category>forest growth</category>
-    <content:encoded><![CDATA[<h2>气候变化下北方针叶林碳氮共同限制的影响</h2>
-<p><em>Implications of C and N Co‐Limitation in Boreal Conifer Forests Under Climate Change</em></p>
-<ul>
-<li><strong>期刊</strong>：Global Change Biology</li>
-<li><strong>日期</strong>：2026-12-25</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：boreal forest，carbon-nitrogen limitation，climate change，forest growth</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Annikki Mäkelä¹, Francesco Minunno¹, Ritika Srinet¹, Virpi Junttila², Torgny Näsholm³, Mikko Peltoniemi⁴</li>
-<li><strong>作者单位</strong>：¹University of Helsinki；²Finnish Environment Institute；³Swedish University of Agricultural Sciences；⁴Natural Resources Institute Finland</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>氮（N）是北方森林森林生长的关键限制性养分，但树木的氮营养与光合作用衍生的碳（C）营养密不可分。至关重要的是，在未来的气候中，氮和碳通量预计都会发生变化，而相对可用性存在很大的不确定性。受已发表的理论模型和数据的启发，我们提出了一个“扩展功能平衡”原则来约束碳平衡模型中的碳和氮分配。我们在一个已经校准到大量森林测量和碳通量数据的过程模型中实现了扩展功能平衡。这使我们能够（1）估计当前氮吸收对环境驱动因素的依赖性，以及（2）考虑扩展功能平衡对气候变化下相对碳氮可用性情景的影响。使用这种方法，我们探讨了三种可能的氮可用性情景对芬兰针叶林林分森林生长的影响。还探讨了情景与碳施肥效应和气候模型预测不确定性的相互作用。至关重要的是，所选择的氮可用性情景对碳通量和碳储量有很大影响。默认情景与刺激土壤过程导致氮可用性逐渐增加相一致，与无氮限制相比，导致生长适度减少，而有限情景与渐进性氮限制相一致，在低肥力但非高肥力地点导致生长减少。在我们假设无限氮可用性的比例情景下，森林变得碳限制。生产力下调的程度在气候模型和二氧化碳响应模型之间差异很大，但在所有情况下，较高的温度增加导致净生长和碳储量降低，因为组织周转率增加。</p>
+</details><p><strong>中文摘要</strong><br>提出了机械性能目标和一套测试方法，用于基准测试柔性光伏的可靠性，并指导其开发以满足实际应用的需求。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1111/gcb.71262">https://doi.org/10.1111/gcb.71262</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee05362a">https://doi.org/10.1039/d6ee05362a</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>变暖诱导的性别偏差是快速恢复的基础，但可能导致海龟的人口失衡</title>
-    <link>https://doi.org/10.1111/gcb.71264</link>
-    <guid isPermaLink="false">https://doi.org/10.1111/gcb.71264</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Fitra Arya Dwi Nugraha</dc:creator>
-    <description>全球变暖通过增加极端后代性别比例偏差的风险，威胁着具有温度决定性别（TSD）的物种。在海龟中，较温暖的孵化条件会产生更多的雌性。这种偏差可以暂时促进种群增长，但如果雄性稀缺加剧，则可能产生人口失衡。在这里，我们结合了16年的野外监测、基于无人机的性别比例调查、卫星中继遥测和生态生理建模，全面测试了气温升高是否能支撑佛得角（世界上最大的种群之一）红海龟（Caretta caretta）筑巢数量的快速</description>
-    <category>sea turtle</category>
-    <category>temperature-dependent sex determination</category>
-    <category>climate warming</category>
-    <category>population dynamics</category>
-    <content:encoded><![CDATA[<h2>变暖诱导的性别偏差是快速恢复的基础，但可能导致海龟的人口失衡</h2>
-<p><em>Warming‐Induced Sex Bias Underlies Rapid Recovery but May Generate Demographic Imbalance in Sea Turtles</em></p>
+    <title>太阳能何去何从？硅与钙钛矿之争</title>
+    <link>https://doi.org/10.1039/d6ee07768d</link>
+    <guid isPermaLink="false">https://doi.org/10.1039/d6ee07768d</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <dc:creator>Martin Andrew Green</dc:creator>
+    <description>硅太阳能电池正在迅速改变全球发电方式，铅卤化物钙钛矿电池作为进一步降低成本的一种选择而出现。本文讨论了相关问题以及未来太阳能技术的其他选择。</description>
+    <category>硅太阳能电池</category>
+    <category>钙钛矿电池</category>
+    <category>光伏技术</category>
+    <category>成本</category>
+    <content:encoded><![CDATA[<h2>太阳能何去何从？硅与钙钛矿之争</h2>
+<p><em>Where is solar heading? silicon versus perovskite</em></p>
 <ul>
-<li><strong>期刊</strong>：Global Change Biology</li>
-<li><strong>日期</strong>：2026-12-25</li>
+<li><strong>期刊</strong>：Energy &amp; Environmental Science</li>
+<li><strong>日期</strong>：2027-01-01</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：sea turtle，temperature-dependent sex determination，climate warming，population dynamics</li>
+<li><strong>建议关注</strong>：未分类</li>
+<li><strong>标签</strong>：硅太阳能电池，钙钛矿电池，光伏技术，成本</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Fitra Arya Dwi Nugraha¹, Rebekka Allgayer², James D. Gilbert¹, Laura Sivess¹, Kirsten Fairweather, Artur Lopes, Sandra M Correia, Berta Renom, Albert Taxonera, Stephen J. Rossiter¹, Justin M. J. Travis³⁴, Christophe Eizaguirre¹</li>
-<li><strong>作者单位</strong>：¹Queen Mary University of London；²Royal Society for the Protection of Birds；³Universitas Gadjah Mada；⁴Durham University</li>
+<li><strong>作者</strong>：Martin Andrew Green¹², Yajie Jiang¹²</li>
+<li><strong>作者单位</strong>：¹UNSW Sydney；²Australian Centre for Advanced Photovoltaics</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>全球变暖通过增加极端后代性别比例偏差的风险，威胁着具有温度决定性别（TSD）的物种。在海龟中，较温暖的孵化条件会产生更多的雌性。这种偏差可以暂时促进种群增长，但如果雄性稀缺加剧，则可能产生人口失衡。在这里，我们结合了16年的野外监测、基于无人机的性别比例调查、卫星中继遥测和生态生理建模，全面测试了气温升高是否能支撑佛得角（世界上最大的种群之一）红海龟（Caretta caretta）筑巢数量的快速增加。然后，我们测试了在佛得角发现的温度-人口统计关系是否在全球其他28个红海龟种群中成立。在佛得角，滞后一代的历史气温是当前巢数的最强预测因子，这与过去变暖增加雌性进入繁殖种群一致。繁殖地或觅食地的其他环境特征与巢数无关。独立地，无人机调查显示，在两个连续繁殖季节中，雌性与雄性的繁殖性别比例约为9:1，而模拟在历史变暖下重现了增加的筑巢轨迹。在全球红海龟种群中，温度-人口统计关系广泛存在且依赖于环境，随纬度和热状况而变化。总的来说，这些综合证据揭示了TSD物种中气候驱动恢复的一个潜在悖论：变暖可以增加雌性补充和表观种群增长，而持续的方向性变暖可能通过雄性稀缺逐渐增加人口失衡的风险。</p>
+</details><p><strong>中文摘要</strong><br>硅太阳能电池正在迅速改变全球发电方式，铅卤化物钙钛矿电池作为进一步降低成本的一种选择而出现。本文讨论了相关问题以及未来太阳能技术的其他选择。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1111/gcb.71264">https://doi.org/10.1111/gcb.71264</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1039/d6ee07768d">https://doi.org/10.1039/d6ee07768d</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>真正的指南针：重新思考可持续设计的方向与目的地</title>
-    <link>https://doi.org/10.1021/acs.est.6c10925</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c10925</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Paul T. Anastas</dc:creator>
-    <description>如果我们追求的是错误的目标，就不太可能实现正确的目标。尽管社会依赖化学、材料和工业系统来满足基本需求，但从人类健康和全球生态系统的角度来看，我们的做法是极其不可持续的。历史设计原则乃至更近期的可持续设计方法，都聚焦于效率、稳定性、还原论知识、纯度和狭窄的功能性能目标，以此减轻危害。但如果这些目标虽然出于善意，却无意中加剧了危害呢？要实现可持续性，我们需要对设计目标的方向性和目的地做出新的明确表述。</description>
-    <category>sustainable design</category>
-    <category>design principles</category>
-    <category>sustainability framework</category>
-    <category>goal orientation</category>
-    <content:encoded><![CDATA[<h2>真正的指南针：重新思考可持续设计的方向与目的地</h2>
-<p><em>True Compass: Rethinking the Directions and Destinations for Sustainable Design</em></p>
+    <title>北方森林生态和经济可持续的木材采伐水平：定义森林利用的安全操作空间</title>
+    <link>https://www.cell.com/one-earth/fulltext/S2590-3322(26)00341-6?rss=yes</link>
+    <guid isPermaLink="false">10.1016/j.oneear.2026.101939</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Mikko Mönkkönen</dc:creator>
+    <description>我们能在允许森林恢复的同时采伐多少木材？Mönkkönen等人展示了全球生物多样性目标如何指导区域资源使用限制。在芬兰南部，他们的模拟表明，到2100年实现森林栖息地目标将需要留出超过三分之一的森林面积，并将年木材采伐量限制在最大经济可持续水平的约55%。</description>
+    <category>森林采伐</category>
+    <category>生物多样性目标</category>
+    <category>可持续木材采伐</category>
+    <category>安全操作空间</category>
+    <category>芬兰</category>
+    <content:encoded><![CDATA[<h2>北方森林生态和经济可持续的木材采伐水平：定义森林利用的安全操作空间</h2>
+<p><em>Ecologically and economically sustainable level of timber harvesting in boreal forests: Defining the safe operating space for forest use</em></p>
 <ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-25</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：SDG-建模组（SDG评估与指标）</li>
-<li><strong>标签</strong>：sustainable design，design principles，sustainability framework，goal orientation</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Paul T. Anastas¹, Julie Beth Zimmerman¹</li>
-<li><strong>作者单位</strong>：¹Yale University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>如果我们追求的是错误的目标，就不太可能实现正确的目标。尽管社会依赖化学、材料和工业系统来满足基本需求，但从人类健康和全球生态系统的角度来看，我们的做法是极其不可持续的。历史设计原则乃至更近期的可持续设计方法，都聚焦于效率、稳定性、还原论知识、纯度和狭窄的功能性能目标，以此减轻危害。但如果这些目标虽然出于善意，却无意中加剧了危害呢？要实现可持续性，我们需要对设计目标的方向性和目的地做出新的明确表述。这些目标源于并建立过去30年可持续性框架的基础先例之上，但却是定义我们努力追求之物的正交方式。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c10925">https://doi.org/10.1021/acs.est.6c10925</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>残留地膜浸出液触发线虫多巴胺能变性和帕金森样症状</title>
-    <link>https://doi.org/10.1021/acs.est.6c12364</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c12364</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Xiaoxia Chen</dc:creator>
-    <description>农业塑料地膜提高农业生产效率，但会在土壤中留下大量残留物。其中的化学添加剂随水迁移，对生态系统构成潜在威胁。本研究发现，环境老化改变了地膜的理化性质并促进内部添加剂的释放。研究使用秀丽隐杆线虫评估10%、20%、50%和100%浓度浸出液的神经毒性效应。毒理学实验表明，未使用和残留地膜浸出液均含有多种无机和有机成分，其中残留地膜浸出液对线虫的运动损伤更为显著。进一步研究发现，残留地膜浸出液导致多巴</description>
-    <category>地膜残留</category>
-    <category>农业塑料</category>
-    <category>神经毒性</category>
-    <category>多巴胺能神经元</category>
-    <category>氧化应激</category>
-    <category>线虫</category>
-    <content:encoded><![CDATA[<h2>残留地膜浸出液触发线虫多巴胺能变性和帕金森样症状</h2>
-<p><em>Residual Mulching Film Leachate Triggers Dopaminergic Degeneration and Parkinson-like Symptoms in C. elegans</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-25</li>
+<li><strong>期刊</strong>：One Earth</li>
+<li><strong>日期</strong>：2026-12-28</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（生态与生物多样性、土地利用与农业）</li>
-<li><strong>标签</strong>：地膜残留，农业塑料，神经毒性，多巴胺能神经元，氧化应激，线虫</li>
+<li><strong>标签</strong>：森林采伐，生物多样性目标，可持续木材采伐，安全操作空间，芬兰</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Xiaoxia Chen¹, Yulun Gu¹, Hongzhi Guo¹²³, Jinyu Chen¹, Jingwen Cui¹, Jiayi Wei¹, Haibo Chen¹²³, Hui Li¹</li>
-<li><strong>作者单位</strong>：¹Shanghai University；²Ministry of Ecology and Environment；³South China Institute Of Environmental Sciences</li>
+<li><strong>作者</strong>：Mikko Mönkkönen, Clemens Blattert, Jérémy Cours, Rémi Duflot, Merja Elo, Kyle Eyvindson, Jari Kouki, María Triviño, Daniel Burgas</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>农业塑料地膜提高农业生产效率，但会在土壤中留下大量残留物。其中的化学添加剂随水迁移，对生态系统构成潜在威胁。本研究发现，环境老化改变了地膜的理化性质并促进内部添加剂的释放。研究使用秀丽隐杆线虫评估10%、20%、50%和100%浓度浸出液的神经毒性效应。毒理学实验表明，未使用和残留地膜浸出液均含有多种无机和有机成分，其中残留地膜浸出液对线虫的运动损伤更为显著。进一步研究发现，残留地膜浸出液导致多巴胺水平降低、多巴胺能神经元损伤以及α-突触核蛋白相关反应改变。以平均运动幅度为毒性终点，基于EC50的毒性单位分析确定Ni（34.45%）、Co（9.75%）、Pb（9.67%）和As（9.37%）为主要贡献因子。机制研究表明，暴露于残留地膜浸出液后，活性氧（ROS）产生增加，SOD和GST活性降低，ATP水平下降。重要的是，NAC干预显著缓解了ROS积累，恢复了ATP水平，并改善了多巴胺能神经元完整性、α-突触核蛋白相关荧光反应和运动行为。这些发现为氧化应激参与残留地膜浸出液诱导的帕金森样神经毒性提供了功能性证据。</p>
+</details><p><strong>中文摘要</strong><br>我们能在允许森林恢复的同时采伐多少木材？Mönkkönen等人展示了全球生物多样性目标如何指导区域资源使用限制。在芬兰南部，他们的模拟表明，到2100年实现森林栖息地目标将需要留出超过三分之一的森林面积，并将年木材采伐量限制在最大经济可持续水平的约55%。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c12364">https://doi.org/10.1021/acs.est.6c12364</a></li>
+<li><strong>DOI</strong>：10.1016/j.oneear.2026.101939</li>
+<li><strong>链接</strong>：<a href="https://www.cell.com/one-earth/fulltext/S2590-3322(26)00341-6?rss=yes">https://www.cell.com/one-earth/fulltext/S2590-3322(26)00341-6?rss=yes</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>有限可持续性：通过混合政策组合桥接强可持续性与有限理性</title>
-    <link>https://doi.org/10.1016/j.ecolecon.2026.109357</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.ecolecon.2026.109357</guid>
-    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Luca Lancini</dc:creator>
-    <description>生态经济学关注在生物物理极限内治理经济活动，同时增进人类福祉与代际正义。然而，尽管普遍存在亲环境态度，日常消费仍超过关键生态阈值。本文考察了这一差距的一个促成因素——有限可持续性（LS）：强可持续性一致选择所要求的认知需求与家庭在有限理性下的有效认知能力之间的不匹配，这种不匹配取决于可获得的制度支持以及基准的设定方式。LS涉及态度-行为差距的两个部分——理解生态问题以及识别哪些选项符合强可持续性基</description>
-    <category>有限可持续性</category>
-    <category>强可持续性</category>
-    <category>有限理性</category>
-    <category>政策组合</category>
-    <category>态度-行为差距</category>
-    <content:encoded><![CDATA[<h2>有限可持续性：通过混合政策组合桥接强可持续性与有限理性</h2>
-<p><em>Limited sustainality: bridging strong sustainability and bounded rationality through hybrid policy mixes</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecological Economics</li>
-<li><strong>日期</strong>：2026-12-25</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：可持续发展</li>
-<li><strong>标签</strong>：有限可持续性，强可持续性，有限理性，政策组合，态度-行为差距</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Luca Lancini¹</li>
-<li><strong>作者单位</strong>：¹Universidad Nacional de Educación a Distancia</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>生态经济学关注在生物物理极限内治理经济活动，同时增进人类福祉与代际正义。然而，尽管普遍存在亲环境态度，日常消费仍超过关键生态阈值。本文考察了这一差距的一个促成因素——有限可持续性（LS）：强可持续性一致选择所要求的认知需求与家庭在有限理性下的有效认知能力之间的不匹配，这种不匹配取决于可获得的制度支持以及基准的设定方式。LS涉及态度-行为差距的两个部分——理解生态问题以及识别哪些选项符合强可持续性基准——而已知行动的实施主要取决于动机、收益、社会与可行性机制。本文（i）明确了强可持续性基准下决策负担的七个来源，（ii）阐述了LS产生的条件，并推导出将其与纯信息解释和纯收益解释区分开来的假设，以及（iii）将混合家长主义发展为一个分析视角，将每种机制与适当的工具和理由联系起来，将基于内部性的措施与基于外部性和规模的约束配对。强可持续性下的政策组合可能还需要约束性标准、强制要求或禁令，以及对吞吐量的绝对上限，当总体危害重大、信息不对称或受到战略扭曲，或降低决策负担能在不减少总体吞吐量的情况下改善选择时。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.ecolecon.2026.109357">https://doi.org/10.1016/j.ecolecon.2026.109357</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>大气轮胎磨损颗粒的全球分布与直接辐射强迫</title>
-    <link>https://doi.org/10.1021/acs.est.6c07435</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c07435</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yu Liu</dc:creator>
-    <description>轮胎磨损颗粒（TWPs）是非尾气交通排放的主要组成部分，但其全球大气丰度和辐射效应仍知之甚少。在此，我们结合全球TWP生成清单、大气传输模拟和实测光学性质，量化了大气中TWPs的分布和直接辐射强迫。全球道路交通TWP生成量估计为5.05 Mt yr-1（3.61-6.49 Mt yr-1），其中美国、中国和印度是最大的国家贡献者。大气TWPs集中在北半球交通密集的中纬度地区，特别是西欧、东亚和美国</description>
-    <category>轮胎磨损颗粒</category>
-    <category>大气气溶胶</category>
-    <category>辐射强迫</category>
-    <category>交通排放</category>
-    <category>全球模拟</category>
-    <content:encoded><![CDATA[<h2>大气轮胎磨损颗粒的全球分布与直接辐射强迫</h2>
-<p><em>Global Distribution and Direct Radiative Forcing of Airborne Tire Wear Particles</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：轮胎磨损颗粒，大气气溶胶，辐射强迫，交通排放，全球模拟</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yu Liu¹², Junyao Song², Xu Tang², Amgalan Natsagdorj³, Drew T. Shindell⁴, Rui Li¹²</li>
-<li><strong>作者单位</strong>：¹Nanjing University of Information Science and Technology；²Fudan University；³National University of Mongolia；⁴Duke University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>轮胎磨损颗粒（TWPs）是非尾气交通排放的主要组成部分，但其全球大气丰度和辐射效应仍知之甚少。在此，我们结合全球TWP生成清单、大气传输模拟和实测光学性质，量化了大气中TWPs的分布和直接辐射强迫。全球道路交通TWP生成量估计为5.05 Mt yr-1（3.61-6.49 Mt yr-1），其中美国、中国和印度是最大的国家贡献者。大气TWPs集中在北半球交通密集的中纬度地区，特别是西欧、东亚和美国东部。年场得出近地表全球平均值为28.54 ng m-3，柱含量为0.056 mg m-2。全天空大气层顶短波直接辐射强迫平均值为0.032 W m-2（范围0.0014-0.098 W m-2），相当于交通相关黑碳模拟强迫的约89%。这些结果将大气TWPs确定为非尾气交通排放中可能具有气候相关性的光吸收成分。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c07435">https://doi.org/10.1021/acs.est.6c07435</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>阐明磁铁矿纳米颗粒在电力和钢铁厂减排策略中的重要性</title>
-    <link>https://doi.org/10.1021/acs.est.6c10184</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c10184</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Zuoshun Niu</dc:creator>
-    <description>当前的空气污染控制策略侧重于总颗粒物减排，而很大程度上忽略了其组分间显著的毒性差异，其中磁铁矿纳米颗粒（MNPs）构成全球性的重大健康危害。本研究选取中国两大主要空气污染工业部门——燃煤电厂（CFPPs）和钢铁厂（ISPs），以阐明MNPs在减排策略中的重要性。研究发现，ISPs排放的MNPs毒性效力比CFPPs高出多达10倍。值得注意的是，MNPs仅占CFPP和ISP来源纳米颗粒物质量的10.9</description>
-    <category>磁铁矿纳米颗粒</category>
-    <category>空气污染</category>
-    <category>毒性评估</category>
-    <category>燃煤电厂</category>
-    <category>钢铁厂</category>
-    <content:encoded><![CDATA[<h2>阐明磁铁矿纳米颗粒在电力和钢铁厂减排策略中的重要性</h2>
-<p><em>Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：磁铁矿纳米颗粒，空气污染，毒性评估，燃煤电厂，钢铁厂</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Zuoshun Niu¹²³, Miao Xu³, Zhiqiang Shi³, Xiaojing Yang³, Yi Yang³</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Research Center for Eco-Environmental Sciences；³East China Normal University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>当前的空气污染控制策略侧重于总颗粒物减排，而很大程度上忽略了其组分间显著的毒性差异，其中磁铁矿纳米颗粒（MNPs）构成全球性的重大健康危害。本研究选取中国两大主要空气污染工业部门——燃煤电厂（CFPPs）和钢铁厂（ISPs），以阐明MNPs在减排策略中的重要性。研究发现，ISPs排放的MNPs毒性效力比CFPPs高出多达10倍。值得注意的是，MNPs仅占CFPP和ISP来源纳米颗粒物质量的10.9±4.9%，却贡献了46.1±20.8%的氧化应激和40.1±18.8%的细胞毒性。MNPs的毒性由不同因素决定，氧化应激由单一金属（类）MNPs和富铁MNPs驱动，而细胞毒性则由与富铁MNPs相关的有毒金属（类）（如锌）控制。经过超低排放改造后，ISPs排放的MNP质量是CFPPs的2.1倍，但在全国范围内，其经毒性调整的排放指数（烧结和炼钢为主要贡献者）高出26倍。这些结果表明，从基于质量的方法转向基于毒性调整的方法将更有效地减少工业空气污染的健康负担。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c10184">https://doi.org/10.1021/acs.est.6c10184</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>测量空气中微生物的紫外线灭活动力学：因素、挑战与解读</title>
-    <link>https://doi.org/10.1021/acs.est.6c09724</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c09724</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Z X Sun</dc:creator>
-    <description>紫外线（UV）照射日益被认为是灭活室内环境中空气微生物的一种有前景的策略。可靠的UV灭活动力学对于评估系统性能、比较微生物敏感性、开发预测模型以及支持工程设计至关重要。然而，对于相同或相似的空气微生物，报道的动力学值在不同研究中往往差异很大，限制了其可比性和可转移性。这种变异性既反映了UV灭活动力学中真实的条件依赖性差异，也反映了测量和解读过程中的差异，包括生物气溶胶状态、环境条件、UV暴露室配置</description>
-    <category>紫外线灭活</category>
-    <category>空气微生物</category>
-    <category>生物气溶胶</category>
-    <category>动力学测量</category>
-    <content:encoded><![CDATA[<h2>测量空气中微生物的紫外线灭活动力学：因素、挑战与解读</h2>
-<p><em>Measuring UV Inactivation Kinetics of Airborne Microorganisms: Factors, Challenges, and Interpretation</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：紫外线灭活，空气微生物，生物气溶胶，动力学测量</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Z X Sun¹, Hao Luo, Holger Claus, David F. Welch², Ben Ma³, Ashish Mathur, Housyn Mahmoud⁴, Ted Mao, Carl C. Miller⁵, Julien Renaud, Richard D. Williamson, James Montavon, Ernest R. Blatchley⁶</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Columbia University Irving Medical Center；³University of Nevada, Reno；⁴Tennessee State University；⁵National Institute of Standards and Technology；⁶Purdue University West Lafayette</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>紫外线（UV）照射日益被认为是灭活室内环境中空气微生物的一种有前景的策略。可靠的UV灭活动力学对于评估系统性能、比较微生物敏感性、开发预测模型以及支持工程设计至关重要。然而，对于相同或相似的空气微生物，报道的动力学值在不同研究中往往差异很大，限制了其可比性和可转移性。这种变异性既反映了UV灭活动力学中真实的条件依赖性差异，也反映了测量和解读过程中的差异，包括生物气溶胶状态、环境条件、UV暴露室配置和剂量测定、样品收集和分析方法，以及动力学解读中使用的假设。本综述审视了测量和解读UV灭活动力学的整个测量链中的这些因素。它还提供了条件性方法学指导，推荐了报告要素，并确定了提高透明度、可比性和方法一致性的关键研究需求。通过阐明变异性和不确定性的主要来源，本综述为解读报道的动力学值提供了指导，并支持制定标准化的测量和报告实践，从而促进UV空气消毒技术更可靠的应用。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c09724">https://doi.org/10.1021/acs.est.6c09724</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>重新充电：二手电动汽车与清洁车辆税收抵免</title>
-    <link>https://doi.org/10.1086/745490</link>
-    <guid isPermaLink="false">https://doi.org/10.1086/745490</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Justin Tyndall</dc:creator>
+    <title>韧性分化的路径：探究气候变化脆弱性与准备度的全球趋同和俱乐部形成</title>
+    <link>https://doi.org/10.1016/j.gloenvcha.2026.103284</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.gloenvcha.2026.103284</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Deepen Chettri</dc:creator>
     <description></description>
-    <category>二手电动汽车</category>
-    <category>清洁车辆税收抵免</category>
-    <category>电动汽车市场</category>
-    <content:encoded><![CDATA[<h2>重新充电：二手电动汽车与清洁车辆税收抵免</h2>
-<p><em>Recharged: Used electric vehicles and the clean vehicle tax credit</em></p>
+    <category>climate vulnerability</category>
+    <category>climate resilience</category>
+    <category>climate readiness</category>
+    <category>club convergence</category>
+    <content:encoded><![CDATA[<h2>韧性分化的路径：探究气候变化脆弱性与准备度的全球趋同和俱乐部形成</h2>
+<p><em>Diverging paths to resilience: Investigating the global convergence and Club formation of climate change vulnerability and readiness</em></p>
 <ul>
-<li><strong>期刊</strong>：Journal of the Association of Environmental and Resource Economists</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：二手电动汽车，清洁车辆税收抵免，电动汽车市场</li>
+<li><strong>期刊</strong>：Global Environmental Change</li>
+<li><strong>日期</strong>：2026-12-27</li>
+<li><strong>类型</strong>：comment</li>
+<li><strong>建议关注</strong>：经济学组（气候政策评估）</li>
+<li><strong>标签</strong>：climate vulnerability，climate resilience，climate readiness，club convergence</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Justin Tyndall, Cody Nehiba</li>
+<li><strong>作者</strong>：Deepen Chettri¹, Bhagirath Behera¹, Pritha Datta¹, Ranajit Bera¹</li>
+<li><strong>作者单位</strong>：¹Indian Institute of Technology Kharagpur</li>
 </ul>
 </details><p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1086/745490">https://doi.org/10.1086/745490</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>引言与个人反思</title>
-    <link>https://doi.org/10.1177/01956574261516416</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261516416</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Bruce Mountain</dc:creator>
-    <description>本引言回顾了Stephen Littlechild在六十多年的职业生涯中对经济学、监管和公共政策的贡献，并介绍了本特刊中为纪念他而收录的论文。文章认为，Littlechild工作的一个一贯特点是关注市场、企业、消费者和监管机构实际如何运作，而不是从预设的制度解决方案出发。这种倾向体现在他早期的理论和运筹研究、他对奥地利学派将竞争视为发现过程的观点的参与、他对激励性监管的开发和运用、他对发电和零售供</description>
-    <category>监管</category>
-    <category>竞争</category>
-    <category>电力市场</category>
-    <category>激励性监管</category>
-    <category>公共政策</category>
-    <content:encoded><![CDATA[<h2>引言与个人反思</h2>
-<p><em>Introduction and Personal Reflections</em></p>
-<ul>
-<li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：监管，竞争，电力市场，激励性监管，公共政策</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Bruce Mountain¹</li>
-<li><strong>作者单位</strong>：¹Victoria University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本引言回顾了Stephen Littlechild在六十多年的职业生涯中对经济学、监管和公共政策的贡献，并介绍了本特刊中为纪念他而收录的论文。文章认为，Littlechild工作的一个一贯特点是关注市场、企业、消费者和监管机构实际如何运作，而不是从预设的制度解决方案出发。这种倾向体现在他早期的理论和运筹研究、他对奥地利学派将竞争视为发现过程的观点的参与、他对激励性监管的开发和运用、他对发电和零售供应领域竞争的倡导，以及他后来对消费者参与和协商解决的探索。本引言还借助个人回忆和同事的经历，突出了Littlechild的求知欲、务实精神以及根据经验重新考虑既有方法的意愿。本特刊的十篇论文从不同方面发展了这一遗产，包括竞争与市场设计、激励性监管与基准比较、消费者参与、协商解决、输电投资，以及利用人工智能来保存和应用一位经济学家积累的思想体系。JEL分类：B31，经济思想史：个人；L51，监管经济学；L94，电力公用事业；L43，法律垄断与监管或放松监管。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261516416">https://doi.org/10.1177/01956574261516416</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>垄断下的谈判：协商解决、客户议价与澳大利亚能源网络</title>
-    <link>https://doi.org/10.1177/01956574261512983</link>
-    <guid isPermaLink="false">https://doi.org/10.1177/01956574261512983</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Bruce Mountain</dc:creator>
-    <description>本文考察了协商解决在澳大利亚能源网络经济监管中是否可能发挥更大作用。协商解决是一种监管契约形式，而非放松管制。当揭示客户偏好、跨相互依赖议题进行交易、获取承诺以及随时间的调整所带来的收益超过代表、谈判、验证和公共利益批准的成本时，协商解决可能具有价值。FERC、佛罗里达、加拿大、澳大利亚准入制度、英国能源和苏格兰水务的经验表明，协商解决需要有能力代表、可信的裁决后备方案，以及愿意审查整体方案而非重</description>
-    <category>能源监管</category>
-    <category>协商解决</category>
-    <category>澳大利亚</category>
-    <category>垄断</category>
-    <category>客户议价</category>
-    <content:encoded><![CDATA[<h2>垄断下的谈判：协商解决、客户议价与澳大利亚能源网络</h2>
-<p><em>Bargaining Under Monopoly: Negotiated Settlement, Customer Bargaining and Australian Energy Networks</em></p>
-<ul>
-<li><strong>期刊</strong>：The Energy Journal</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：能源监管，协商解决，澳大利亚，垄断，客户议价</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Bruce Mountain¹</li>
-<li><strong>作者单位</strong>：¹Victoria University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>本文考察了协商解决在澳大利亚能源网络经济监管中是否可能发挥更大作用。协商解决是一种监管契约形式，而非放松管制。当揭示客户偏好、跨相互依赖议题进行交易、获取承诺以及随时间的调整所带来的收益超过代表、谈判、验证和公共利益批准的成本时，协商解决可能具有价值。FERC、佛罗里达、加拿大、澳大利亚准入制度、英国能源和苏格兰水务的经验表明，协商解决需要有能力代表、可信的裁决后备方案，以及愿意审查整体方案而非重新争论每个组成部分的监管机构。澳大利亚的“更好重置”流程已朝着有益方向推进，但参与不等于谈判。因此，本文建议在澳大利亚进行谨慎试点，从达成一致的事实和部分协商开始，然后再尝试完整的收入方案协商。JEL分类：L51，规制经济学；L94，电力公用事业；L95，燃气公用事业；管道；水务公用事业；K23，受规制产业与行政法；D23，组织行为；交易成本；产权。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1177/01956574261512983">https://doi.org/10.1177/01956574261512983</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>单次加油量与汽油需求价格弹性：来自交易级数据的证据</title>
-    <link>https://doi.org/10.1086/745489</link>
-    <guid isPermaLink="false">https://doi.org/10.1086/745489</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Richard Friberg</dc:creator>
-    <description></description>
-    <category>汽油需求</category>
-    <category>价格弹性</category>
-    <category>交易级数据</category>
-    <category>加油量</category>
-    <content:encoded><![CDATA[<h2>单次加油量与汽油需求价格弹性：来自交易级数据的证据</h2>
-<p><em>Volume per visit and the price elasticity of gasoline demand: Evidence from transaction-level data</em></p>
-<ul>
-<li><strong>期刊</strong>：Journal of the Association of Environmental and Resource Economists</li>
-<li><strong>日期</strong>：2026-12-24</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：能源经济</li>
-<li><strong>标签</strong>：汽油需求，价格弹性，交易级数据，加油量</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Richard Friberg, Ritvana Rrukaj</li>
-</ul>
-</details><p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1086/745489">https://doi.org/10.1086/745489</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>双巢繁殖作为长寿海鸟对提前物候的有益涌现策略</title>
-    <link>https://doi.org/10.1111/gcb.71237</link>
-    <guid isPermaLink="false">https://doi.org/10.1111/gcb.71237</guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Alice Eparvier</dc:creator>
-    <description>气候变化导致的物候提前可能增加资源错配的风险。然而，延长繁殖季节也可能通过允许在一个季节内进行更多繁殖事件来缓冲种群对环境不可预测性的影响。在一个季节内多次繁殖在短寿命物种中很常见，但这种适应性策略在长寿物种中的作用仍不清楚。利用来自2830次繁殖事件的24年数据，我们探讨了一种海鸟物种——小蓝企鹅（Eudyptula minor）是否以及如何能够在首次雏鸟离巢后增加产第二窝卵的概率，即进行双巢繁</description>
-    <category>海鸟</category>
-    <category>物候变化</category>
-    <category>双巢繁殖</category>
-    <category>气候变化适应</category>
-    <content:encoded><![CDATA[<h2>双巢繁殖作为长寿海鸟对提前物候的有益涌现策略</h2>
-<p><em>Double Brooding as a Beneficial Emergent Strategy to Earlier Phenology in a Long‐Lived Seabird</em></p>
-<ul>
-<li><strong>期刊</strong>：Global Change Biology</li>
-<li><strong>日期</strong>：2026-12-23</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：海鸟，物候变化，双巢繁殖，气候变化适应</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Alice Eparvier¹²³⁴⁵⁶⁷, André Chiaradia⁸⁹, Claire Saraux³⁴⁷</li>
-<li><strong>作者单位</strong>：¹Lyon 1 Université；²École Normale Supérieure de Lyon；³Centre National de la Recherche Scientifique；⁴Institut Pluridisciplinaire Hubert Curien；⁵Muséum national d&#39;Histoire naturelle；⁶École normale supérieure de Lyon；⁷Université de Strasbourg；⁸Phillip Island Nature Parks；⁹Monash University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>气候变化导致的物候提前可能增加资源错配的风险。然而，延长繁殖季节也可能通过允许在一个季节内进行更多繁殖事件来缓冲种群对环境不可预测性的影响。在一个季节内多次繁殖在短寿命物种中很常见，但这种适应性策略在长寿物种中的作用仍不清楚。利用来自2830次繁殖事件的24年数据，我们探讨了一种海鸟物种——小蓝企鹅（Eudyptula minor）是否以及如何能够在首次雏鸟离巢后增加产第二窝卵的概率，即进行双巢繁殖。在种群水平上，双巢繁殖表现出明显的状态转变：在2008年之前几乎不存在，但自2009年以来变得普遍（平均23%），与繁殖开始时间提前6周相吻合。2009年之后，双巢繁殖随年度物候和资源可用性而变化，导致繁殖产出的年际变异性增加。这种行为并没有以繁殖投入、存活率或未来繁殖为代价。相反，双巢繁殖者（1）在首窝中投入更多，产下存活率高出两倍的雏鸟；（2）第二窝雏鸟的存活率与单巢繁殖的雏鸟相同；（3）次年具有更高的存活率和繁殖概率；（4）具有更高的终生繁殖成功率，且没有明显的寿命成本。尽管如此，双巢繁殖只能在特定条件下进行。个体重复性的缺失表明，仅凭内在质量是不够的，动态条件——更早产卵、更快的雏鸟养育和更强的配偶经验——是表达这种策略的额外先决条件。在最优条件下，双巢繁殖是一种成功的繁殖策略，能在没有明显权衡的情况下提高繁殖产出，突显了气候变化下提前物候的一个被忽视的益处。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1111/gcb.71237">https://doi.org/10.1111/gcb.71237</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>扩散在极端热波动后短暂改变生态系统生产力的温度依赖性</title>
-    <link>https://doi.org/10.1111/ele.70500</link>
-    <guid isPermaLink="false">https://doi.org/10.1111/ele.70500</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Keila Stark</dc:creator>
-    <description>升温对生态系统生产力的影响通常是在较长时间尺度上总结的，但它们产生于能够在几天内重组的群落。虽然温度通过可预测的代谢速率动力学效应加速生态系统生产力，但跨热异质景观的扩散可能通过重新分配当地群落及其潜在表型来改变生态系统生产力的温度标度。使用多营养淡水中宇宙群落，其中操纵了升温和扩散，我们测试了以下假设：增加扩散速率通过沿空间热梯度重新分配浮游植物生物量、大小谱和热表型组成来改变总初级生产力（GP</description>
-    <category>ecosystem productivity</category>
-    <category>thermal sensitivity</category>
-    <category>diffusion</category>
-    <category>heatwave</category>
-    <category>phytoplankton</category>
-    <category>metacommunity</category>
-    <content:encoded><![CDATA[<h2>扩散在极端热波动后短暂改变生态系统生产力的温度依赖性</h2>
-<p><em>Dispersal Transiently Modifies the Temperature Dependence of Ecosystem Productivity After an Extreme Thermal Fluctuation</em></p>
-<ul>
-<li><strong>期刊</strong>：Ecology Letters</li>
-<li><strong>日期</strong>：2026-12-22</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：ecosystem productivity，thermal sensitivity，diffusion，heatwave，phytoplankton，metacommunity</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Keila Stark¹², Patrick L. Thompson¹, Joey R. Bernhardt³, Coreen Forbes⁴, Kaleigh E. Davis³, Evgeniya Yangel¹⁵, Andrea Sarah Jackman¹⁶, Malena Heinrichs¹⁷, Laura Wegener Parfrey¹, Mary I. O’Connor¹⁸</li>
-<li><strong>作者单位</strong>：¹University of British Columbia；²Michigan State University；³University of Guelph；⁴Vancouver Island University；⁵Hatfield Consultants (Canada)；⁶University of Southern California；⁷Max Planck Institute for Marine Microbiology；⁸Santa Fe Institute</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>升温对生态系统生产力的影响通常是在较长时间尺度上总结的，但它们产生于能够在几天内重组的群落。虽然温度通过可预测的代谢速率动力学效应加速生态系统生产力，但跨热异质景观的扩散可能通过重新分配当地群落及其潜在表型来改变生态系统生产力的温度标度。使用多营养淡水中宇宙群落，其中操纵了升温和扩散，我们测试了以下假设：增加扩散速率通过沿空间热梯度重新分配浮游植物生物量、大小谱和热表型组成来改变总初级生产力（GPP）的热敏感性。我们发现，在意外热浪之后，高扩散暂时削弱了GPP的热敏感性。这种效应是由于在最温暖的中宇宙中质量特异性GPP降低，伴随着浮游植物群落的区域同质化以及最高扩散处理下适应不良的热表型的扩散。除热浪后立即外，GPP的热敏感性对扩散处理具有鲁棒性，尽管有元群落动态的证据。这些发现表明，生态系统代谢的温度依赖性可以在扰动后短暂地被扩散改变，但在稳态条件下仍然保持鲁棒性。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1111/ele.70500">https://doi.org/10.1111/ele.70500</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>植物来源纳米囊泡作为生物气溶胶：气溶胶化、环境老化与冰核活性</title>
-    <link>https://doi.org/10.1021/acs.est.6c09863</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c09863</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Markus Lampimäki</dc:creator>
-    <description>生物气溶胶颗粒影响大气化学和云微物理；然而，空气中纳米尺度生物颗粒的多样性和行为仍受限制。在此，我们评估了植物来源纳米囊泡（NVs）作为一类先前未被探索的纳米尺度生物气溶胶。从挪威云杉（Picea abies）和越橘（Vaccinium myrtillus）中分离的NVs从水相转移到气溶胶相，并在干燥和环境老化过程中进行表征。电迁移率测量显示，水合囊泡（50-250 nm）干燥后收缩至爱根核模态直</description>
-    <category>bioaerosol</category>
-    <category>nanovesicle</category>
-    <category>ice nucleation</category>
-    <category>aerosol aging</category>
-    <category>atmospheric chemistry</category>
-    <content:encoded><![CDATA[<h2>植物来源纳米囊泡作为生物气溶胶：气溶胶化、环境老化与冰核活性</h2>
-<p><em>Plant-Derived Nanovesicles as Bioaerosols: Aerosolization, Environmental Aging, and Ice-Nucleating Activity</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-22</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：bioaerosol，nanovesicle，ice nucleation，aerosol aging，atmospheric chemistry</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Markus Lampimäki¹, Feby Wijaya Pratiwi², Zoé Brasseur¹, Ulla Saarela², Elisabeth G. Ruiz², Keerthanaa Balasubramanian Shanthi², Marko Suokas², Ramila Mammadova², Erfan Khamespanah², Geneviève Bart², Dilki Madubhashani², Marko Mutanen², Pauliina Schiestl‐Aalto¹, Anatoly Samoylenko², Artem Zhyvolozhnyi², Sonja Karikka², Katrianne Lehtipalo¹³, Soile Jokipii‐Lukkari², Seppo Rytkönen², Jonathan Duplissy¹, Lauri Ahonen¹, Juha Kangasluoma¹, Juha Röning², Çağlar Elbüken², Henrikki Liimatainen², Markku T. Kulmala¹, Tuukka Petäjä¹, Seppo J. Vainio²</li>
-<li><strong>作者单位</strong>：¹University of Helsinki；²University of Oulu；³Finnish Meteorological Institute</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>生物气溶胶颗粒影响大气化学和云微物理；然而，空气中纳米尺度生物颗粒的多样性和行为仍受限制。在此，我们评估了植物来源纳米囊泡（NVs）作为一类先前未被探索的纳米尺度生物气溶胶。从挪威云杉（Picea abies）和越橘（Vaccinium myrtillus）中分离的NVs从水相转移到气溶胶相，并在干燥和环境老化过程中进行表征。电迁移率测量显示，水合囊泡（50-250 nm）干燥后收缩至爱根核模态直径（约30 nm），且未发生广泛碎裂。在热循环、氧化应激和紫外照射下，NVs保持囊泡形态，同时经历渐进式表面化学修饰，特征电荷弛豫时间尺度为1-27小时。浸没模式液滴冻结实验显示，在-15至-8°C之间具有冰核活性，对应位点密度约为10^5-10^9 m^-2，与其他生物冰核颗粒报道值相当或更高。在北方森林站点的PM1样品中检测到类NV颗粒和植物相关RNA特征，为空气中类NV物质提供了初步证据。总之，这些结果激励了未来针对性的现场测量、大气过程研究和模型集成，而非对环境中NV丰度提供定量结论。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c09863">https://doi.org/10.1021/acs.est.6c09863</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>信任技术的采用：来自肯尼亚的实验证据</title>
-    <link>https://doi.org/10.1016/j.jdeveco.2026.103991</link>
-    <guid isPermaLink="false">https://doi.org/10.1016/j.jdeveco.2026.103991</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Nina Jovanovic</dc:creator>
-    <description>许多技术，特别是与预防性健康和食品安全相关的技术，是信任品，其收益在事后和事前都不可观察。这使得推广其采用变得具有挑战性，尤其是对于相对较新的技术和资源有限的人群。一个关键问题集中在先前使用信任技术的经验如何影响其未来需求，因为这类技术几乎不存在干中学。通过对肯尼亚小农户进行随机对照试验和实验拍卖，我们发现一种增强食品安全的信任技术（Aflasafe，一种农业投入品）显著改善了作物安全性。然而，总</description>
-    <category>信任品</category>
-    <category>技术采用</category>
-    <category>肯尼亚</category>
-    <category>小农户</category>
-    <category>食品安全</category>
-    <category>Aflasafe</category>
-    <content:encoded><![CDATA[<h2>信任技术的采用：来自肯尼亚的实验证据</h2>
-<p><em>Adoption of credence technologies: Experimental evidence from Kenya</em></p>
-<ul>
-<li><strong>期刊</strong>：Journal of Development Economics</li>
-<li><strong>日期</strong>：2026-12-22</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：可持续发展</li>
-<li><strong>标签</strong>：信任品，技术采用，肯尼亚，小农户，食品安全，Aflasafe</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Nina Jovanovic¹, Jacob E. Ricker-Gilbert², Jonathan Bauchet²</li>
-<li><strong>作者单位</strong>：¹International Food Policy Research Institute；²Purdue University West Lafayette</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>许多技术，特别是与预防性健康和食品安全相关的技术，是信任品，其收益在事后和事前都不可观察。这使得推广其采用变得具有挑战性，尤其是对于相对较新的技术和资源有限的人群。一个关键问题集中在先前使用信任技术的经验如何影响其未来需求，因为这类技术几乎不存在干中学。通过对肯尼亚小农户进行随机对照试验和实验拍卖，我们发现一种增强食品安全的信任技术（Aflasafe，一种农业投入品）显著改善了作物安全性。然而，总体后续需求较低：研究中只有9%的农民愿意以零售价购买该投入品，尽管70%的人愿意为其支付正价格。此外，在研究早期免费获得该技术的参与者，其平均支付意愿低于未获得者。这一结果背后的关键原因是，一些从研究中获得Aflasafe的农民在被询问支付意愿时还有剩余库存，这并不意味着他们不重视它。事实上，在愿意购买该投入品的条件下，先前经验并不影响平均支付意愿。该证据为收益无法被潜在用户直接观察的新技术的采用决策提供了新见解。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.jdeveco.2026.103991">https://doi.org/10.1016/j.jdeveco.2026.103991</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.gloenvcha.2026.103284">https://doi.org/10.1016/j.gloenvcha.2026.103284</a></li>
 </ul>
 ]]></content:encoded>
   </item>
