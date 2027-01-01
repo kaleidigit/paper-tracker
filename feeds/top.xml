@@ -8,289 +8,230 @@
     <ttl>60</ttl>
     <atom:link href="https://kaleidigit.github.io/paper-tracker/feeds/top.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>室内优先假说：从证据图谱到面向暴露的室内空气治理</title>
-    <link>https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00479-0?rss=yes</link>
-    <guid isPermaLink="false">10.1016/j.xinn.2026.101732</guid>
+    <title>共同生产韧性：一个社区主导的绘图框架，用于减少脆弱性和气候适应</title>
+    <link>https://doi.org/10.1016/j.gloenvcha.2026.103283</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.gloenvcha.2026.103283</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Aditya Barve</dc:creator>
+    <description></description>
+    <category>climate adaptation</category>
+    <category>community-based mapping</category>
+    <category>vulnerability reduction</category>
+    <category>resilience</category>
+    <content:encoded><![CDATA[<h2>共同生产韧性：一个社区主导的绘图框架，用于减少脆弱性和气候适应</h2>
+<p><em>Co-producing resilience: a community-led mapping framework for vulnerability reduction and climate adaptation</em></p>
+<ul>
+<li><strong>期刊</strong>：Global Environmental Change</li>
+<li><strong>日期</strong>：2026-12-31</li>
+<li><strong>类型</strong>：comment</li>
+<li><strong>建议关注</strong>：经济学组（气候政策评估）</li>
+<li><strong>标签</strong>：climate adaptation，community-based mapping，vulnerability reduction，resilience</li>
+</ul>
+<details>
+<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
+<li><strong>作者</strong>：Aditya Barve, Mayank Ojha, Eakapob Huangthanapan, Pimpakarn Rattanathumawat, Manudeep Herle, Miho Mazereeuw</li>
+</ul>
+</details><p><strong>资源信息</strong>  </p>
+<ul>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.gloenvcha.2026.103283">https://doi.org/10.1016/j.gloenvcha.2026.103283</a></li>
+</ul>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>干扰增加了土壤微生物组功能冗余，但通过筛选环境响应性降低了保险能力</title>
+    <link>https://doi.org/10.1038/s41467-026-79487-5</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79487-5</guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jian Sun</dc:creator>
-    <description>室外空气监测是污染控制的核心，但它不能直接表征有人居住建筑内的污染物浓度。我们使用室内优先假说（IPH）来探讨何时室内评估应补充环境监测。人工智能辅助提取与人工验证相结合，从2,192项研究中绘制了证据。在具有室内来源信息的PM2.5记录中，有报告来源的记录中有88.6%的室内浓度超过室外水平，无报告来源的记录中有37.0%超过室外水平。</description>
-    <category>indoor air quality</category>
-    <category>PM2.5</category>
-    <category>exposure assessment</category>
-    <category>evidence map</category>
-    <content:encoded><![CDATA[<h2>室内优先假说：从证据图谱到面向暴露的室内空气治理</h2>
-<p><em>Indoor Priority Hypothesis: From Evidence Mapping to Exposure-Oriented Indoor Air Governance</em></p>
+    <dc:creator>Samuel E. Barnett</dc:creator>
+    <description>执行相似功能的共存种群（即功能冗余）可以在干扰下稳定生态系统输出。保险假说提出，多样性在干扰下维持群落功能，因为功能冗余的分类群在环境响应性上存在差异。然而，冗余和保险在微生物群落中如何相互作用仍不清楚。在这里，我们利用美国宾夕法尼亚州Centralia地下煤层火灾造成的长期热干扰，通过七年跨加热和参考位点的深度宏基因组测序，研究了土壤微生物群落的功能冗余和保险潜力。功能冗余随干扰强度增加而增加，</description>
+    <category>soil microbiome</category>
+    <category>functional redundancy</category>
+    <category>insurance hypothesis</category>
+    <category>thermal disturbance</category>
+    <content:encoded><![CDATA[<h2>干扰增加了土壤微生物组功能冗余，但通过筛选环境响应性降低了保险能力</h2>
+<p><em>Disturbance increases soil microbiome functional redundancy but decreases capacity for insurance via winnowed environmental responsiveness</em></p>
 <ul>
-<li><strong>期刊</strong>：The Innovation</li>
+<li><strong>期刊</strong>：Nature Communications</li>
 <li><strong>日期</strong>：2026-12-30</li>
-<li><strong>类型</strong>：review</li>
-<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
-<li><strong>标签</strong>：indoor air quality，PM2.5，exposure assessment，evidence map</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jian Sun, Xinyi Niu, Xuan Tian, Jiaer Yang, Lu Li, Zhiwen Chen, Jin Wang, Kin Fai Ho, Frank S.C. Lee, Yu Huang, Zhenxing Shen, Lidia Morawska, Junji Cao</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>室外空气监测是污染控制的核心，但它不能直接表征有人居住建筑内的污染物浓度。我们使用室内优先假说（IPH）来探讨何时室内评估应补充环境监测。人工智能辅助提取与人工验证相结合，从2,192项研究中绘制了证据。在具有室内来源信息的PM2.5记录中，有报告来源的记录中有88.6%的室内浓度超过室外水平，无报告来源的记录中有37.0%超过室外水平。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：10.1016/j.xinn.2026.101732</li>
-<li><strong>链接</strong>：<a href="https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00479-0?rss=yes">https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00479-0?rss=yes</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>生物多样性预测的预测期限对有效保护规划和保护的意义</title>
-    <link>https://doi.org/10.1073/pnas.2526526124</link>
-    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2526526124</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Marcel Montanyès</dc:creator>
-    <description>应对生物多样性危机需要立即采取保护行动，以保障“对生物多样性具有特殊重要性的区域”。然而，确定合适的保护区需要能够在时间和空间上代表生物多样性多个方面的方法，同时确保对未来“热点”及其对气候变异和变化的响应进行稳健预测。我们表明，联合物种分布模型（JSDMs）能够在适合海洋空间规划过程的十年时间尺度上，为基于出现的指标和海洋鱼类生物多样性的功能组成提供可靠预测，其中基于功能（性状）的指标优于分类指</description>
-    <category>biodiversity prediction</category>
-    <category>species distribution model</category>
-    <category>conservation planning</category>
-    <category>marine fish</category>
-    <category>climate change</category>
-    <content:encoded><![CDATA[<h2>生物多样性预测的预测期限对有效保护规划和保护的意义</h2>
-<p><em>The forecast horizon of biodiversity predictions for effective conservation planning and protection</em></p>
-<ul>
-<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
-<li><strong>日期</strong>：2026-12-29</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：biodiversity prediction，species distribution model，conservation planning，marine fish，climate change</li>
+<li><strong>标签</strong>：soil microbiome，functional redundancy，insurance hypothesis，thermal disturbance</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Marcel Montanyès¹, Benjamin Weigel², Federico Maioli¹, Gleb N. Tikhonov³, P. Daniël van Denderen¹, Otso Ovaskainen³⁴, Martin Lindegren¹</li>
-<li><strong>作者单位</strong>：¹Technical University of Denmark；²Institut National de Recherche pour l&#39;Agriculture, l&#39;Alimentation et l&#39;Environnement；³University of Helsinki；⁴University of Jyväskylä</li>
+<li><strong>作者</strong>：Samuel E. Barnett¹, Ashley L. Shade²³⁴⁵⁶</li>
+<li><strong>作者单位</strong>：¹Michigan State University；²Lyon 1 Université；³Centre National de la Recherche Scientifique；⁴Institut National de Recherche pour l&#39;Agriculture, l&#39;Alimentation et l&#39;Environnement；⁵VetAgro Sup；⁶Ecologie microbienne</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>应对生物多样性危机需要立即采取保护行动，以保障“对生物多样性具有特殊重要性的区域”。然而，确定合适的保护区需要能够在时间和空间上代表生物多样性多个方面的方法，同时确保对未来“热点”及其对气候变异和变化的响应进行稳健预测。我们表明，联合物种分布模型（JSDMs）能够在适合海洋空间规划过程的十年时间尺度上，为基于出现的指标和海洋鱼类生物多样性的功能组成提供可靠预测，其中基于功能（性状）的指标优于分类指标。我们对JSDMs预测期限的大规模评估提供了一个普遍适用的框架，用于评估生物多样性预测的稳健性，指导识别和优先排序保护区，以保障当前和未来的生物多样性热点。</p>
+</details><p><strong>中文摘要</strong><br>执行相似功能的共存种群（即功能冗余）可以在干扰下稳定生态系统输出。保险假说提出，多样性在干扰下维持群落功能，因为功能冗余的分类群在环境响应性上存在差异。然而，冗余和保险在微生物群落中如何相互作用仍不清楚。在这里，我们利用美国宾夕法尼亚州Centralia地下煤层火灾造成的长期热干扰，通过七年跨加热和参考位点的深度宏基因组测序，研究了土壤微生物群落的功能冗余和保险潜力。功能冗余随干扰强度增加而增加，这是由分类多样性下降、平均基因组大小减小以及每基因组对生物地球化学相关代谢（即碳水化合物和氮）投资增加所驱动的。然而，在加热土壤中，环境响应性的一个拟议代理——转录因子均匀度——降低了。这些结果表明，长期的选择性干扰可以增强冗余，同时限制对未来胁迫的保险能力，从而塑造持续干扰下微生物群落的恢复力。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2526526124">https://doi.org/10.1073/pnas.2526526124</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79487-5">https://doi.org/10.1038/s41467-026-79487-5</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>含氮有机化合物高级氧化过程中的氮转化与调控：从分子结构到氮归宿</title>
-    <link>https://doi.org/10.1021/acs.est.6c13146</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c13146</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Jin Wang</dc:creator>
-    <description>工业废水中的含氮有机化合物（NOCs）因其持久性和潜在的有害转化而受到特别关注。高级氧化过程（AOPs）被广泛应用于NOC去除，但高效的有机降解可能与无机氮或有害有机氮中间体的积累共存。目前的研究强调母体化合物的消除，而氮转化仍未被充分理解。本综述确定AOPs过程中的氮转化由NOC结构和反应途径共同控制。NOC的分子和电子结构决定了其位点特异性活化敏感性。不同的反应途径，包括自由基氧化、非自由基氧</description>
-    <category>nitrogen-containing organic compounds</category>
-    <category>advanced oxidation processes</category>
-    <category>wastewater treatment</category>
-    <category>nitrogen transformation</category>
-    <content:encoded><![CDATA[<h2>含氮有机化合物高级氧化过程中的氮转化与调控：从分子结构到氮归宿</h2>
-<p><em>Nitrogen Transformation and Regulation during Advanced Oxidation Processes for Nitrogenous Organic Compounds: From Molecular Structure to Nitrogen Fate</em></p>
+    <title>解锁细菌纤维素功能化：Komagataeibacter属中遗传与共培养策略的比较研究</title>
+    <link>https://doi.org/10.1038/s41467-026-80209-0</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80209-0</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Anastasiya Kishkevich</dc:creator>
+    <description>细菌纤维素（BC）由Komagataeibacter属产生，已成为塑料和皮革的可持续替代品。通过基因改造或与其他微生物共培养，可以增强其快速且可规模化的生产。在这里，我们系统评估了四种广泛使用的物种（K. rhaeticus, K. xylinus, K. medellinensis和K. sucrofermentans）的BC功能化策略。所有测试菌株都适合DNA转化，并能够从相同的遗传构建体中表</description>
+    <category>bacterial cellulose</category>
+    <category>Komagataeibacter</category>
+    <category>genetic engineering</category>
+    <category>co-culture</category>
+    <category>sustainable materials</category>
+    <content:encoded><![CDATA[<h2>解锁细菌纤维素功能化：Komagataeibacter属中遗传与共培养策略的比较研究</h2>
+<p><em>Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter</em></p>
 <ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-29</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（水环境与水处理）</li>
-<li><strong>标签</strong>：nitrogen-containing organic compounds，advanced oxidation processes，wastewater treatment，nitrogen transformation</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Jin Wang¹, Yongjian Wang¹, Chuan-Shu He¹, Jing Zhang¹, Bo Lai¹</li>
-<li><strong>作者单位</strong>：¹Sichuan University</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>工业废水中的含氮有机化合物（NOCs）因其持久性和潜在的有害转化而受到特别关注。高级氧化过程（AOPs）被广泛应用于NOC去除，但高效的有机降解可能与无机氮或有害有机氮中间体的积累共存。目前的研究强调母体化合物的消除，而氮转化仍未被充分理解。本综述确定AOPs过程中的氮转化由NOC结构和反应途径共同控制。NOC的分子和电子结构决定了其位点特异性活化敏感性。不同的反应途径，包括自由基氧化、非自由基氧化、氧化还原耦合和氧化聚合，进一步决定了初始活化模式、键断裂顺序、中间体演化以及氮的释放、再分配或保留。在此基础上，调整转化途径之间的竞争被确定为氮产物调控的原理，催化剂工程和反应条件控制被评估为关键调控策略。从氮导向的角度，我们进一步考察了AOP驱动的氮转化对后续生物处理的影响，并提出了从富含NOC的工业废水中潜在回收氮的概念框架。本综述为深入理解NOC转化提供了结构-途径-归宿的见解，并指导了氮导向的处理工艺设计。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c13146">https://doi.org/10.1021/acs.est.6c13146</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>全球草地生物量对脉冲式与持续式降水变化的响应受土壤肥力调控</title>
-    <link>https://doi.org/10.1073/pnas.2617724124</link>
-    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2617724124</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Zhiyou Yuan</dc:creator>
-    <description>短期降水实验和长期观测通常对草地生物量对水分可利用性的敏感性给出不同估计。我们整合了全球204个草地站点的长期观测生物量记录和配对水分操控实验，以及349个因子水-养分实验和4617个单因子（水或养分）实验，以解析这种差异的大小和方向。我们发现，实验与观测对降水变化的敏感性之比随土壤有机碳（SOC，土壤肥力的关键代理指标）呈可预测的下降。在低SOC土壤中，实验敏感性超过观测敏感性，因为水分脉冲触发</description>
-    <category>草地生物量</category>
-    <category>降水变化</category>
-    <category>土壤有机碳</category>
-    <category>水-养分共同限制</category>
-    <category>生态响应</category>
-    <content:encoded><![CDATA[<h2>全球草地生物量对脉冲式与持续式降水变化的响应受土壤肥力调控</h2>
-<p><em>Global grassland biomass response to pulse versus press precipitation change is modulated by soil fertility</em></p>
-<ul>
-<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
-<li><strong>日期</strong>：2026-12-29</li>
-<li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：草地生物量，降水变化，土壤有机碳，水-养分共同限制，生态响应</li>
-</ul>
-<details>
-<summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Zhiyou Yuan¹²³, Peter B. Reich⁴⁵, Zhenhong Hu¹²³, Liang Guo¹²³, Sen-Mao Zhang¹²⁶, Shouzhang Peng¹²³, Scott L. Collins⁷, Elizabeth T. Borer⁴, Anu Eskelinen⁸⁹, Nico Eisenhauer⁸¹⁰, Eduardo Moreno‐Jiménez¹¹, Rachael R. Brenneman¹², Risto Virtanen⁹, Laura Yahdjian¹³¹⁴, Josep Peñuelas¹⁵</li>
-<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Institute of Soil and Water Conservation；³Northwest A&amp;F University；⁴University of Minnesota；⁵University of Michigan；⁶Institute of Applied Ecology；⁷University of New Mexico；⁸German Centre for Integrative Biodiversity Research；⁹University of Oulu；¹⁰Leipzig University；¹¹Universidad Autónoma de Madrid；¹²University of North Carolina at Greensboro；¹³Universidad de Buenos Aires；¹⁴Agricultural Plant Physiology and Ecology Research Institute；¹⁵Centre for Research on Ecology and Forestry Applications</li>
-</ul>
-</details><p><strong>中文摘要</strong><br>短期降水实验和长期观测通常对草地生物量对水分可利用性的敏感性给出不同估计。我们整合了全球204个草地站点的长期观测生物量记录和配对水分操控实验，以及349个因子水-养分实验和4617个单因子（水或养分）实验，以解析这种差异的大小和方向。我们发现，实验与观测对降水变化的敏感性之比随土壤有机碳（SOC，土壤肥力的关键代理指标）呈可预测的下降。在低SOC土壤中，实验敏感性超过观测敏感性，因为水分脉冲触发短暂的、养分介导的生物量峰值，而长期记录将其平均化。在高SOC土壤中，模式反转：观测敏感性超过实验敏感性，因为短期实验截断了缓慢的群落重组和遗留效应。两种敏感性在约3.2% SOC处收敛。该阈值定义了不对称响应：在低SOC土壤中，加水与养分协同作用，放大脉冲响应，而干旱与养分拮抗作用，减弱干旱响应。实验处理与自然气候极端事件之间的时间同步性增强了一致性，但不能取代SOC作为主要预测因子。这些结果证实了草地中水-养分共同限制，并将实验-观测差异重新定义为可预测的、由肥力驱动的尺度问题。通过量化情境依赖的差异，该框架为预测加速水文气候和养分变化下草地生物量响应提供了定量基础。</p>
-<p><strong>资源信息</strong>  </p>
-<ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2617724124">https://doi.org/10.1073/pnas.2617724124</a></li>
-</ul>
-]]></content:encoded>
-  </item>
-  <item>
-    <title>条约清单未经检验的算术：斯德哥尔摩公约无意产生的持久性有机污染物工具包的教训</title>
-    <link>https://doi.org/10.1021/acs.est.6c16667</link>
-    <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c16667</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yago Guida</dc:creator>
-    <description>多氯二苯并对二噁英和多氯二苯并呋喃（PCDD/PCDF）是燃烧和工业产生的有毒副产物，无法被禁止，只能控制和减少，因此斯德哥尔摩公约缔约方在估算各来源释放量后对其进行优先排序和削减。为进行这些估算，公约提供了UNEP工具包，其电子表格将国家活动数据转化为释放量，尽管其排放因子已审查了二十年，但其公式似乎未得到充分检验。当我们测试这些公式时，在九个官方文件中发现了19个错误，以及九处涉及指南的不一致</description>
-    <content:encoded><![CDATA[<h2>条约清单未经检验的算术：斯德哥尔摩公约无意产生的持久性有机污染物工具包的教训</h2>
-<p><em>The Untested Arithmetic of Treaty Inventories: Lessons from the Stockholm Convention’s Unintentional POP Toolkit</em></p>
-<ul>
-<li><strong>期刊</strong>：Environmental Science &amp; Technology</li>
-<li><strong>日期</strong>：2026-12-29</li>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-30</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：未分类</li>
+<li><strong>标签</strong>：bacterial cellulose，Komagataeibacter，genetic engineering，co-culture，sustainable materials</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yago Guida¹²³⁴, Roland Weber, Shizhen Zhao²³, Gan Zhang²³, André Henrique Rosa⁴, João Paulo Machado Torres¹</li>
-<li><strong>作者单位</strong>：¹Universidade Federal do Rio de Janeiro；²Chinese Academy of Sciences；³Guangzhou Institute of Geochemistry；⁴Universidade de Sorocaba</li>
+<li><strong>作者</strong>：Anastasiya Kishkevich¹, Katie A. Gilmour², Gianluca Prezza¹, Maria‐Tsampika Manoli³⁴, María Auxiliadora Prieto³⁴, Martyn Dade‐Robertson², Meng Zhang², Tom Ellis¹</li>
+<li><strong>作者单位</strong>：¹Imperial College London；²Northumbria University；³Consejo Superior de Investigaciones Científicas；⁴Centro de Investigaciones Biológicas Margarita Salas</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>多氯二苯并对二噁英和多氯二苯并呋喃（PCDD/PCDF）是燃烧和工业产生的有毒副产物，无法被禁止，只能控制和减少，因此斯德哥尔摩公约缔约方在估算各来源释放量后对其进行优先排序和削减。为进行这些估算，公约提供了UNEP工具包，其电子表格将国家活动数据转化为释放量，尽管其排放因子已审查了二十年，但其公式似乎未得到充分检验。当我们测试这些公式时，在九个官方文件中发现了19个错误，以及九处涉及指南的不一致。有些错误很大，例如在所有版本中，炼焦废水释放量被低估了30万至3000万倍，而黄铜和青铜残渣始终为零。其他错误取决于语言，一个人工清单在四种翻译版本中的总量比英文版低3-23%。由于总量看起来合理，国家可能在未注意到部分清单消失的情况下设定优先事项。这些文件可以修正，但要保持其可靠性，需要缔约方大会将其计算工具视为软件，配备测试、版本和公开更正日志，其他环境条约下的类似工具也应达到这一标准。</p>
+</details><p><strong>中文摘要</strong><br>细菌纤维素（BC）由Komagataeibacter属产生，已成为塑料和皮革的可持续替代品。通过基因改造或与其他微生物共培养，可以增强其快速且可规模化的生产。在这里，我们系统评估了四种广泛使用的物种（K. rhaeticus, K. xylinus, K. medellinensis和K. sucrofermentans）的BC功能化策略。所有测试菌株都适合DNA转化，并能够从相同的遗传构建体中表达异源基因。然而，在异源基因表达、不同环境条件下的纤维素生产以及与大肠杆菌的共培养兼容性方面存在物种特异性差异。所有菌株都能与酵母成功建立功能性共生共培养。我们表明，通过基因工程和共培养进行BC修饰在所有测试的Komagataeibacter物种中都是可行的，并提供了一个比较经验框架，以指导研究人员根据特定的工程活材料（ELM）需求选择物种。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1021/acs.est.6c16667">https://doi.org/10.1021/acs.est.6c16667</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80209-0">https://doi.org/10.1038/s41467-026-80209-0</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>束毛藻能否增强海洋中的铁生物可利用性？</title>
-    <link>https://doi.org/10.1073/pnas.2609899124</link>
-    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2609899124</guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Yeala Shaked</dc:creator>
-    <description>海洋蓝藻束毛藻（Trichodesmium）被假设为双重营养提供者，为海洋生态系统提供固氮和从大气尘埃中溶解的铁。我们通过检验天然红海束毛藻菌落捕获、转化和还原溶解含铁尘埃的能力来评估这一假设。利用X射线吸收近边结构光谱，我们分析了从海水中被单个天然束毛藻菌落捕获并转运至其核心的数百个尘埃颗粒的铁氧化还原状态。在菌落核心内，我们检测到许多颗粒发生从Fe(III)到Fe(II)的氧化还原变化，表明存</description>
-    <category>Trichodesmium</category>
-    <category>iron bioavailability</category>
-    <category>dust dissolution</category>
-    <category>marine ecosystem</category>
-    <category>nitrogen fixation</category>
-    <content:encoded><![CDATA[<h2>束毛藻能否增强海洋中的铁生物可利用性？</h2>
-<p><em>Can Trichodesmium enhance iron bioavailability in the oceans?</em></p>
+    <title>景观火灾来源的PM2.5、特定病因儿童住院与树冠覆盖的作用</title>
+    <link>https://doi.org/10.1038/s41467-026-79586-3</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79586-3</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Shuang Zhou</dc:creator>
+    <description>景观火灾烟雾威胁儿童健康，但树冠覆盖的作用尚不清楚。我们利用时间序列模型和荟萃分析，分析了2000-2019年间七个国家/地区1012个社区中0-19岁儿童的6790万次住院记录。我们发现，每日景观火灾来源的细颗粒物每增加10 µg/m³，在低树冠覆盖社区中全因住院风险增加1.4%（95%置信区间1.2-1.6%），而在高树冠覆盖社区中增加0.5%（0.2-0.8%）。在低或中等国内生产总值的社区</description>
+    <category>PM2.5</category>
+    <category>景观火灾</category>
+    <category>儿童健康</category>
+    <category>树冠覆盖</category>
+    <category>住院风险</category>
+    <content:encoded><![CDATA[<h2>景观火灾来源的PM2.5、特定病因儿童住院与树冠覆盖的作用</h2>
+<p><em>Landscape fire sourced PM2.5, cause-specific paediatric hospitalisations, and the role of tree cover</em></p>
 <ul>
-<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
-<li><strong>日期</strong>：2026-12-29</li>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-30</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：Trichodesmium，iron bioavailability，dust dissolution，marine ecosystem，nitrogen fixation</li>
+<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
+<li><strong>标签</strong>：PM2.5，景观火灾，儿童健康，树冠覆盖，住院风险</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Yeala Shaked¹², Rebecca L. Sanders³⁴, Nivi Kessler¹², Subhajit Basu¹²⁵, Roi Feinstein¹², Danielle R. Nachman³⁶⁷, Martha Gledhill⁸, Satish C. B. Myneni³</li>
-<li><strong>作者单位</strong>：¹Hebrew University of Jerusalem；²Interuniversity Institute for Marine Sciences in Eilat；³Princeton University；⁴North Central College；⁵University of Petroleum and Energy Studies；⁶Johns Hopkins University；⁷Johns Hopkins University Applied Physics Laboratory；⁸GEOMAR Helmholtz Centre for Ocean Research Kiel</li>
+<li><strong>作者</strong>：Shuang Zhou, Zhihu Xu, Zhengyu Yang, Wenhua Yu, Wenzhong Huang, Éric Lavigne, Michael John Abramson, Lidia Morawska, Micheline de Sousa Zanotti Stagliorio Coêlho, Kraichat Tantrakarnapa, Wissanupong Kliengchuay, Yao Yu Wu, Bo Wen, Rongbin Xu, Gongbo Chen, Pei Yu, Tingting Ye, Yiwen Zhang, Ke Ju, Yanming Liu, Botian Chen, Yunfei Xing, Shanshan Li, Junwang Huang, Linxi Tang, 方青波, Fay Helena Johnston, Simon Hales, Yue Leon Guo, Jane Shirley Heyworth, Luke D. Knibbs, Guy Barrington Marks, Patricia Matus Correa, Paulo Hilário Nascimento Saldiva, Yuming Guo</li>
+<li><strong>作者单位</strong>：Hebei Medical University；Monash University；University of Hong Kong；Southeast University；Health Canada；University of Ottawa；Queensland University of Technology；International Laboratory for Air Quality and Health；Universidade de São Paulo；Mahidol University；Chongqing University；Chongqing Emergency Medical Center；Jinan University；University of Tasmania；Menzies Institute for Medical Research；University of Otago；National Taiwan University；National Taiwan University Hospital；The University of Western Australia；The University of Sydney；UNSW Sydney；Universidad de los Andes</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>海洋蓝藻束毛藻（Trichodesmium）被假设为双重营养提供者，为海洋生态系统提供固氮和从大气尘埃中溶解的铁。我们通过检验天然红海束毛藻菌落捕获、转化和还原溶解含铁尘埃的能力来评估这一假设。利用X射线吸收近边结构光谱，我们分析了从海水中被单个天然束毛藻菌落捕获并转运至其核心的数百个尘埃颗粒的铁氧化还原状态。在菌落核心内，我们检测到许多颗粒发生从Fe(III)到Fe(II)的氧化还原变化，表明存在生物介导的还原。结合固相和水相中的多种实验和方法，我们记录并量化了束毛藻介导的尘埃和铁矿物还原溶解。虽然我们估计单个菌落可以通过还原溶解尘埃满足其铁需求，但水柱中菌落-尘埃相互作用的有限数据限制了将这一发现推广到海洋。对于表面束毛藻聚集体，这些限制得到缓解，因为它们能有效保留沉降的大气尘埃。聚焦表面聚集体，我们开发了一个供需框架来评估束毛藻在何处必须主动溶解尘埃以满足其铁需求。在这些区域，以密集束毛藻和低至中等尘埃通量为特征，非生物供应的溶解铁无法满足其需求。结合卫星衍生数据集和束毛藻密度的现场报告与尘埃沉积模型，我们确定了多个需求超过供应的近海区域，表明存在广泛的主动尘埃溶解和随后的铁生物可利用性增强。</p>
+</details><p><strong>中文摘要</strong><br>景观火灾烟雾威胁儿童健康，但树冠覆盖的作用尚不清楚。我们利用时间序列模型和荟萃分析，分析了2000-2019年间七个国家/地区1012个社区中0-19岁儿童的6790万次住院记录。我们发现，每日景观火灾来源的细颗粒物每增加10 µg/m³，在低树冠覆盖社区中全因住院风险增加1.4%（95%置信区间1.2-1.6%），而在高树冠覆盖社区中增加0.5%（0.2-0.8%）。在低或中等国内生产总值的社区中差异显著，呼吸系统、感染性、神经和消化系统住院呈现相似模式。在反事实的树冠覆盖增加10%情景下，全因（−0.03%，95%置信区间−0.05%至−0.01%）、呼吸系统（−0.05%，−0.09%至−0.01%）和感染性（−0.04%，−0.07%至−0.01%）住院的可归因比例显著下降，且在低国内生产总值社区中降幅显著。这些发现支持在更广泛的烟雾防护策略中考虑树冠覆盖。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2609899124">https://doi.org/10.1073/pnas.2609899124</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79586-3">https://doi.org/10.1038/s41467-026-79586-3</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>共同依赖的宿主与共生体的协同进化</title>
-    <link>https://doi.org/10.1073/pnas.2627916124</link>
-    <guid isPermaLink="false">https://doi.org/10.1073/pnas.2627916124</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Michael Lynch</dc:creator>
-    <description>许多真核生物的内共生关系表面上对双方都有利，但缺乏直接证据，且共生关系自然会导致双方相互掠夺资源。本文聚焦于专性共生，通过理论模型阐明决定冲突或合作结局的种群遗传条件，发现共生体通常倾向于剥削宿主，而严格的垂直传递可能使利益一致，但宿主种群规模过小时共生体仍会演化出剥削行为。</description>
-    <category>共生关系</category>
-    <category>协同进化</category>
-    <category>理论模型</category>
-    <category>种群遗传</category>
-    <content:encoded><![CDATA[<h2>共同依赖的宿主与共生体的协同进化</h2>
-<p><em>Coevolution of codependent hosts and symbionts</em></p>
+    <title>冰川至河流梯度中的微生物进化军备竞赛</title>
+    <link>https://doi.org/10.1038/s41467-026-79856-0</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79856-0</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Pengwei Li</dc:creator>
+    <description>原核生物与噬菌体不断进行进化军备竞赛，然而环境梯度如何调节这种对抗动态在极端生态系统中仍未得到充分探索。在这里，我们利用青藏高原冰川至河流梯度的大规模宏基因组学，揭示微生物防御系统与病毒反防御策略的共同进化。我们建立了一个包含36,574个防御基因的冰川至河流原核防御组目录（GRPDC），这些基因表现出显著的地理分布模式，包括从冰川到河流的明显下降。移动遗传元件促进了稀有防御系统的多样化，支撑了跨</description>
+    <category>微生物进化</category>
+    <category>噬菌体</category>
+    <category>防御基因</category>
+    <category>冰川-河流梯度</category>
+    <category>宏基因组学</category>
+    <content:encoded><![CDATA[<h2>冰川至河流梯度中的微生物进化军备竞赛</h2>
+<p><em>Microbial evolutionary arms races across glacier-to-river gradients</em></p>
 <ul>
-<li><strong>期刊</strong>：Proceedings of the National Academy of Sciences</li>
-<li><strong>日期</strong>：2026-12-28</li>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-30</li>
 <li><strong>类型</strong>：article</li>
 <li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：共生关系，协同进化，理论模型，种群遗传</li>
+<li><strong>标签</strong>：微生物进化，噬菌体，防御基因，冰川-河流梯度，宏基因组学</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Michael Lynch¹, Kunaal Joshi¹, Adrián González Casanova¹</li>
-<li><strong>作者单位</strong>：¹Arizona State University</li>
+<li><strong>作者</strong>：Pengwei Li¹, Yinghao Li¹, Jinren Ni¹²³</li>
+<li><strong>作者单位</strong>：¹Peking University；²Qinghai University；³State Key Laboratory of Plateau Ecology and Agriculture</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>许多真核生物的内共生关系表面上对双方都有利，但缺乏直接证据，且共生关系自然会导致双方相互掠夺资源。本文聚焦于专性共生，通过理论模型阐明决定冲突或合作结局的种群遗传条件，发现共生体通常倾向于剥削宿主，而严格的垂直传递可能使利益一致，但宿主种群规模过小时共生体仍会演化出剥削行为。</p>
+</details><p><strong>中文摘要</strong><br>原核生物与噬菌体不断进行进化军备竞赛，然而环境梯度如何调节这种对抗动态在极端生态系统中仍未得到充分探索。在这里，我们利用青藏高原冰川至河流梯度的大规模宏基因组学，揭示微生物防御系统与病毒反防御策略的共同进化。我们建立了一个包含36,574个防御基因的冰川至河流原核防御组目录（GRPDC），这些基因表现出显著的地理分布模式，包括从冰川到河流的明显下降。移动遗传元件促进了稀有防御系统的多样化，支撑了跨栖息地的微生物“泛免疫”策略。前噬菌体来源的防御基因通过与宿主防御组件共定位形成前噬菌体-宿主联合免疫模块，进一步促进宿主免疫。冰川环境成为宿主-病毒冲突的局部热点，富含与防御和反防御基因库聚集的防御岛。基于CRISPR间隔区的分析进一步揭示了微生物与其相关质粒或病毒之间的历史相互作用足迹（进化冲突特征）。这些发现增进了我们对冰川至河流梯度上微生物防御格局的理解，并为探索微生物免疫及其潜在生物技术应用提供了资源。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1073/pnas.2627916124">https://doi.org/10.1073/pnas.2627916124</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-79856-0">https://doi.org/10.1038/s41467-026-79856-0</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>地形塑造亚高山针叶林树木生长对气候的敏感性，但不影响其时间稳定性</title>
-    <link>https://doi.org/10.1111/gcb.71254</link>
-    <guid isPermaLink="false">https://doi.org/10.1111/gcb.71254</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Hugh Marshall Worsham</dc:creator>
-    <description>气候变化正在改变全球森林生长的环境控制因素，越来越多的证据表明生长-气候关系在时间上不稳定。本研究利用美国科罗拉多州落基山脉598棵亚高山冷杉和恩格尔曼云杉的树轮数据，量化了1911-2018年间地形如何调节径向生长对气候变率的响应及其时间稳定性。研究发现两种树种的生长与累积水分亏缺呈负相关，但关系强度随地形位置变化；高海拔和地形汇聚处的云杉对区域水分亏缺的耦合较弱，冷杉的湿度敏感性随热负荷略有下</description>
-    <category>树轮</category>
-    <category>森林生态</category>
-    <category>气候变化</category>
-    <category>地形</category>
-    <category>生长敏感性</category>
-    <content:encoded><![CDATA[<h2>地形塑造亚高山针叶林树木生长对气候的敏感性，但不影响其时间稳定性</h2>
-<p><em>Topography Structures Tree‐Growth Sensitivity to Climate, but Not Its Temporal Stability in Subalpine Conifer Forests</em></p>
+    <title>自然阳光驱动全球海洋产生大量非生物一氧化二氮排放</title>
+    <link>https://doi.org/10.1038/s41467-026-80032-7</link>
+    <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80032-7</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jikang You</dc:creator>
+    <description>一氧化二氮（N2O）是一种强效温室气体和主要的臭氧消耗物质，海洋排放约占全球N2O预算的20%。海洋N2O排放传统上归因于生物过程，而阳光驱动的非生物途径（称为光化学反硝化）在全球预算评估中很大程度上被忽视。在此，我们开发了一个基于遥感的框架，整合亚硝酸盐和硝酸盐分布模型、卫星海洋颜色数据、太阳辐照模拟和实验室经验关系，重建1997~2022年全球海洋光化学反硝化N2O排放的时空格局，并量化其预算</description>
+    <category>一氧化二氮</category>
+    <category>海洋排放</category>
+    <category>光化学反硝化</category>
+    <category>温室气体</category>
+    <category>遥感估算</category>
+    <content:encoded><![CDATA[<h2>自然阳光驱动全球海洋产生大量非生物一氧化二氮排放</h2>
+<p><em>Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean</em></p>
 <ul>
-<li><strong>期刊</strong>：Global Change Biology</li>
-<li><strong>日期</strong>：2026-12-28</li>
+<li><strong>期刊</strong>：Nature Communications</li>
+<li><strong>日期</strong>：2026-12-30</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：树轮，森林生态，气候变化，地形，生长敏感性</li>
+<li><strong>建议关注</strong>：矿产生态组（大气污染与空气质量）</li>
+<li><strong>标签</strong>：一氧化二氮，海洋排放，光化学反硝化，温室气体，遥感估算</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Hugh Marshall Worsham¹², Becky Brice³, Hilary Henry², Lara M. Kueppers¹²</li>
-<li><strong>作者单位</strong>：¹Lawrence Berkeley National Laboratory；²University of California, Berkeley；³Denver Federal Center</li>
+<li><strong>作者</strong>：Jikang You¹²³, Fanxing Rao⁴, Fei Liu¹², Chongsen Duan¹²³, Qiuwen Chen⁵, Erik Jeppesen³⁶⁷⁸, Yunlin Zhang¹², Huacheng Xu¹²³</li>
+<li><strong>作者单位</strong>：¹Chinese Academy of Sciences；²Nanjing Institute of Geography and Limnology；³University of Chinese Academy of Sciences；⁴Jiangxi University of Water Resources and Electric Power；⁵Nanjing Hydraulic Research Institute；⁶Yunnan University；⁷Aarhus University；⁸Sino-Danish Centre for Education and Research</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>气候变化正在改变全球森林生长的环境控制因素，越来越多的证据表明生长-气候关系在时间上不稳定。本研究利用美国科罗拉多州落基山脉598棵亚高山冷杉和恩格尔曼云杉的树轮数据，量化了1911-2018年间地形如何调节径向生长对气候变率的响应及其时间稳定性。研究发现两种树种的生长与累积水分亏缺呈负相关，但关系强度随地形位置变化；高海拔和地形汇聚处的云杉对区域水分亏缺的耦合较弱，冷杉的湿度敏感性随热负荷略有下降。干旱和高温抗性随海拔和地形汇聚度增加而增强。许多年表显示湿度敏感性随时间增强，但这些轨迹与地形因素关联不强。局部地形塑造了亚高山森林生长-气候敏感性的幅度，但未能稳健解释其时间稳定性，表明历史上缓冲树木免受区域水分亏缺影响的景观特征可能无法决定其对未来变暖和干燥的响应，可能对亚高山针叶林生长造成显著限制，影响生物多样性、碳固存和水循环。</p>
+</details><p><strong>中文摘要</strong><br>一氧化二氮（N2O）是一种强效温室气体和主要的臭氧消耗物质，海洋排放约占全球N2O预算的20%。海洋N2O排放传统上归因于生物过程，而阳光驱动的非生物途径（称为光化学反硝化）在全球预算评估中很大程度上被忽视。在此，我们开发了一个基于遥感的框架，整合亚硝酸盐和硝酸盐分布模型、卫星海洋颜色数据、太阳辐照模拟和实验室经验关系，重建1997<del>2022年全球海洋光化学反硝化N2O排放的时空格局，并量化其预算贡献。结果表明，全球海洋光化学反硝化贡献了1.51 ± 0.11 Tg N yr−1的N2O排放，占现有海洋N2O预算估计的25.2</del>64.3%。我们的发现表明，这种先前未被认识的非生物途径可能大幅缩小海洋N2O预算的差异，强调将光化学反硝化纳入海洋N2O评估的必要性及其对全球氮循环的更广泛重要性。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1111/gcb.71254">https://doi.org/10.1111/gcb.71254</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1038/s41467-026-80032-7">https://doi.org/10.1038/s41467-026-80032-7</a></li>
 </ul>
 ]]></content:encoded>
   </item>
   <item>
-    <title>社会经济地位与城市形态共同塑造城市生物多样性</title>
-    <link>https://doi.org/10.1111/gcb.71261</link>
-    <guid isPermaLink="false">https://doi.org/10.1111/gcb.71261</guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    <dc:creator>Riccardo Alba</dc:creator>
-    <description>城市生物多样性受到当代栖息地结构和城市发展的长期空间遗留效应的影响，这两者都与社会经济地位相关。许多研究报告了财富与城市生物多样性之间的正相关关系（一种被称为“奢侈效应”的相关模式），但证据在地理上存在偏差，且在分类上较为狭窄。在此，我们提供了对南欧城市中社会经济地位和土地利用结构如何共同关联城市生物多样性的分类学综合评估。我们在跨越约650公里纬度梯度的六个意大利城市中，对15个脊椎动物和无脊椎</description>
-    <category>城市生物多样性</category>
-    <category>社会经济地位</category>
-    <category>土地利用</category>
-    <category>奢侈效应</category>
-    <content:encoded><![CDATA[<h2>社会经济地位与城市形态共同塑造城市生物多样性</h2>
-<p><em>Socioeconomic Status and City Morphology Jointly Shape Urban Biodiversity</em></p>
+    <title>碳边境调节机制按性别和技能水平的潜在就业需求变化</title>
+    <link>https://doi.org/10.1016/j.gloenvcha.2026.103285</link>
+    <guid isPermaLink="false">https://doi.org/10.1016/j.gloenvcha.2026.103285</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <dc:creator>Jin Yan</dc:creator>
+    <description>欧盟的碳边境调节机制（CBAM）引发了国际社会对其可能对非欧盟国家产生不成比例影响的担忧。本研究采用多区域投入产出（MRIO）方法，评估了CBAM实施对164个国家短期就业需求变化的影响。研究发现，尽管全球净就业需求变化不大，但地区、国家、技能水平和性别之间存在显著差异。欧盟成员国主要在能源部门的中高技能岗位中获益，且在覆盖欧盟排放交易体系（EU ETS）所有部门的扩展CBAM下增幅更大。相反，就</description>
+    <category>CBAM</category>
+    <category>碳边境调节机制</category>
+    <category>就业影响</category>
+    <category>投入产出分析</category>
+    <category>性别差异</category>
+    <category>技能水平</category>
+    <content:encoded><![CDATA[<h2>碳边境调节机制按性别和技能水平的潜在就业需求变化</h2>
+<p><em>Potential employment demand changes of the carbon border adjustment mechanism by gender and skill level</em></p>
 <ul>
-<li><strong>期刊</strong>：Global Change Biology</li>
-<li><strong>日期</strong>：2026-12-28</li>
+<li><strong>期刊</strong>：Global Environmental Change</li>
+<li><strong>日期</strong>：2026-12-30</li>
 <li><strong>类型</strong>：article</li>
-<li><strong>建议关注</strong>：矿产生态组（生态与生物多样性）</li>
-<li><strong>标签</strong>：城市生物多样性，社会经济地位，土地利用，奢侈效应</li>
+<li><strong>建议关注</strong>：经济学组（贸易与环境）</li>
+<li><strong>标签</strong>：CBAM，碳边境调节机制，就业影响，投入产出分析，性别差异，技能水平</li>
 </ul>
 <details>
 <summary><strong>作者及单位</strong> <span style="font-size:0.85em;color:#6b6a64;font-weight:400">[点击展开]</span></summary><ul>
-<li><strong>作者</strong>：Riccardo Alba¹², Leonardo Ancillotto¹³, Giacomo Assandri¹⁴, Paolo Aldo Audisio¹⁵, Vasco Avramo¹⁶, Luciano Bani¹⁷, Anna Beretta⁸, Paolo Biella⁷, Giulia Brambilla¹⁷, Claudia Bruschini⁸, Federico Cappa⁸, Enrico Caprio¹², Marco Carrieri⁹, Rita Cervo⁸, Alessandro Cini¹⁰, Marta Dell’Ovo¹¹¹, Andrea De Toni¹¹¹, Andrea Di Giulio¹¹², Olivia Dondina¹⁷, Andrea Ferrari¹³, Giulio Gardini, Pietro Gardini¹⁵, Andrea Galimberti¹⁷, Diego Gil‐Tapetado¹³¹⁴, Luca Ilahiane¹¹³, Marco Isaia¹², Pushpinder Singh Jamwal¹⁶, Laura Limonciello¹⁶¹⁵, Anna Loy¹⁶, Fabio Marcolin²¹⁶¹⁷, Valentina Mastrantonio⁵, Vincenzo Meola¹¹⁸, Filippo Milano², Enrico Mirone¹⁶, Emiliano Mori¹³, Valerio Orioli¹⁷, Elena Piano¹², A. M.-T. Piquet¹², Carlo Polidori¹¹³, Valerio Renzoni¹², Rosa Ranalli¹⁷, Silvia Ronchi¹¹¹, Diego Rubolini¹¹³, Danilo Russo¹¹⁸, Valerio Russo¹⁶, Simone Sabatelli¹⁵, Pietro Tirozzi¹⁷, Sandra Urbanelli⁵, Andrea Viviano¹³, Marzio Zapparoli¹⁹, Dan E. Chamberlain¹²</li>
-<li><strong>作者单位</strong>：¹National Biodiversity Future Center；²University of Turin；³Research Institute on Sustainable Economic Growth；⁴Università degli Studi del Piemonte Orientale “Amedeo Avogadro”；⁵Sapienza University of Rome；⁶University of Molise；⁷University of Milano-Bicocca；⁸University of Florence；⁹Centro Agricoltura Ambiente (Italy)；¹⁰University of Pisa；¹¹Politecnico di Milano；¹²Roma Tre University；¹³University of Milan；¹⁴Universidad de Murcia；¹⁵University of Palermo；¹⁶University of Lisbon；¹⁷Laboratório Associado TERRA；¹⁸Department of Agricultural Sciences；¹⁹Università degli Studi della Tuscia</li>
+<li><strong>作者</strong>：Jin Yan¹, Matthijs Dijkstra², Danyang Zhang³, Qi Cui³, Yuli Shan⁴⁵, Klaus Hubacek²</li>
+<li><strong>作者单位</strong>：¹Fudan University；²University of Groningen；³China University of Petroleum, East China；⁴University of Birmingham；⁵Nanjing University</li>
 </ul>
-</details><p><strong>中文摘要</strong><br>城市生物多样性受到当代栖息地结构和城市发展的长期空间遗留效应的影响，这两者都与社会经济地位相关。许多研究报告了财富与城市生物多样性之间的正相关关系（一种被称为“奢侈效应”的相关模式），但证据在地理上存在偏差，且在分类上较为狭窄。在此，我们提供了对南欧城市中社会经济地位和土地利用结构如何共同关联城市生物多样性的分类学综合评估。我们在跨越约650公里纬度梯度的六个意大利城市中，对15个脊椎动物和无脊椎动物类群的物种丰富度进行了标准化调查。以住宅房产价值作为社会经济地位的代表，并利用从高分辨率土地覆盖数据中得出的多变量土地利用梯度，我们检验了财富-生物多样性关系如何在不同类群间及随城市形态变化。在所有类群中，物种丰富度随房产价值和城市化强度的增加而显著下降，揭示出社会经济地位与生物多样性之间一致的负相关关系，该关系在不同类群的物种丰富度差异中保持稳健，并在考虑土地利用组成后依然存在。特定类群分析显示，蜘蛛、步甲、鸟类和中型哺乳动物的财富-生物多样性关系为负，而其他几个类群的丰富度主要与土地利用梯度相关。意大利城市中的高价值社区通常集中在历史中心，其特征是高不透水表面覆盖率、简化的植被结构和集约化管理，而生物多样性丰富的群落则存在于更绿色的社区和保留有残余自然或农业栖息地的城郊地区。这些结果与以下假设一致：社会经济梯度在空间上嵌入于历史形成的城市形态中，其中高价值、密集建设的核心区提供有限的栖息地。我们的发现挑战了财富普遍与更高城市生物多样性相关的假设，表明生物多样性-社会经济关系是情境依赖的，物种丰富区域集中在较低价值的边缘社区，这对全球变化下的公平城市规划具有启示意义。</p>
+</details><p><strong>中文摘要</strong><br>欧盟的碳边境调节机制（CBAM）引发了国际社会对其可能对非欧盟国家产生不成比例影响的担忧。本研究采用多区域投入产出（MRIO）方法，评估了CBAM实施对164个国家短期就业需求变化的影响。研究发现，尽管全球净就业需求变化不大，但地区、国家、技能水平和性别之间存在显著差异。欧盟成员国主要在能源部门的中高技能岗位中获益，且在覆盖欧盟排放交易体系（EU ETS）所有部门的扩展CBAM下增幅更大。相反，就业需求损失集中在发展中国家的低技能和中等技能岗位。此外，虽然男性的绝对就业需求下降更大，但在东亚和拉丁美洲，女性受到的相对影响更高。这些发现表明，CBAM可能以加剧现有国际和劳动力市场不平等的方式重塑全球就业需求，凸显了在边境碳政策设计中纳入公平考量的必要性。</p>
 <p><strong>资源信息</strong>  </p>
 <ul>
-<li><strong>DOI</strong>：<a href="https://doi.org/10.1111/gcb.71261">https://doi.org/10.1111/gcb.71261</a></li>
+<li><strong>DOI</strong>：<a href="https://doi.org/10.1016/j.gloenvcha.2026.103285">https://doi.org/10.1016/j.gloenvcha.2026.103285</a></li>
 </ul>
 ]]></content:encoded>
   </item>
